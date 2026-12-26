@@ -207,7 +207,10 @@
     "./sprite-add-item": "./controls/sprite-add-item.js",
     "./sprite-remove-confirm": "./controls/sprite-remove-confirm.js",
     "./sprite-undo-removal": "./controls/sprite-undo-removal.js",
-    "./sprite-rename-field": "./controls/sprite-rename-field.js"
+    "./sprite-rename-field": "./controls/sprite-rename-field.js",
+    "./sprite-draft-save": "./controls/sprite-draft-save.js",
+    "./sprite-draft-restore": "./controls/sprite-draft-restore.js",
+    "./sprite-editable-label": "./controls/sprite-editable-label.js"
   },
   "files": [
     "controls",
