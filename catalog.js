@@ -8,5 +8,8 @@ export const ITEMS=[
 {"slug": "sprite-toggle-shield", "tag": "sprite-toggle-shield", "title": "Toggle Shield", "description": "Three distinct shield plates assemble with the native pressed state and split apart on reversal."},
 {"slug": "sprite-heart-favorite", "tag": "sprite-heart-favorite", "title": "Heart Favorite", "description": "A cracked pixel heart assembles as the native favorite toggle changes."},
 {"slug": "sprite-save-crystal", "tag": "sprite-save-crystal", "title": "Save Crystal", "description": "The pixel crystal deposits into its slot when the bookmark is saved and withdraws on reversal."},
-{"slug": "sprite-mute-echo", "tag": "sprite-mute-echo", "title": "Mute Echo", "description": "Stepped pixel waves retract into silence on the actual mute preference."}
+{"slug": "sprite-mute-echo", "tag": "sprite-mute-echo", "title": "Mute Echo", "description": "Stepped pixel waves retract into silence on the actual mute preference."},
+{"slug": "sprite-lock-cell", "tag": "sprite-lock-cell", "title": "Lock Cell", "description": "A pixel latch slides into the case when the real local lock preference is enabled."},
+{"slug": "sprite-undo-warp", "tag": "sprite-undo-warp", "title": "Undo Warp", "description": "A backwards pixel warp steps through actual local history until its first value."},
+{"slug": "sprite-redo-portal", "tag": "sprite-redo-portal", "title": "Redo Portal", "description": "A forward pixel portal steps through actual redo history until its final value."}
 ];
