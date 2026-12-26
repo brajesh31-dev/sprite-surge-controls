@@ -15,7 +15,10 @@
     "./sprite-star-seek": "./controls/sprite-star-seek.js",
     "./sprite-charge-action": "./controls/sprite-charge-action.js",
     "./sprite-double-dash": "./controls/sprite-double-dash.js",
-    "./sprite-toggle-shield": "./controls/sprite-toggle-shield.js"
+    "./sprite-toggle-shield": "./controls/sprite-toggle-shield.js",
+    "./sprite-heart-favorite": "./controls/sprite-heart-favorite.js",
+    "./sprite-save-crystal": "./controls/sprite-save-crystal.js",
+    "./sprite-mute-echo": "./controls/sprite-mute-echo.js"
   },
   "files": [
     "controls",
