@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-186 of 218 planned controls. This number describes the source catalog, not release status.
+189 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -194,6 +194,9 @@
 | 184 | [JSON Export](demo.html?control=sprite-json-export) | Valid JSON is formatted and downloaded exactly as local UTF-8 data. |
 | 185 | [CSV Export](demo.html?control=sprite-csv-export) | Real CSV serialization with optional spreadsheet-safe cells. |
 | 186 | [Record Select](demo.html?control=sprite-record-select) | Native selection of one record ID with original pixel icons. |
+| 187 | [Row Selector](demo.html?control=sprite-row-selector) | Independent native row selection with exact ID state. |
+| 188 | [Form Reset](demo.html?control=sprite-form-reset) | A pixel rewind action resets the actual associated form. |
+| 189 | [Drag Reorder](demo.html?control=sprite-drag-reorder) | Real drag and drop ordering with accessible arrow alternatives. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
