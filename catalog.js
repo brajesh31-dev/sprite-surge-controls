@@ -14,5 +14,8 @@ export const ITEMS=[
 {"slug": "sprite-redo-portal", "tag": "sprite-redo-portal", "title": "Redo Portal", "description": "A forward pixel portal steps through actual redo history until its final value."},
 {"slug": "sprite-visibility-lens", "tag": "sprite-visibility-lens", "title": "Visibility Lens", "description": "Pixel eyelids separate to reveal actual slotted details and close on reversal."},
 {"slug": "sprite-pin-badge", "tag": "sprite-pin-badge", "title": "Pin Badge", "description": "A pixel pin drives into a paper tile as the real pinned preference is selected."},
-{"slug": "sprite-notification-bell", "tag": "sprite-notification-bell", "title": "Notification Bell", "description": "The pixel bell swings and the damper retracts when the real notification preference is enabled."}
+{"slug": "sprite-notification-bell", "tag": "sprite-notification-bell", "title": "Notification Bell", "description": "The pixel bell swings and the damper retracts when the real notification preference is enabled."},
+{"slug": "sprite-pause-frame", "tag": "sprite-pause-frame", "title": "Pause Frame", "description": "A real frame index advances only while the native play preference is active and remains frozen on pause."},
+{"slug": "sprite-copy-rune", "tag": "sprite-copy-rune", "title": "Copy Rune", "description": "A pixel copy tile moves only after the actual clipboard write succeeds, with a visible failure state."},
+{"slug": "sprite-confirm-gate", "tag": "sprite-confirm-gate", "title": "Confirm Gate", "description": "Pixel doors part after a real confirmation; the same control reverses it."}
 ];
