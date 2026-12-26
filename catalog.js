@@ -98,5 +98,8 @@ export const ITEMS=[
 {"slug": "sprite-tooltip-reveal", "tag": "sprite-tooltip-reveal", "title": "Tooltip Reveal", "description": "A real helpful text tooltip bursts open on focus, hover or tap and dismisses on Escape."},
 {"slug": "sprite-breadcrumb-trail", "tag": "sprite-breadcrumb-trail", "title": "Breadcrumb Trail", "description": "The pixel path meter moves with the real selected local breadcrumb path."},
 {"slug": "sprite-page-warp", "tag": "sprite-page-warp", "title": "Page Warp", "description": "A pixel portal travels to the actual bounded page number."},
-{"slug": "sprite-mobile-menu", "tag": "sprite-mobile-menu", "title": "Mobile Menu", "description": "Pixel hamburger bars become close controls as a real local navigation disclosure opens and closes."}
+{"slug": "sprite-mobile-menu", "tag": "sprite-mobile-menu", "title": "Mobile Menu", "description": "Pixel hamburger bars become close controls as a real local navigation disclosure opens and closes."},
+{"slug": "sprite-search-reveal", "tag": "sprite-search-reveal", "title": "Search Reveal", "description": "The pixel magnifier unfolds a real native search field and emits a submitted query."},
+{"slug": "sprite-search-suggestions", "tag": "sprite-search-suggestions", "title": "Search Suggestions", "description": "Actual local prefix matches appear as pixel suggestions, selectable by mouse or keyboard."},
+{"slug": "sprite-history-back", "tag": "sprite-history-back", "title": "History Back", "description": "A pixel arrow moves backwards through actual local navigation history."}
 ];
