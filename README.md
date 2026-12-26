@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-183 of 218 planned controls. This number describes the source catalog, not release status.
+186 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -191,6 +191,9 @@
 | 181 | [JSON Validation](demo.html?control=sprite-json-validation) | Pixel braces reflect genuine JSON parsing, without execution. |
 | 182 | [CSV Validation](demo.html?control=sprite-csv-validation) | A pixel grid reflects strict CSV parsing and consistent column counts. |
 | 183 | [Text Export](demo.html?control=sprite-text-export) | A pixel download chute exports exact UTF-8 local text. |
+| 184 | [JSON Export](demo.html?control=sprite-json-export) | Valid JSON is formatted and downloaded exactly as local UTF-8 data. |
+| 185 | [CSV Export](demo.html?control=sprite-csv-export) | Real CSV serialization with optional spreadsheet-safe cells. |
+| 186 | [Record Select](demo.html?control=sprite-record-select) | Native selection of one record ID with original pixel icons. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
