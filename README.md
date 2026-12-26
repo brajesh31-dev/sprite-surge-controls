@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-24 of 218 planned controls, not a completed release.
+27 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -38,6 +38,10 @@
 | [Expand Tile](demo.html?control=sprite-expand-tile) | Pixel corners spread with a real slotted disclosure panel. |
 | [Collapse Tile](demo.html?control=sprite-collapse-tile) | Two pixel plates compress when real details are collapsed and expand when restored. |
 | [Motion Preference](demo.html?control=sprite-motion-preference) | Pixel speed lines retract with an actual local reduced-motion preference. |
+
+| [Privacy Pixel](demo.html?control=sprite-privacy-pixel) | The actual displayed text is masked by pixel blocks and revealed as the blocks break apart. |
+| [Online Status](demo.html?control=sprite-online-status) | A pixel marker travels between native online, away and busy availability options. |
+| [Select All](demo.html?control=sprite-select-all) | Three pixel cells assemble according to actual individual and mixed checkbox selections. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
