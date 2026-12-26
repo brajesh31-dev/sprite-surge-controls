@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-39 of 218 planned controls, not a completed release.
+42 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -58,6 +58,10 @@
 | [Half-Star Rating](demo.html?control=sprite-half-star-rating) | Five original pixel stars fill according to a native half-step range. |
 | [Compass Direction](demo.html?control=sprite-compass-direction) | A pixel compass needle pivots to the exact native cardinal choice. |
 | [Anchor Grid](demo.html?control=sprite-anchor-grid) | A pixel reticle travels between nine actual native anchor choices. |
+
+| [Choice Chips](demo.html?control=sprite-choice-chips) | Original pixel effect chips lift into the actual independent native selection set. |
+| [Select Counter](demo.html?control=sprite-select-counter) | Three pixel inventory slots track a bounded native selection, disabling unavailable options. |
+| [Category Filter](demo.html?control=sprite-category-filter) | Actual category choice filters local examples and matching pixel tiles appear. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
