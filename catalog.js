@@ -80,5 +80,8 @@ export const ITEMS=[
 {"slug": "sprite-allocation-split", "tag": "sprite-allocation-split", "title": "Allocation Split", "description": "Pixel stock units move between two real bins while total quantity remains twelve."},
 {"slug": "sprite-threshold-input", "tag": "sprite-threshold-input", "title": "Threshold Input", "description": "A true threshold marker compares against a supplied reading and shows the real result."},
 {"slug": "sprite-dial-tick-snap", "tag": "sprite-dial-tick-snap", "title": "Dial Tick Snap", "description": "A pixel rotor snaps to actual signed fifteen-degree increments."},
-{"slug": "sprite-frame-index", "tag": "sprite-frame-index", "title": "Frame Index", "description": "A pixel jump advances and reverses through twelve actual frame poses."}
+{"slug": "sprite-frame-index", "tag": "sprite-frame-index", "title": "Frame Index", "description": "A pixel jump advances and reverses through twelve actual frame poses."},
+{"slug": "sprite-grid-cell-size", "tag": "sprite-grid-cell-size", "title": "Grid Cell Size", "description": "The pixel grid cells change their actual dimensions."},
+{"slug": "sprite-spacing-slider", "tag": "sprite-spacing-slider", "title": "Spacing Slider", "description": "Real layout gaps expand and compress between three pixel blocks."},
+{"slug": "sprite-border-radius", "tag": "sprite-border-radius", "title": "Border Radius", "description": "An actual pixel badge corner radius follows the native slider value."}
 ];
