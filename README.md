@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-162 of 218 planned controls. This number describes the source catalog, not release status.
+165 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -170,6 +170,9 @@
 | 160 | [Letter Spacing](demo.html?control=sprite-letter-spacing) | Pixel rails separate as actual letter spacing changes. |
 | 161 | [Text Wrap](demo.html?control=sprite-text-wrap) | A pixel return arrow follows real text wrapping. |
 | 162 | [Character Limit](demo.html?control=sprite-character-limit) | Native character capacity with original pixel charge bars. |
+| 163 | [Password Reveal](demo.html?control=sprite-password-reveal) | A reversible pixel shutter reveals the actual native password field. |
+| 164 | [Value Copy](demo.html?control=sprite-value-copy) | Copies editable text with an accurate clipboard confirmation. |
+| 165 | [Input Clear](demo.html?control=sprite-input-clear) | Clears actual text with a pixel trail and reversible Undo. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
