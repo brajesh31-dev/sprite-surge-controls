@@ -183,7 +183,10 @@
     "./sprite-required-field": "./controls/sprite-required-field.js",
     "./sprite-validation-feedback": "./controls/sprite-validation-feedback.js",
     "./sprite-code-input": "./controls/sprite-code-input.js",
-    "./sprite-text-area": "./controls/sprite-text-area.js"
+    "./sprite-text-area": "./controls/sprite-text-area.js",
+    "./sprite-tag-entry": "./controls/sprite-tag-entry.js",
+    "./sprite-file-picker": "./controls/sprite-file-picker.js",
+    "./sprite-file-remove": "./controls/sprite-file-remove.js"
   },
   "files": [
     "controls",
