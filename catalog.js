@@ -158,5 +158,8 @@ export const ITEMS=[
 {"slug": "sprite-text-case", "tag": "sprite-text-case", "title": "Text Case", "description": "The original lettering reveal uses real CSS text-case transformation."},
 {"slug": "sprite-bold-preference", "tag": "sprite-bold-preference", "title": "Bold Preference", "description": "Toggles actual bold text with a pixel-powered impact."},
 {"slug": "sprite-underline-switch", "tag": "sprite-underline-switch", "title": "Underline Switch", "description": "Reversible pixel slash and real text underline."},
-{"slug": "sprite-font-weight", "tag": "sprite-font-weight", "title": "Font Weight", "description": "Seven discrete font weights with live charge bars."}
+{"slug": "sprite-font-weight", "tag": "sprite-font-weight", "title": "Font Weight", "description": "Seven discrete font weights with live charge bars."},
+{"slug": "sprite-letter-spacing", "tag": "sprite-letter-spacing", "title": "Letter Spacing", "description": "Pixel rails separate as actual letter spacing changes."},
+{"slug": "sprite-text-wrap", "tag": "sprite-text-wrap", "title": "Text Wrap", "description": "A pixel return arrow follows real text wrapping."},
+{"slug": "sprite-character-limit", "tag": "sprite-character-limit", "title": "Character Limit", "description": "Native character capacity with original pixel charge bars."}
 ];
