@@ -1,0 +1,3 @@
+Sprite Surge Controls: independent original pixel-art web controls.
+Each controls/sprite-*.js is a standalone JavaScript module without runtime dependencies.
+See docs/INSTALL.md and docs/CHOREOGRAPHY.md for API and motion guidance.
