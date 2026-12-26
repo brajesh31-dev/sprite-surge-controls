@@ -124,3 +124,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Tab Strip | `npm install @brajesh31-dev/sprite-tab-strip` | `<sprite-tab-strip>` |
 | Vertical Tabs | `npm install @brajesh31-dev/sprite-vertical-tabs` | `<sprite-vertical-tabs>` |
 | Anchor Jump | `npm install @brajesh31-dev/sprite-anchor-jump` | `<sprite-anchor-jump>` |
+| Overflow Menu | `npm install @brajesh31-dev/sprite-overflow-menu` | `<sprite-overflow-menu>` |
+| Countdown Start | `npm install @brajesh31-dev/sprite-countdown-start` | `<sprite-countdown-start>` |
+| Stopwatch | `npm install @brajesh31-dev/sprite-stopwatch` | `<sprite-stopwatch>` |
