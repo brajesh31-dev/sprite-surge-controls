@@ -74,5 +74,8 @@ export const ITEMS=[
 {"slug": "sprite-coordinate-pad", "tag": "sprite-coordinate-pad", "title": "Coordinate Pad", "description": "The actual two-axis coordinate reticle follows pointer or native axis inputs."},
 {"slug": "sprite-balance-slider", "tag": "sprite-balance-slider", "title": "Balance Slider", "description": "A pixel scale tilts with the true conserved 100-point allocation."},
 {"slug": "sprite-volume-meter", "tag": "sprite-volume-meter", "title": "Volume Meter", "description": "Pixel sound waves show the actual local volume preference. No audio is played."},
-{"slug": "sprite-speed-dial", "tag": "sprite-speed-dial", "title": "Speed Dial", "description": "Pixel tachometer needle follows the actual selected target speed."}
+{"slug": "sprite-speed-dial", "tag": "sprite-speed-dial", "title": "Speed Dial", "description": "Pixel tachometer needle follows the actual selected target speed."},
+{"slug": "sprite-temperature-dial", "tag": "sprite-temperature-dial", "title": "Temperature Dial", "description": "Actual thermometer fill follows Celsius and displays calculated Fahrenheit."},
+{"slug": "sprite-percentage-meter", "tag": "sprite-percentage-meter", "title": "Percentage Meter", "description": "Pixel fill and tip follow the exact native percentage."},
+{"slug": "sprite-allocation-split", "tag": "sprite-allocation-split", "title": "Allocation Split", "description": "Pixel stock units move between two real bins while total quantity remains twelve."}
 ];
