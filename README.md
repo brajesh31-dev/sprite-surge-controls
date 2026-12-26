@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-66 of 218 planned controls, not a completed release.
+69 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -94,6 +94,10 @@
 | [Saturation Meter](demo.html?control=sprite-saturation-meter) | Pixel pigment uses the real selected HSL saturation. |
 | [Lightness Control](demo.html?control=sprite-lightness-control) | The original pixel lantern and rays change actual lightness and intensity. |
 | [Opacity Slider](demo.html?control=sprite-opacity-slider) | A pixel ghost becomes transparent at the real native opacity value. |
+
+| [Contrast Checker](demo.html?control=sprite-contrast-checker) | Actual grayscale ink changes against white with computed WCAG contrast. |
+| [Zoom Dial](demo.html?control=sprite-zoom-dial) | The pixel sprite magnifies to the true native zoom percentage. |
+| [Angle Spinner](demo.html?control=sprite-angle-spinner) | A pixel needle rotates to the exact selected native angle. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
