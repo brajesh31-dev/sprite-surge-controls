@@ -121,3 +121,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Carousel Flip | `npm install @brajesh31-dev/sprite-carousel-flip` | `<sprite-carousel-flip>` |
 | Pager Counter | `npm install @brajesh31-dev/sprite-pager-counter` | `<sprite-pager-counter>` |
 | Filter Reset | `npm install @brajesh31-dev/sprite-filter-reset` | `<sprite-filter-reset>` |
+| Tab Strip | `npm install @brajesh31-dev/sprite-tab-strip` | `<sprite-tab-strip>` |
+| Vertical Tabs | `npm install @brajesh31-dev/sprite-vertical-tabs` | `<sprite-vertical-tabs>` |
+| Anchor Jump | `npm install @brajesh31-dev/sprite-anchor-jump` | `<sprite-anchor-jump>` |
