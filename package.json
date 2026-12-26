@@ -180,7 +180,10 @@
     "./sprite-numeric-input": "./controls/sprite-numeric-input.js",
     "./sprite-phone-input": "./controls/sprite-phone-input.js",
     "./sprite-text-mask": "./controls/sprite-text-mask.js",
-    "./sprite-required-field": "./controls/sprite-required-field.js"
+    "./sprite-required-field": "./controls/sprite-required-field.js",
+    "./sprite-validation-feedback": "./controls/sprite-validation-feedback.js",
+    "./sprite-code-input": "./controls/sprite-code-input.js",
+    "./sprite-text-area": "./controls/sprite-text-area.js"
   },
   "files": [
     "controls",
