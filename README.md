@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-6 of 218 planned controls, not a completed release.
+9 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -14,6 +14,10 @@
 | [Charge Action](demo.html?control=sprite-charge-action) | A pixel core grows only while a continuous 650ms press is held; release after charge activates once. |
 | [Double Dash](demo.html?control=sprite-double-dash) | Two native presses within 1.2 seconds complete two directional dash poses and increment the actual action count. |
 | [Toggle Shield](demo.html?control=sprite-toggle-shield) | Three distinct shield plates assemble with the native pressed state and split apart on reversal. |
+
+| [Heart Favorite](demo.html?control=sprite-heart-favorite) | A cracked pixel heart assembles as the native favorite toggle changes. |
+| [Save Crystal](demo.html?control=sprite-save-crystal) | The pixel crystal deposits into its slot when the bookmark is saved and withdraws on reversal. |
+| [Mute Echo](demo.html?control=sprite-mute-echo) | Stepped pixel waves retract into silence on the actual mute preference. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
