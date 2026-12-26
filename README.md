@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-90 of 218 planned controls. This number describes the source catalog, not release status.
+93 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -98,6 +98,9 @@
 | 88 | [Scale Input](demo.html?control=sprite-scale-input) | The pixel sprite scales to the actual native hundredth-step factor. |
 | 89 | [Pan Offset](demo.html?control=sprite-pan-offset) | An original pixel panorama translates under its clipped frame by the real selected offset. |
 | 90 | [Crop Bounds](demo.html?control=sprite-crop-bounds) | Two independently constrained native crop bounds mask a real original pixel image. |
+| 91 | [Accordion Fold](demo.html?control=sprite-accordion-fold) | Pixel tabs fold open to show real single-open slotted accordion panels. |
+| 92 | [Disclosure Flag](demo.html?control=sprite-disclosure-flag) | A pixel flag rises and lowers with native details open and closed. |
+| 93 | [Drawer Slide](demo.html?control=sprite-drawer-slide) | A pixel door and native dialog open the actual drawer; Escape closes it and restores focus. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
