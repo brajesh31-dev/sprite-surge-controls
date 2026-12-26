@@ -35,5 +35,8 @@ export const ITEMS=[
 {"slug": "sprite-three-way-switch", "tag": "sprite-three-way-switch", "title": "Three-way Switch", "description": "A pixel carrier travels to the exact native low, auto or high selection."},
 {"slug": "sprite-segmented-gauge", "tag": "sprite-segmented-gauge", "title": "Segmented Gauge", "description": "Pixel segments rise to the actual native Eco, Balanced or Max choice."},
 {"slug": "sprite-dropdown-token", "tag": "sprite-dropdown-token", "title": "Dropdown Token", "description": "The selected original token sprite swaps only as the native select value changes."},
-{"slug": "sprite-rating-hearts", "tag": "sprite-rating-hearts", "title": "Rating Hearts", "version":2, "description": "Five pixel hearts fill and rise exactly to the native radio rating."}
+{"slug": "sprite-rating-hearts", "tag": "sprite-rating-hearts", "title": "Rating Hearts", "version":2, "description": "Five pixel hearts fill and rise exactly to the native radio rating."},
+{"slug": "sprite-half-star-rating", "tag": "sprite-half-star-rating", "title": "Half-Star Rating", "description": "Five original pixel stars fill according to a native half-step range."},
+{"slug": "sprite-compass-direction", "tag": "sprite-compass-direction", "title": "Compass Direction", "description": "A pixel compass needle pivots to the exact native cardinal choice."},
+{"slug": "sprite-anchor-grid", "tag": "sprite-anchor-grid", "title": "Anchor Grid", "description": "A pixel reticle travels between nine actual native anchor choices."}
 ];
