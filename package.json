@@ -159,7 +159,10 @@
     "./sprite-loop-preference": "./controls/sprite-loop-preference.js",
     "./sprite-playback-direction": "./controls/sprite-playback-direction.js",
     "./sprite-timeline-zoom": "./controls/sprite-timeline-zoom.js",
-    "./sprite-subtitle-toggle": "./controls/sprite-subtitle-toggle.js"
+    "./sprite-subtitle-toggle": "./controls/sprite-subtitle-toggle.js",
+    "./sprite-image-fit-choice": "./controls/sprite-image-fit-choice.js",
+    "./sprite-caption-position": "./controls/sprite-caption-position.js",
+    "./sprite-layer-visibility": "./controls/sprite-layer-visibility.js"
   },
   "files": [
     "controls",
