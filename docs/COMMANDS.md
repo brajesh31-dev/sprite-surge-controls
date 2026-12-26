@@ -217,3 +217,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Item Bookmark | `npm install @brajesh31-dev/sprite-item-bookmark` | `<sprite-item-bookmark>` |
 | Notice Dismiss | `npm install @brajesh31-dev/sprite-notice-dismiss` | `<sprite-notice-dismiss>` |
 | Notice Undo | `npm install @brajesh31-dev/sprite-notice-undo` | `<sprite-notice-undo>` |
+| Checklist Review | `npm install @brajesh31-dev/sprite-checklist-review` | `<sprite-checklist-review>` |
+| Checklist Reset | `npm install @brajesh31-dev/sprite-checklist-reset` | `<sprite-checklist-reset>` |
+| Review Confirm | `npm install @brajesh31-dev/sprite-review-confirm` | `<sprite-review-confirm>` |
