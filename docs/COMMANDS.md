@@ -154,3 +154,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Frame Scrubber | `npm install @brajesh31-dev/sprite-frame-scrubber` | `<sprite-frame-scrubber>` |
 | Clip Start | `npm install @brajesh31-dev/sprite-clip-start` | `<sprite-clip-start>` |
 | Clip End | `npm install @brajesh31-dev/sprite-clip-end` | `<sprite-clip-end>` |
+| Frame Stepper | `npm install @brajesh31-dev/sprite-frame-stepper` | `<sprite-frame-stepper>` |
+| Play Pause | `npm install @brajesh31-dev/sprite-play-pause` | `<sprite-play-pause>` |
+| Loop Preference | `npm install @brajesh31-dev/sprite-loop-preference` | `<sprite-loop-preference>` |
