@@ -171,7 +171,10 @@
     "./sprite-font-weight": "./controls/sprite-font-weight.js",
     "./sprite-letter-spacing": "./controls/sprite-letter-spacing.js",
     "./sprite-text-wrap": "./controls/sprite-text-wrap.js",
-    "./sprite-character-limit": "./controls/sprite-character-limit.js"
+    "./sprite-character-limit": "./controls/sprite-character-limit.js",
+    "./sprite-password-reveal": "./controls/sprite-password-reveal.js",
+    "./sprite-value-copy": "./controls/sprite-value-copy.js",
+    "./sprite-input-clear": "./controls/sprite-input-clear.js"
   },
   "files": [
     "controls",
