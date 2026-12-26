@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-129 of 218 planned controls. This number describes the source catalog, not release status.
+132 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -137,6 +137,9 @@
 | 127 | [Week Selector](demo.html?control=sprite-week-selector) | The pixel week tile changes to the real native ISO week. |
 | 128 | [Duration Stepper](demo.html?control=sprite-duration-stepper) | An actual bounded duration changes in five-minute increments with a rotating pixel clock. |
 | 129 | [Interval Picker](demo.html?control=sprite-interval-picker) | The pixel marker tracks a real native interval in stepped seconds. |
+| 130 | [Schedule Toggle](demo.html?control=sprite-schedule-toggle) | A pixel calendar mark snaps to the actual local schedule preference. |
+| 131 | [Frequency Picker](demo.html?control=sprite-frequency-picker) | The pixel recurrence ring pivots to the actual native recurrence choice. |
+| 132 | [Repeat Days](demo.html?control=sprite-repeat-days) | Pixel day cells rise according to the actual selected recurrence preset. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
