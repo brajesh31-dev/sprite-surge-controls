@@ -214,3 +214,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | List Search | `npm install @brajesh31-dev/sprite-list-search` | `<sprite-list-search>` |
 | Stable Sort | `npm install @brajesh31-dev/sprite-stable-sort` | `<sprite-stable-sort>` |
 | List Filter | `npm install @brajesh31-dev/sprite-list-filter` | `<sprite-list-filter>` |
+| Item Bookmark | `npm install @brajesh31-dev/sprite-item-bookmark` | `<sprite-item-bookmark>` |
+| Notice Dismiss | `npm install @brajesh31-dev/sprite-notice-dismiss` | `<sprite-notice-dismiss>` |
+| Notice Undo | `npm install @brajesh31-dev/sprite-notice-undo` | `<sprite-notice-undo>` |
