@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-126 of 218 planned controls. This number describes the source catalog, not release status.
+129 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -134,6 +134,9 @@
 | 124 | [Year Selector](demo.html?control=sprite-year-selector) | Calendar digits slide in the actual bounded year direction. |
 | 125 | [Time Picker](demo.html?control=sprite-time-picker) | Pixel clock hands match the actual selected native time. |
 | 126 | [Time Range](demo.html?control=sprite-time-range) | A pixel band follows the actual ordered same-day native time range and exact duration. |
+| 127 | [Week Selector](demo.html?control=sprite-week-selector) | The pixel week tile changes to the real native ISO week. |
+| 128 | [Duration Stepper](demo.html?control=sprite-duration-stepper) | An actual bounded duration changes in five-minute increments with a rotating pixel clock. |
+| 129 | [Interval Picker](demo.html?control=sprite-interval-picker) | The pixel marker tracks a real native interval in stepped seconds. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
