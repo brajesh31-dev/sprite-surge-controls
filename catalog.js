@@ -176,5 +176,8 @@ export const ITEMS=[
 {"slug": "sprite-text-area", "tag": "sprite-text-area", "title": "Text Area", "description": "A native multiline note with a real highlighted line gutter."},
 {"slug": "sprite-tag-entry", "tag": "sprite-tag-entry", "title": "Tag Entry", "description": "Add and remove genuine unique tags with pixel token controls."},
 {"slug": "sprite-file-picker", "tag": "sprite-file-picker", "title": "File Picker", "description": "Native local file selection with an original docking pixel sprite."},
-{"slug": "sprite-file-remove", "tag": "sprite-file-remove", "title": "File Remove", "description": "Remove an actual File from a local collection of pixel tickets."}
+{"slug": "sprite-file-remove", "tag": "sprite-file-remove", "title": "File Remove", "description": "Remove an actual File from a local collection of pixel tickets."},
+{"slug": "sprite-file-type-filter", "tag": "sprite-file-type-filter", "title": "File Type Filter", "description": "A pixel gate accepts matching local file extensions and rejects mismatches."},
+{"slug": "sprite-image-attachment", "tag": "sprite-image-attachment", "title": "Image Attachment", "description": "An actual local raster is decoded and previewed in a pixel frame."},
+{"slug": "sprite-local-import", "tag": "sprite-local-import", "title": "Local Import", "description": "Reads bounded UTF-8 text locally and shows the exact imported value."}
 ];
