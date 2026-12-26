@@ -101,5 +101,8 @@ export const ITEMS=[
 {"slug": "sprite-mobile-menu", "tag": "sprite-mobile-menu", "title": "Mobile Menu", "description": "Pixel hamburger bars become close controls as a real local navigation disclosure opens and closes."},
 {"slug": "sprite-search-reveal", "tag": "sprite-search-reveal", "title": "Search Reveal", "description": "The pixel magnifier unfolds a real native search field and emits a submitted query."},
 {"slug": "sprite-search-suggestions", "tag": "sprite-search-suggestions", "title": "Search Suggestions", "description": "Actual local prefix matches appear as pixel suggestions, selectable by mouse or keyboard."},
-{"slug": "sprite-history-back", "tag": "sprite-history-back", "title": "History Back", "description": "A pixel arrow moves backwards through actual local navigation history."}
+{"slug": "sprite-history-back", "tag": "sprite-history-back", "title": "History Back", "description": "A pixel arrow moves backwards through actual local navigation history."},
+{"slug": "sprite-history-forward", "tag": "sprite-history-forward", "title": "History Forward", "description": "A pixel arrow moves forward through actual supplied local navigation history."},
+{"slug": "sprite-scroll-to-top", "tag": "sprite-scroll-to-top", "title": "Scroll To Top", "description": "The pixel jump arrow resets real scroll position in a local or supplied target."},
+{"slug": "sprite-skip-link", "tag": "sprite-skip-link", "title": "Skip Link", "description": "The pixel skip arrow transfers keyboard focus to an actual content target."}
 ];
