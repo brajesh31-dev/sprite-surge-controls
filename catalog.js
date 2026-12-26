@@ -59,5 +59,8 @@ export const ITEMS=[
 {"slug": "sprite-size-picker", "tag": "sprite-size-picker", "title": "Size Picker", "description": "An original square pixel sprite grows to the real size selected by native radio choices."},
 {"slug": "sprite-aspect-ratio", "tag": "sprite-aspect-ratio", "title": "Aspect Ratio", "description": "An actual pixel frame changes width and height to match the native ratio."},
 {"slug": "sprite-playback-speed", "tag": "sprite-playback-speed", "title": "Playback Speed", "description": "Native playback rate changes the actual local pixel-preview duration; preview can pause."},
-{"slug": "sprite-difficulty-choice", "tag": "sprite-difficulty-choice", "title": "Difficulty Choice", "description": "Pixel challenge bars rise to the real native mode and expose its exact pace multiplier."}
+{"slug": "sprite-difficulty-choice", "tag": "sprite-difficulty-choice", "title": "Difficulty Choice", "description": "Pixel challenge bars rise to the real native mode and expose its exact pace multiplier."},
+{"slug": "sprite-step-level", "tag": "sprite-step-level", "title": "Step Level", "description": "Pixel cells rise and fall with the actual bounded native button stepper."},
+{"slug": "sprite-twin-range", "tag": "sprite-twin-range", "title": "Twin Range", "description": "Two pixel jaws move according to the actual independently constrained native range values."},
+{"slug": "sprite-hue-dial", "tag": "sprite-hue-dial", "title": "Hue Dial", "description": "The pixel needle and color sample follow the actual selected hue."}
 ];
