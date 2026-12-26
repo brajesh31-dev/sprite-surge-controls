@@ -125,5 +125,8 @@ export const ITEMS=[
 {"slug": "sprite-month-selector", "tag": "sprite-month-selector", "title": "Month Selector", "description": "A pixel month tile slides to the actual native month selection."},
 {"slug": "sprite-year-selector", "tag": "sprite-year-selector", "title": "Year Selector", "description": "Calendar digits slide in the actual bounded year direction."},
 {"slug": "sprite-time-picker", "tag": "sprite-time-picker", "title": "Time Picker", "description": "Pixel clock hands match the actual selected native time."},
-{"slug": "sprite-time-range", "tag": "sprite-time-range", "title": "Time Range", "description": "A pixel band follows the actual ordered same-day native time range and exact duration."}
+{"slug": "sprite-time-range", "tag": "sprite-time-range", "title": "Time Range", "description": "A pixel band follows the actual ordered same-day native time range and exact duration."},
+{"slug": "sprite-week-selector", "tag": "sprite-week-selector", "title": "Week Selector", "description": "The pixel week tile changes to the real native ISO week."},
+{"slug": "sprite-duration-stepper", "tag": "sprite-duration-stepper", "title": "Duration Stepper", "description": "An actual bounded duration changes in five-minute increments with a rotating pixel clock."},
+{"slug": "sprite-interval-picker", "tag": "sprite-interval-picker", "title": "Interval Picker", "description": "The pixel marker tracks a real native interval in stepped seconds."}
 ];
