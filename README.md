@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-132 of 218 planned controls. This number describes the source catalog, not release status.
+135 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -140,6 +140,9 @@
 | 130 | [Schedule Toggle](demo.html?control=sprite-schedule-toggle) | A pixel calendar mark snaps to the actual local schedule preference. |
 | 131 | [Frequency Picker](demo.html?control=sprite-frequency-picker) | The pixel recurrence ring pivots to the actual native recurrence choice. |
 | 132 | [Repeat Days](demo.html?control=sprite-repeat-days) | Pixel day cells rise according to the actual selected recurrence preset. |
+| 133 | [Calendar Navigation](demo.html?control=sprite-calendar-navigation) | Pixel calendar cells represent actual Gregorian month length while navigation crosses years. |
+| 134 | [Elapsed Time](demo.html?control=sprite-elapsed-time) | A pixel clock formats host-supplied elapsed seconds without simulating a live timer. |
+| 135 | [Deadline Indicator](demo.html?control=sprite-deadline-indicator) | The pixel flag and color state show the actual difference between supplied timestamps. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
