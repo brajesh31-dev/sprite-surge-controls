@@ -211,3 +211,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Draft Save | `npm install @brajesh31-dev/sprite-draft-save` | `<sprite-draft-save>` |
 | Draft Restore | `npm install @brajesh31-dev/sprite-draft-restore` | `<sprite-draft-restore>` |
 | Editable Label | `npm install @brajesh31-dev/sprite-editable-label` | `<sprite-editable-label>` |
+| List Search | `npm install @brajesh31-dev/sprite-list-search` | `<sprite-list-search>` |
+| Stable Sort | `npm install @brajesh31-dev/sprite-stable-sort` | `<sprite-stable-sort>` |
+| List Filter | `npm install @brajesh31-dev/sprite-list-filter` | `<sprite-list-filter>` |
