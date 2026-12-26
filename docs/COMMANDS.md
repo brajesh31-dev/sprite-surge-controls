@@ -133,3 +133,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Progress Stepper | `npm install @brajesh31-dev/sprite-progress-stepper` | `<sprite-progress-stepper>` |
 | Date Picker | `npm install @brajesh31-dev/sprite-date-picker` | `<sprite-date-picker>` |
 | Month Selector | `npm install @brajesh31-dev/sprite-month-selector` | `<sprite-month-selector>` |
+| Year Selector | `npm install @brajesh31-dev/sprite-year-selector` | `<sprite-year-selector>` |
+| Time Picker | `npm install @brajesh31-dev/sprite-time-picker` | `<sprite-time-picker>` |
+| Time Range | `npm install @brajesh31-dev/sprite-time-range` | `<sprite-time-range>` |
