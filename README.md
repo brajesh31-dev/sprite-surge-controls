@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-111 of 218 planned controls. This number describes the source catalog, not release status.
+114 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -119,6 +119,9 @@
 | 109 | [Carousel Flip](demo.html?control=sprite-carousel-flip) | Original pixel cards flip in either direction with the actual carousel index. |
 | 110 | [Pager Counter](demo.html?control=sprite-pager-counter) | The true page count derives from total items and page size, with actual range output. |
 | 111 | [Filter Reset](demo.html?control=sprite-filter-reset) | The pixel reset mark reverses when real selected filters are cleared together. |
+| 112 | [Tab Strip](demo.html?control=sprite-tab-strip) | A pixel cursor moves along three real horizontal tabs and switches actual panels. |
+| 113 | [Vertical Tabs](demo.html?control=sprite-vertical-tabs) | A vertical pixel marker follows real keyboard and pointer tab selection. |
+| 114 | [Anchor Jump](demo.html?control=sprite-anchor-jump) | Actual internal anchor jumps scroll a real container and focus the selected section. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
