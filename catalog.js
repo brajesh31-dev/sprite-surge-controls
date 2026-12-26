@@ -170,5 +170,8 @@ export const ITEMS=[
 {"slug": "sprite-numeric-input", "tag": "sprite-numeric-input", "title": "Numeric Input", "description": "A native number field with working bounded step keys."},
 {"slug": "sprite-phone-input", "tag": "sprite-phone-input", "title": "Phone Input", "description": "Pixel signal responds to real phone number format validation."},
 {"slug": "sprite-text-mask", "tag": "sprite-text-mask", "title": "Text Mask", "description": "Live inventory code mask with three distinct completion blocks."},
-{"slug": "sprite-required-field", "tag": "sprite-required-field", "title": "Required Field", "description": "A pixel lock opens only when the actual required value is valid."}
+{"slug": "sprite-required-field", "tag": "sprite-required-field", "title": "Required Field", "description": "A pixel lock opens only when the actual required value is valid."},
+{"slug": "sprite-validation-feedback", "tag": "sprite-validation-feedback", "title": "Validation Feedback", "description": "Three pixel seals genuinely reflect username rule validation."},
+{"slug": "sprite-code-input", "tag": "sprite-code-input", "title": "Code Input", "description": "A six-digit reference code fills real pixel slots."},
+{"slug": "sprite-text-area", "tag": "sprite-text-area", "title": "Text Area", "description": "A native multiline note with a real highlighted line gutter."}
 ];
