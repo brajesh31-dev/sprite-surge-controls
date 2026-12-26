@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-171 of 218 planned controls. This number describes the source catalog, not release status.
+174 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -179,6 +179,9 @@
 | 169 | [Phone Input](demo.html?control=sprite-phone-input) | Pixel signal responds to real phone number format validation. |
 | 170 | [Text Mask](demo.html?control=sprite-text-mask) | Live inventory code mask with three distinct completion blocks. |
 | 171 | [Required Field](demo.html?control=sprite-required-field) | A pixel lock opens only when the actual required value is valid. |
+| 172 | [Validation Feedback](demo.html?control=sprite-validation-feedback) | Three pixel seals genuinely reflect username rule validation. |
+| 173 | [Code Input](demo.html?control=sprite-code-input) | A six-digit reference code fills real pixel slots. |
+| 174 | [Text Area](demo.html?control=sprite-text-area) | A native multiline note with a real highlighted line gutter. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
