@@ -105,7 +105,10 @@
     "./sprite-drawer-slide": "./controls/sprite-drawer-slide.js",
     "./sprite-menu-drop": "./controls/sprite-menu-drop.js",
     "./sprite-context-popover": "./controls/sprite-context-popover.js",
-    "./sprite-tooltip-reveal": "./controls/sprite-tooltip-reveal.js"
+    "./sprite-tooltip-reveal": "./controls/sprite-tooltip-reveal.js",
+    "./sprite-breadcrumb-trail": "./controls/sprite-breadcrumb-trail.js",
+    "./sprite-page-warp": "./controls/sprite-page-warp.js",
+    "./sprite-mobile-menu": "./controls/sprite-mobile-menu.js"
   },
   "files": [
     "controls",
