@@ -213,7 +213,10 @@
     "./sprite-editable-label": "./controls/sprite-editable-label.js",
     "./sprite-list-search": "./controls/sprite-list-search.js",
     "./sprite-stable-sort": "./controls/sprite-stable-sort.js",
-    "./sprite-list-filter": "./controls/sprite-list-filter.js"
+    "./sprite-list-filter": "./controls/sprite-list-filter.js",
+    "./sprite-item-bookmark": "./controls/sprite-item-bookmark.js",
+    "./sprite-notice-dismiss": "./controls/sprite-notice-dismiss.js",
+    "./sprite-notice-undo": "./controls/sprite-notice-undo.js"
   },
   "files": [
     "controls",
