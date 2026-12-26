@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-93 of 218 planned controls. This number describes the source catalog, not release status.
+96 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -101,6 +101,9 @@
 | 91 | [Accordion Fold](demo.html?control=sprite-accordion-fold) | Pixel tabs fold open to show real single-open slotted accordion panels. |
 | 92 | [Disclosure Flag](demo.html?control=sprite-disclosure-flag) | A pixel flag rises and lowers with native details open and closed. |
 | 93 | [Drawer Slide](demo.html?control=sprite-drawer-slide) | A pixel door and native dialog open the actual drawer; Escape closes it and restores focus. |
+| 94 | [Menu Drop](demo.html?control=sprite-menu-drop) | A pixel chevron reverses as real local choices open and close, with native keyboard focus. |
+| 95 | [Context Popover](demo.html?control=sprite-context-popover) | Pixel speech bubbles move with an actual native contextual popover. |
+| 96 | [Tooltip Reveal](demo.html?control=sprite-tooltip-reveal) | A real helpful text tooltip bursts open on focus, hover or tap and dismisses on Escape. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
