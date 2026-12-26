@@ -96,7 +96,10 @@
     "./sprite-border-radius": "./controls/sprite-border-radius.js",
     "./sprite-text-size": "./controls/sprite-text-size.js",
     "./sprite-line-height": "./controls/sprite-line-height.js",
-    "./sprite-rotation-input": "./controls/sprite-rotation-input.js"
+    "./sprite-rotation-input": "./controls/sprite-rotation-input.js",
+    "./sprite-scale-input": "./controls/sprite-scale-input.js",
+    "./sprite-pan-offset": "./controls/sprite-pan-offset.js",
+    "./sprite-crop-bounds": "./controls/sprite-crop-bounds.js"
   },
   "files": [
     "controls",
