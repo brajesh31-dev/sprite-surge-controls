@@ -199,3 +199,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Row Selector | `npm install @brajesh31-dev/sprite-row-selector` | `<sprite-row-selector>` |
 | Form Reset | `npm install @brajesh31-dev/sprite-form-reset` | `<sprite-form-reset>` |
 | Drag Reorder | `npm install @brajesh31-dev/sprite-drag-reorder` | `<sprite-drag-reorder>` |
+| Keyboard Reorder | `npm install @brajesh31-dev/sprite-keyboard-reorder` | `<sprite-keyboard-reorder>` |
+| Chip Reorder | `npm install @brajesh31-dev/sprite-chip-reorder` | `<sprite-chip-reorder>` |
+| Item Swap | `npm install @brajesh31-dev/sprite-item-swap` | `<sprite-item-swap>` |
