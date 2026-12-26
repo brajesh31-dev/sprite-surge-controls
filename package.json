@@ -60,7 +60,10 @@
     "./sprite-sort-direction": "./controls/sprite-sort-direction.js",
     "./sprite-priority-choice": "./controls/sprite-priority-choice.js",
     "./sprite-status-picker": "./controls/sprite-status-picker.js",
-    "./sprite-mood-choice": "./controls/sprite-mood-choice.js"
+    "./sprite-mood-choice": "./controls/sprite-mood-choice.js",
+    "./sprite-icon-picker": "./controls/sprite-icon-picker.js",
+    "./sprite-emblem-choice": "./controls/sprite-emblem-choice.js",
+    "./sprite-avatar-picker": "./controls/sprite-avatar-picker.js"
   },
   "files": [
     "controls",
