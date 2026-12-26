@@ -123,7 +123,10 @@
     "./sprite-filter-reset": "./controls/sprite-filter-reset.js",
     "./sprite-tab-strip": "./controls/sprite-tab-strip.js",
     "./sprite-vertical-tabs": "./controls/sprite-vertical-tabs.js",
-    "./sprite-anchor-jump": "./controls/sprite-anchor-jump.js"
+    "./sprite-anchor-jump": "./controls/sprite-anchor-jump.js",
+    "./sprite-overflow-menu": "./controls/sprite-overflow-menu.js",
+    "./sprite-countdown-start": "./controls/sprite-countdown-start.js",
+    "./sprite-stopwatch": "./controls/sprite-stopwatch.js"
   },
   "files": [
     "controls",
