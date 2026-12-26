@@ -193,3 +193,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | JSON Validation | `npm install @brajesh31-dev/sprite-json-validation` | `<sprite-json-validation>` |
 | CSV Validation | `npm install @brajesh31-dev/sprite-csv-validation` | `<sprite-csv-validation>` |
 | Text Export | `npm install @brajesh31-dev/sprite-text-export` | `<sprite-text-export>` |
+| JSON Export | `npm install @brajesh31-dev/sprite-json-export` | `<sprite-json-export>` |
+| CSV Export | `npm install @brajesh31-dev/sprite-csv-export` | `<sprite-csv-export>` |
+| Record Select | `npm install @brajesh31-dev/sprite-record-select` | `<sprite-record-select>` |
