@@ -30,7 +30,10 @@
     "./sprite-confirm-gate": "./controls/sprite-confirm-gate.js",
     "./sprite-cancel-flick": "./controls/sprite-cancel-flick.js",
     "./sprite-reload-ring": "./controls/sprite-reload-ring.js",
-    "./sprite-retry-spark": "./controls/sprite-retry-spark.js"
+    "./sprite-retry-spark": "./controls/sprite-retry-spark.js",
+    "./sprite-expand-tile": "./controls/sprite-expand-tile.js",
+    "./sprite-collapse-tile": "./controls/sprite-collapse-tile.js",
+    "./sprite-motion-preference": "./controls/sprite-motion-preference.js"
   },
   "files": [
     "controls",
