@@ -145,3 +145,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Calendar Navigation | `npm install @brajesh31-dev/sprite-calendar-navigation` | `<sprite-calendar-navigation>` |
 | Elapsed Time | `npm install @brajesh31-dev/sprite-elapsed-time` | `<sprite-elapsed-time>` |
 | Deadline Indicator | `npm install @brajesh31-dev/sprite-deadline-indicator` | `<sprite-deadline-indicator>` |
+| Loading Pause | `npm install @brajesh31-dev/sprite-loading-pause` | `<sprite-loading-pause>` |
+| Buffer Range | `npm install @brajesh31-dev/sprite-buffer-range` | `<sprite-buffer-range>` |
+| Download Progress | `npm install @brajesh31-dev/sprite-download-progress` | `<sprite-download-progress>` |
