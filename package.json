@@ -72,7 +72,10 @@
     "./sprite-difficulty-choice": "./controls/sprite-difficulty-choice.js",
     "./sprite-step-level": "./controls/sprite-step-level.js",
     "./sprite-twin-range": "./controls/sprite-twin-range.js",
-    "./sprite-hue-dial": "./controls/sprite-hue-dial.js"
+    "./sprite-hue-dial": "./controls/sprite-hue-dial.js",
+    "./sprite-saturation-meter": "./controls/sprite-saturation-meter.js",
+    "./sprite-lightness-control": "./controls/sprite-lightness-control.js",
+    "./sprite-opacity-slider": "./controls/sprite-opacity-slider.js"
   },
   "files": [
     "controls",
