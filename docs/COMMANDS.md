@@ -127,3 +127,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Overflow Menu | `npm install @brajesh31-dev/sprite-overflow-menu` | `<sprite-overflow-menu>` |
 | Countdown Start | `npm install @brajesh31-dev/sprite-countdown-start` | `<sprite-countdown-start>` |
 | Stopwatch | `npm install @brajesh31-dev/sprite-stopwatch` | `<sprite-stopwatch>` |
+| Split Timer | `npm install @brajesh31-dev/sprite-split-timer` | `<sprite-split-timer>` |
+| Lap Counter | `npm install @brajesh31-dev/sprite-lap-counter` | `<sprite-lap-counter>` |
+| Progress Fill | `npm install @brajesh31-dev/sprite-progress-fill` | `<sprite-progress-fill>` |
