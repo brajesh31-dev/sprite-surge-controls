@@ -126,7 +126,10 @@
     "./sprite-anchor-jump": "./controls/sprite-anchor-jump.js",
     "./sprite-overflow-menu": "./controls/sprite-overflow-menu.js",
     "./sprite-countdown-start": "./controls/sprite-countdown-start.js",
-    "./sprite-stopwatch": "./controls/sprite-stopwatch.js"
+    "./sprite-stopwatch": "./controls/sprite-stopwatch.js",
+    "./sprite-split-timer": "./controls/sprite-split-timer.js",
+    "./sprite-lap-counter": "./controls/sprite-lap-counter.js",
+    "./sprite-progress-fill": "./controls/sprite-progress-fill.js"
   },
   "files": [
     "controls",
