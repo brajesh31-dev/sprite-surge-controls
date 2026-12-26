@@ -27,11 +27,11 @@ Fixed target: 218 independent controls. Entries are design intentions, not a cla
 23. Collapse Tile
 24. Motion Preference
 25. Privacy Pixel
-26. Select All
-27. Mixed Checkbox
-28. Active Tab Toggle
-29. Focus Mode
-30. Online Status
+26. Online Status
+27. Select All
+28. Mixed Checkbox
+29. Active Tab Toggle
+30. Focus Mode
 
 ## Selections
 31. Element Radio
