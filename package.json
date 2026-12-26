@@ -51,7 +51,10 @@
     "./sprite-anchor-grid": "./controls/sprite-anchor-grid.js",
     "./sprite-choice-chips": "./controls/sprite-choice-chips.js",
     "./sprite-select-counter": "./controls/sprite-select-counter.js",
-    "./sprite-category-filter": "./controls/sprite-category-filter.js"
+    "./sprite-category-filter": "./controls/sprite-category-filter.js",
+    "./sprite-theme-choice": "./controls/sprite-theme-choice.js",
+    "./sprite-font-choice": "./controls/sprite-font-choice.js",
+    "./sprite-language-selector": "./controls/sprite-language-selector.js"
   },
   "files": [
     "controls",
