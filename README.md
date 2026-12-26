@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-69 of 218 planned controls, not a completed release.
+72 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -98,6 +98,10 @@
 | [Contrast Checker](demo.html?control=sprite-contrast-checker) | Actual grayscale ink changes against white with computed WCAG contrast. |
 | [Zoom Dial](demo.html?control=sprite-zoom-dial) | The pixel sprite magnifies to the true native zoom percentage. |
 | [Angle Spinner](demo.html?control=sprite-angle-spinner) | A pixel needle rotates to the exact selected native angle. |
+
+| [Distance Stepper](demo.html?control=sprite-distance-stepper) | A pixel trail moves with actual bounded distance in 25-meter increments. |
+| [Quantity Stepper](demo.html?control=sprite-quantity-stepper) | Pixel inventory tiles appear or vanish according to the exact bounded count. |
+| [Coordinate Pad](demo.html?control=sprite-coordinate-pad) | The actual two-axis coordinate reticle follows pointer or native axis inputs. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
