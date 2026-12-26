@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-21 of 218 planned controls, not a completed release.
+24 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -34,6 +34,10 @@
 | [Cancel Flick](demo.html?control=sprite-cancel-flick) | The pending tile flicks away when canceled; restoring the action reverses the mechanism. |
 | [Reload Ring](demo.html?control=sprite-reload-ring) | Pixel arrows rotate on actual native refresh activation and emit an event containing the count. |
 | [Retry Spark](demo.html?control=sprite-retry-spark) | The sprite charges while a supplied async operation is running, then reports its real outcome. |
+
+| [Expand Tile](demo.html?control=sprite-expand-tile) | Pixel corners spread with a real slotted disclosure panel. |
+| [Collapse Tile](demo.html?control=sprite-collapse-tile) | Two pixel plates compress when real details are collapsed and expand when restored. |
+| [Motion Preference](demo.html?control=sprite-motion-preference) | Pixel speed lines retract with an actual local reduced-motion preference. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
