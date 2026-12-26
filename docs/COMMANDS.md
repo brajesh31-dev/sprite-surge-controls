@@ -100,3 +100,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Scale Input | `npm install @brajesh31-dev/sprite-scale-input` | `<sprite-scale-input>` |
 | Pan Offset | `npm install @brajesh31-dev/sprite-pan-offset` | `<sprite-pan-offset>` |
 | Crop Bounds | `npm install @brajesh31-dev/sprite-crop-bounds` | `<sprite-crop-bounds>` |
+| Accordion Fold | `npm install @brajesh31-dev/sprite-accordion-fold` | `<sprite-accordion-fold>` |
+| Disclosure Flag | `npm install @brajesh31-dev/sprite-disclosure-flag` | `<sprite-disclosure-flag>` |
+| Drawer Slide | `npm install @brajesh31-dev/sprite-drawer-slide` | `<sprite-drawer-slide>` |
