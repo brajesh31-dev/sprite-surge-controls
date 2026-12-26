@@ -223,7 +223,11 @@
     "./sprite-review-revoke": "./controls/sprite-review-revoke.js",
     "./sprite-action-history": "./controls/sprite-action-history.js",
     "./sprite-selection-count": "./controls/sprite-selection-count.js",
-    "./sprite-local-toggle-group": "./controls/sprite-local-toggle-group.js"
+    "./sprite-local-toggle-group": "./controls/sprite-local-toggle-group.js",
+    "./sprite-range-reset": "./controls/sprite-range-reset.js",
+    "./sprite-focus-reset": "./controls/sprite-focus-reset.js",
+    "./sprite-value-restore": "./controls/sprite-value-restore.js",
+    "./sprite-final-review": "./controls/sprite-final-review.js"
   },
   "files": [
     "controls",
