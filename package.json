@@ -12,7 +12,10 @@
   "exports": {
     "./sprite-blink-switch": "./controls/sprite-blink-switch.js",
     "./sprite-pixel-check-burst": "./controls/sprite-pixel-check-burst.js",
-    "./sprite-star-seek": "./controls/sprite-star-seek.js"
+    "./sprite-star-seek": "./controls/sprite-star-seek.js",
+    "./sprite-charge-action": "./controls/sprite-charge-action.js",
+    "./sprite-double-dash": "./controls/sprite-double-dash.js",
+    "./sprite-toggle-shield": "./controls/sprite-toggle-shield.js"
   },
   "files": [
     "controls",
