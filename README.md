@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-102 of 218 planned controls. This number describes the source catalog, not release status.
+105 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -110,6 +110,9 @@
 | 100 | [Search Reveal](demo.html?control=sprite-search-reveal) | The pixel magnifier unfolds a real native search field and emits a submitted query. |
 | 101 | [Search Suggestions](demo.html?control=sprite-search-suggestions) | Actual local prefix matches appear as pixel suggestions, selectable by mouse or keyboard. |
 | 102 | [History Back](demo.html?control=sprite-history-back) | A pixel arrow moves backwards through actual local navigation history. |
+| 103 | [History Forward](demo.html?control=sprite-history-forward) | A pixel arrow moves forward through actual supplied local navigation history. |
+| 104 | [Scroll To Top](demo.html?control=sprite-scroll-to-top) | The pixel jump arrow resets real scroll position in a local or supplied target. |
+| 105 | [Skip Link](demo.html?control=sprite-skip-link) | The pixel skip arrow transfers keyboard focus to an actual content target. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
