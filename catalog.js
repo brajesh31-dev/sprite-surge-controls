@@ -113,5 +113,8 @@ export const ITEMS=[
 {"slug": "sprite-filter-reset", "tag": "sprite-filter-reset", "title": "Filter Reset", "description": "The pixel reset mark reverses when real selected filters are cleared together."},
 {"slug": "sprite-tab-strip", "tag": "sprite-tab-strip", "title": "Tab Strip", "description": "A pixel cursor moves along three real horizontal tabs and switches actual panels."},
 {"slug": "sprite-vertical-tabs", "tag": "sprite-vertical-tabs", "title": "Vertical Tabs", "description": "A vertical pixel marker follows real keyboard and pointer tab selection."},
-{"slug": "sprite-anchor-jump", "tag": "sprite-anchor-jump", "title": "Anchor Jump", "description": "Actual internal anchor jumps scroll a real container and focus the selected section."}
+{"slug": "sprite-anchor-jump", "tag": "sprite-anchor-jump", "title": "Anchor Jump", "description": "Actual internal anchor jumps scroll a real container and focus the selected section."},
+{"slug": "sprite-overflow-menu", "tag": "sprite-overflow-menu", "title": "Overflow Menu", "description": "Pixel dots rearrange to reveal actual keyboard-accessible action choices."},
+{"slug": "sprite-countdown-start", "tag": "sprite-countdown-start", "title": "Countdown Start", "description": "Pixel sand and progress shrink with a real monotonic pausable countdown."},
+{"slug": "sprite-stopwatch", "tag": "sprite-stopwatch", "title": "Stopwatch", "description": "Pixel watch hand tracks actual elapsed time with pause and reset."}
 ];
