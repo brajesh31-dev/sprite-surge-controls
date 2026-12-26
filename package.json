@@ -219,7 +219,11 @@
     "./sprite-notice-undo": "./controls/sprite-notice-undo.js",
     "./sprite-checklist-review": "./controls/sprite-checklist-review.js",
     "./sprite-checklist-reset": "./controls/sprite-checklist-reset.js",
-    "./sprite-review-confirm": "./controls/sprite-review-confirm.js"
+    "./sprite-review-confirm": "./controls/sprite-review-confirm.js",
+    "./sprite-review-revoke": "./controls/sprite-review-revoke.js",
+    "./sprite-action-history": "./controls/sprite-action-history.js",
+    "./sprite-selection-count": "./controls/sprite-selection-count.js",
+    "./sprite-local-toggle-group": "./controls/sprite-local-toggle-group.js"
   },
   "files": [
     "controls",
