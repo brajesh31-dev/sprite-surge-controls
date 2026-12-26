@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-207 of 218 planned controls. This number describes the source catalog, not release status.
+210 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -215,6 +215,9 @@
 | 205 | [Item Bookmark](demo.html?control=sprite-item-bookmark) | Actual per-record bookmarks with animated pixel ribbons. |
 | 206 | [Notice Dismiss](demo.html?control=sprite-notice-dismiss) | A local notice genuinely disappears through stepped pixel motion. |
 | 207 | [Notice Undo](demo.html?control=sprite-notice-undo) | Restore the exact original local notice with a reversible fold. |
+| 208 | [Checklist Review](demo.html?control=sprite-checklist-review) | Actual checklist completion gates a revocable reviewed state. |
+| 209 | [Checklist Reset](demo.html?control=sprite-checklist-reset) | Clears actual checked states without removing any checkpoint. |
+| 210 | [Review Confirm](demo.html?control=sprite-review-confirm) | Explicit acknowledgment and confirmation of supplied local summary. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
