@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-180 of 218 planned controls. This number describes the source catalog, not release status.
+183 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -188,6 +188,9 @@
 | 178 | [File Type Filter](demo.html?control=sprite-file-type-filter) | A pixel gate accepts matching local file extensions and rejects mismatches. |
 | 179 | [Image Attachment](demo.html?control=sprite-image-attachment) | An actual local raster is decoded and previewed in a pixel frame. |
 | 180 | [Local Import](demo.html?control=sprite-local-import) | Reads bounded UTF-8 text locally and shows the exact imported value. |
+| 181 | [JSON Validation](demo.html?control=sprite-json-validation) | Pixel braces reflect genuine JSON parsing, without execution. |
+| 182 | [CSV Validation](demo.html?control=sprite-csv-validation) | A pixel grid reflects strict CSV parsing and consistent column counts. |
+| 183 | [Text Export](demo.html?control=sprite-text-export) | A pixel download chute exports exact UTF-8 local text. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
