@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-75 of 218 planned controls, not a completed release.
+78 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -106,6 +106,10 @@
 | [Balance Slider](demo.html?control=sprite-balance-slider) | A pixel scale tilts with the true conserved 100-point allocation. |
 | [Volume Meter](demo.html?control=sprite-volume-meter) | Pixel sound waves show the actual local volume preference. No audio is played. |
 | [Speed Dial](demo.html?control=sprite-speed-dial) | Pixel tachometer needle follows the actual selected target speed. |
+
+| [Temperature Dial](demo.html?control=sprite-temperature-dial) | Actual thermometer fill follows Celsius and displays calculated Fahrenheit. |
+| [Percentage Meter](demo.html?control=sprite-percentage-meter) | Pixel fill and tip follow the exact native percentage. |
+| [Allocation Split](demo.html?control=sprite-allocation-split) | Pixel stock units move between two real bins while total quantity remains twelve. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
