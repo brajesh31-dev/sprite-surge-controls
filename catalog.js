@@ -134,5 +134,8 @@ export const ITEMS=[
 {"slug": "sprite-repeat-days", "tag": "sprite-repeat-days", "title": "Repeat Days", "description": "Pixel day cells rise according to the actual selected recurrence preset."},
 {"slug": "sprite-calendar-navigation", "tag": "sprite-calendar-navigation", "title": "Calendar Navigation", "description": "Pixel calendar cells represent actual Gregorian month length while navigation crosses years."},
 {"slug": "sprite-elapsed-time", "tag": "sprite-elapsed-time", "title": "Elapsed Time", "description": "A pixel clock formats host-supplied elapsed seconds without simulating a live timer."},
-{"slug": "sprite-deadline-indicator", "tag": "sprite-deadline-indicator", "title": "Deadline Indicator", "description": "The pixel flag and color state show the actual difference between supplied timestamps."}
+{"slug": "sprite-deadline-indicator", "tag": "sprite-deadline-indicator", "title": "Deadline Indicator", "description": "The pixel flag and color state show the actual difference between supplied timestamps."},
+{"slug": "sprite-loading-pause", "tag": "sprite-loading-pause", "title": "Loading Pause", "description": "Real pause and resume preference controls a host-supplied progress sample, without inventing network activity."},
+{"slug": "sprite-buffer-range", "tag": "sprite-buffer-range", "title": "Buffer Range", "description": "The native seek is bounded by real supplied buffered extent on a pixel track."},
+{"slug": "sprite-download-progress", "tag": "sprite-download-progress", "title": "Download Progress", "description": "Pixel byte progress reflects only host-reported received and total bytes."}
 ];
