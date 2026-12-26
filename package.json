@@ -189,7 +189,10 @@
     "./sprite-file-remove": "./controls/sprite-file-remove.js",
     "./sprite-file-type-filter": "./controls/sprite-file-type-filter.js",
     "./sprite-image-attachment": "./controls/sprite-image-attachment.js",
-    "./sprite-local-import": "./controls/sprite-local-import.js"
+    "./sprite-local-import": "./controls/sprite-local-import.js",
+    "./sprite-json-validation": "./controls/sprite-json-validation.js",
+    "./sprite-csv-validation": "./controls/sprite-csv-validation.js",
+    "./sprite-text-export": "./controls/sprite-text-export.js"
   },
   "files": [
     "controls",
