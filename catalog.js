@@ -209,5 +209,9 @@ export const ITEMS=[
 {"slug": "sprite-notice-undo", "tag": "sprite-notice-undo", "title": "Notice Undo", "description": "Restore the exact original local notice with a reversible fold."},
 {"slug": "sprite-checklist-review", "tag": "sprite-checklist-review", "title": "Checklist Review", "description": "Actual checklist completion gates a revocable reviewed state."},
 {"slug": "sprite-checklist-reset", "tag": "sprite-checklist-reset", "title": "Checklist Reset", "description": "Clears actual checked states without removing any checkpoint."},
-{"slug": "sprite-review-confirm", "tag": "sprite-review-confirm", "title": "Review Confirm", "description": "Explicit acknowledgment and confirmation of supplied local summary."}
+{"slug": "sprite-review-confirm", "tag": "sprite-review-confirm", "title": "Review Confirm", "description": "Explicit acknowledgment and confirmation of supplied local summary."},
+{"slug": "sprite-review-revoke", "tag": "sprite-review-revoke", "title": "Review Revoke", "description": "Revoke and restore a real local review state with a pixel stamp."},
+{"slug": "sprite-action-history", "tag": "sprite-action-history", "title": "Action History", "description": "A genuine bounded edit history with actual undo."},
+{"slug": "sprite-selection-count", "tag": "sprite-selection-count", "title": "Selection Count", "description": "Native token selection count with Select All and Clear All."},
+{"slug": "sprite-local-toggle-group", "tag": "sprite-local-toggle-group", "title": "Local Toggle Group", "description": "Independent real local preference states drive pixel rails."}
 ];
