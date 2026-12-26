@@ -136,3 +136,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Year Selector | `npm install @brajesh31-dev/sprite-year-selector` | `<sprite-year-selector>` |
 | Time Picker | `npm install @brajesh31-dev/sprite-time-picker` | `<sprite-time-picker>` |
 | Time Range | `npm install @brajesh31-dev/sprite-time-range` | `<sprite-time-range>` |
+| Week Selector | `npm install @brajesh31-dev/sprite-week-selector` | `<sprite-week-selector>` |
+| Duration Stepper | `npm install @brajesh31-dev/sprite-duration-stepper` | `<sprite-duration-stepper>` |
+| Interval Picker | `npm install @brajesh31-dev/sprite-interval-picker` | `<sprite-interval-picker>` |
