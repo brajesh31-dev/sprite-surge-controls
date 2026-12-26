@@ -197,5 +197,8 @@ export const ITEMS=[
 {"slug": "sprite-add-item", "tag": "sprite-add-item", "title": "Add Item", "description": "Adds genuine named items with stable unique IDs and a pixel arrival."},
 {"slug": "sprite-remove-confirm", "tag": "sprite-remove-confirm", "title": "Remove Confirm", "description": "A staged local removal requires an explicit confirmation."},
 {"slug": "sprite-undo-removal", "tag": "sprite-undo-removal", "title": "Undo Removal", "description": "Restore actual removed items in original positions."},
-{"slug": "sprite-rename-field", "tag": "sprite-rename-field", "title": "Rename Field", "description": "Rename a genuine value with independent draft and confirmation."}
+{"slug": "sprite-rename-field", "tag": "sprite-rename-field", "title": "Rename Field", "description": "Rename a genuine value with independent draft and confirmation."},
+{"slug": "sprite-draft-save", "tag": "sprite-draft-save", "title": "Draft Save", "description": "Explicit local draft storage with a pixel save cartridge."},
+{"slug": "sprite-draft-restore", "tag": "sprite-draft-restore", "title": "Draft Restore", "description": "Restores actual locally saved or caller-supplied draft content."},
+{"slug": "sprite-editable-label", "tag": "sprite-editable-label", "title": "Editable Label", "description": "Inline label editing with real Enter, blur and Escape semantics."}
 ];
