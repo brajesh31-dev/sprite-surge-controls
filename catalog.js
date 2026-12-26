@@ -71,5 +71,8 @@ export const ITEMS=[
 {"slug": "sprite-angle-spinner", "tag": "sprite-angle-spinner", "title": "Angle Spinner", "description": "A pixel needle rotates to the exact selected native angle."},
 {"slug": "sprite-distance-stepper", "tag": "sprite-distance-stepper", "title": "Distance Stepper", "description": "A pixel trail moves with actual bounded distance in 25-meter increments."},
 {"slug": "sprite-quantity-stepper", "tag": "sprite-quantity-stepper", "title": "Quantity Stepper", "description": "Pixel inventory tiles appear or vanish according to the exact bounded count."},
-{"slug": "sprite-coordinate-pad", "tag": "sprite-coordinate-pad", "title": "Coordinate Pad", "description": "The actual two-axis coordinate reticle follows pointer or native axis inputs."}
+{"slug": "sprite-coordinate-pad", "tag": "sprite-coordinate-pad", "title": "Coordinate Pad", "description": "The actual two-axis coordinate reticle follows pointer or native axis inputs."},
+{"slug": "sprite-balance-slider", "tag": "sprite-balance-slider", "title": "Balance Slider", "description": "A pixel scale tilts with the true conserved 100-point allocation."},
+{"slug": "sprite-volume-meter", "tag": "sprite-volume-meter", "title": "Volume Meter", "description": "Pixel sound waves show the actual local volume preference. No audio is played."},
+{"slug": "sprite-speed-dial", "tag": "sprite-speed-dial", "title": "Speed Dial", "description": "Pixel tachometer needle follows the actual selected target speed."}
 ];
