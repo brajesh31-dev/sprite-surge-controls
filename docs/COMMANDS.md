@@ -163,3 +163,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Image Fit Choice | `npm install @brajesh31-dev/sprite-image-fit-choice` | `<sprite-image-fit-choice>` |
 | Caption Position | `npm install @brajesh31-dev/sprite-caption-position` | `<sprite-caption-position>` |
 | Layer Visibility | `npm install @brajesh31-dev/sprite-layer-visibility` | `<sprite-layer-visibility>` |
+| Focus Distance | `npm install @brajesh31-dev/sprite-focus-distance` | `<sprite-focus-distance>` |
+| Text Align | `npm install @brajesh31-dev/sprite-text-align` | `<sprite-text-align>` |
+| Text Case | `npm install @brajesh31-dev/sprite-text-case` | `<sprite-text-case>` |
