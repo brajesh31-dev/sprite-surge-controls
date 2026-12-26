@@ -89,5 +89,8 @@ export const ITEMS=[
 {"slug": "sprite-rotation-input", "tag": "sprite-rotation-input", "title": "Rotation Input", "description": "An original pixel tile rotates to the exact signed native angle."},
 {"slug": "sprite-scale-input", "tag": "sprite-scale-input", "title": "Scale Input", "description": "The pixel sprite scales to the actual native hundredth-step factor."},
 {"slug": "sprite-pan-offset", "tag": "sprite-pan-offset", "title": "Pan Offset", "description": "An original pixel panorama translates under its clipped frame by the real selected offset."},
-{"slug": "sprite-crop-bounds", "tag": "sprite-crop-bounds", "title": "Crop Bounds", "description": "Two independently constrained native crop bounds mask a real original pixel image."}
+{"slug": "sprite-crop-bounds", "tag": "sprite-crop-bounds", "title": "Crop Bounds", "description": "Two independently constrained native crop bounds mask a real original pixel image."},
+{"slug": "sprite-accordion-fold", "tag": "sprite-accordion-fold", "title": "Accordion Fold", "description": "Pixel tabs fold open to show real single-open slotted accordion panels."},
+{"slug": "sprite-disclosure-flag", "tag": "sprite-disclosure-flag", "title": "Disclosure Flag", "description": "A pixel flag rises and lowers with native details open and closed."},
+{"slug": "sprite-drawer-slide", "tag": "sprite-drawer-slide", "title": "Drawer Slide", "description": "A pixel door and native dialog open the actual drawer; Escape closes it and restores focus."}
 ];
