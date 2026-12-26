@@ -165,7 +165,10 @@
     "./sprite-layer-visibility": "./controls/sprite-layer-visibility.js",
     "./sprite-focus-distance": "./controls/sprite-focus-distance.js",
     "./sprite-text-align": "./controls/sprite-text-align.js",
-    "./sprite-text-case": "./controls/sprite-text-case.js"
+    "./sprite-text-case": "./controls/sprite-text-case.js",
+    "./sprite-bold-preference": "./controls/sprite-bold-preference.js",
+    "./sprite-underline-switch": "./controls/sprite-underline-switch.js",
+    "./sprite-font-weight": "./controls/sprite-font-weight.js"
   },
   "files": [
     "controls",
