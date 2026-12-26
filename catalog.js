@@ -122,5 +122,8 @@ export const ITEMS=[
 {"slug": "sprite-progress-fill", "tag": "sprite-progress-fill", "title": "Progress Fill", "description": "A real progress element supplied by the host fills with original pixel motion."},
 {"slug": "sprite-progress-stepper", "tag": "sprite-progress-stepper", "title": "Progress Stepper", "description": "Pixel progress rises and falls according to actual completed stages."},
 {"slug": "sprite-date-picker", "tag": "sprite-date-picker", "title": "Date Picker", "description": "Pixel calendar day flips to the real native date."},
-{"slug": "sprite-month-selector", "tag": "sprite-month-selector", "title": "Month Selector", "description": "A pixel month tile slides to the actual native month selection."}
+{"slug": "sprite-month-selector", "tag": "sprite-month-selector", "title": "Month Selector", "description": "A pixel month tile slides to the actual native month selection."},
+{"slug": "sprite-year-selector", "tag": "sprite-year-selector", "title": "Year Selector", "description": "Calendar digits slide in the actual bounded year direction."},
+{"slug": "sprite-time-picker", "tag": "sprite-time-picker", "title": "Time Picker", "description": "Pixel clock hands match the actual selected native time."},
+{"slug": "sprite-time-range", "tag": "sprite-time-range", "title": "Time Range", "description": "A pixel band follows the actual ordered same-day native time range and exact duration."}
 ];
