@@ -187,3 +187,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Tag Entry | `npm install @brajesh31-dev/sprite-tag-entry` | `<sprite-tag-entry>` |
 | File Picker | `npm install @brajesh31-dev/sprite-file-picker` | `<sprite-file-picker>` |
 | File Remove | `npm install @brajesh31-dev/sprite-file-remove` | `<sprite-file-remove>` |
+| File Type Filter | `npm install @brajesh31-dev/sprite-file-type-filter` | `<sprite-file-type-filter>` |
+| Image Attachment | `npm install @brajesh31-dev/sprite-image-attachment` | `<sprite-image-attachment>` |
+| Local Import | `npm install @brajesh31-dev/sprite-local-import` | `<sprite-local-import>` |
