@@ -53,5 +53,8 @@ export const ITEMS=[
 {"slug": "sprite-mood-choice", "tag": "sprite-mood-choice", "title": "Mood Choice", "description": "Three original pixel expressions lift with the actual mood selection."},
 {"slug": "sprite-icon-picker", "tag": "sprite-icon-picker", "title": "Icon Picker", "description": "Original pixel glyphs move as the actual native icon choice changes."},
 {"slug": "sprite-emblem-choice", "tag": "sprite-emblem-choice", "title": "Emblem Choice", "description": "Distinct pixel badge emblems brighten and expand with real selection."},
-{"slug": "sprite-avatar-picker", "tag": "sprite-avatar-picker", "title": "Avatar Picker", "description": "Three original pixel portraits lift when the native avatar selection changes."}
+{"slug": "sprite-avatar-picker", "tag": "sprite-avatar-picker", "title": "Avatar Picker", "description": "Three original pixel portraits lift when the native avatar selection changes."},
+{"slug": "sprite-tag-multi-select", "tag": "sprite-tag-multi-select", "title": "Tag Multi Select", "description": "Unique actual tags snap into pixel chips when added and can be removed individually."},
+{"slug": "sprite-weekday-picker", "tag": "sprite-weekday-picker", "title": "Weekday Picker", "description": "Pixel calendar cells rise to match actual independent day selections."},
+{"slug": "sprite-size-picker", "tag": "sprite-size-picker", "title": "Size Picker", "description": "An original square pixel sprite grows to the real size selected by native radio choices."}
 ];
