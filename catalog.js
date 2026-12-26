@@ -62,5 +62,8 @@ export const ITEMS=[
 {"slug": "sprite-difficulty-choice", "tag": "sprite-difficulty-choice", "title": "Difficulty Choice", "description": "Pixel challenge bars rise to the real native mode and expose its exact pace multiplier."},
 {"slug": "sprite-step-level", "tag": "sprite-step-level", "title": "Step Level", "description": "Pixel cells rise and fall with the actual bounded native button stepper."},
 {"slug": "sprite-twin-range", "tag": "sprite-twin-range", "title": "Twin Range", "description": "Two pixel jaws move according to the actual independently constrained native range values."},
-{"slug": "sprite-hue-dial", "tag": "sprite-hue-dial", "title": "Hue Dial", "description": "The pixel needle and color sample follow the actual selected hue."}
+{"slug": "sprite-hue-dial", "tag": "sprite-hue-dial", "title": "Hue Dial", "description": "The pixel needle and color sample follow the actual selected hue."},
+{"slug": "sprite-saturation-meter", "tag": "sprite-saturation-meter", "title": "Saturation Meter", "description": "Pixel pigment uses the real selected HSL saturation."},
+{"slug": "sprite-lightness-control", "tag": "sprite-lightness-control", "title": "Lightness Control", "description": "The original pixel lantern and rays change actual lightness and intensity."},
+{"slug": "sprite-opacity-slider", "tag": "sprite-opacity-slider", "title": "Opacity Slider", "description": "A pixel ghost becomes transparent at the real native opacity value."}
 ];
