@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-195 of 218 planned controls. This number describes the source catalog, not release status.
+198 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -203,6 +203,9 @@
 | 193 | [Slot Allocation](demo.html?control=sprite-slot-allocation) | Transfer conserved units between two genuine pixel slot trays. |
 | 194 | [Capacity Counter](demo.html?control=sprite-capacity-counter) | Bounded integer capacity displayed by original pixel charge cells. |
 | 195 | [Add Item](demo.html?control=sprite-add-item) | Adds genuine named items with stable unique IDs and a pixel arrival. |
+| 196 | [Remove Confirm](demo.html?control=sprite-remove-confirm) | A staged local removal requires an explicit confirmation. |
+| 197 | [Undo Removal](demo.html?control=sprite-undo-removal) | Restore actual removed items in original positions. |
+| 198 | [Rename Field](demo.html?control=sprite-rename-field) | Rename a genuine value with independent draft and confirmation. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
