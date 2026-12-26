@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-198 of 218 planned controls. This number describes the source catalog, not release status.
+201 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -206,6 +206,9 @@
 | 196 | [Remove Confirm](demo.html?control=sprite-remove-confirm) | A staged local removal requires an explicit confirmation. |
 | 197 | [Undo Removal](demo.html?control=sprite-undo-removal) | Restore actual removed items in original positions. |
 | 198 | [Rename Field](demo.html?control=sprite-rename-field) | Rename a genuine value with independent draft and confirmation. |
+| 199 | [Draft Save](demo.html?control=sprite-draft-save) | Explicit local draft storage with a pixel save cartridge. |
+| 200 | [Draft Restore](demo.html?control=sprite-draft-restore) | Restores actual locally saved or caller-supplied draft content. |
+| 201 | [Editable Label](demo.html?control=sprite-editable-label) | Inline label editing with real Enter, blur and Escape semantics. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
