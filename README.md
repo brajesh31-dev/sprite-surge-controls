@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-27 of 218 planned controls, not a completed release.
+30 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -42,6 +42,10 @@
 | [Privacy Pixel](demo.html?control=sprite-privacy-pixel) | The actual displayed text is masked by pixel blocks and revealed as the blocks break apart. |
 | [Online Status](demo.html?control=sprite-online-status) | A pixel marker travels between native online, away and busy availability options. |
 | [Select All](demo.html?control=sprite-select-all) | Three pixel cells assemble according to actual individual and mixed checkbox selections. |
+
+| [Mixed Checkbox](demo.html?control=sprite-mixed-checkbox) | Pixel strokes represent the actual three native checkbox states: mixed, checked and unchecked. |
+| [Active Tab Toggle](demo.html?control=sprite-active-tab-toggle) | A pixel cursor moves to the actual selected tab; arrow keys switch real panels. |
+| [Focus Mode](demo.html?control=sprite-focus-mode) | Pixel corners converge as secondary slotted information is hidden by a real local focus preference. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
