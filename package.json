@@ -168,7 +168,10 @@
     "./sprite-text-case": "./controls/sprite-text-case.js",
     "./sprite-bold-preference": "./controls/sprite-bold-preference.js",
     "./sprite-underline-switch": "./controls/sprite-underline-switch.js",
-    "./sprite-font-weight": "./controls/sprite-font-weight.js"
+    "./sprite-font-weight": "./controls/sprite-font-weight.js",
+    "./sprite-letter-spacing": "./controls/sprite-letter-spacing.js",
+    "./sprite-text-wrap": "./controls/sprite-text-wrap.js",
+    "./sprite-character-limit": "./controls/sprite-character-limit.js"
   },
   "files": [
     "controls",
