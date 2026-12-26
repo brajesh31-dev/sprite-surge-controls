@@ -200,5 +200,8 @@ export const ITEMS=[
 {"slug": "sprite-rename-field", "tag": "sprite-rename-field", "title": "Rename Field", "description": "Rename a genuine value with independent draft and confirmation."},
 {"slug": "sprite-draft-save", "tag": "sprite-draft-save", "title": "Draft Save", "description": "Explicit local draft storage with a pixel save cartridge."},
 {"slug": "sprite-draft-restore", "tag": "sprite-draft-restore", "title": "Draft Restore", "description": "Restores actual locally saved or caller-supplied draft content."},
-{"slug": "sprite-editable-label", "tag": "sprite-editable-label", "title": "Editable Label", "description": "Inline label editing with real Enter, blur and Escape semantics."}
+{"slug": "sprite-editable-label", "tag": "sprite-editable-label", "title": "Editable Label", "description": "Inline label editing with real Enter, blur and Escape semantics."},
+{"slug": "sprite-list-search", "tag": "sprite-list-search", "title": "List Search", "description": "Native search reveals the actual matching element records."},
+{"slug": "sprite-stable-sort", "tag": "sprite-stable-sort", "title": "Stable Sort", "description": "Real record sorting with stable ties and pixel-bar movement."},
+{"slug": "sprite-list-filter", "tag": "sprite-list-filter", "title": "List Filter", "description": "Native category checkboxes filter the true matching record set."}
 ];
