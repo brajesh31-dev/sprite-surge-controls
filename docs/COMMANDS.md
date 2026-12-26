@@ -130,3 +130,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Split Timer | `npm install @brajesh31-dev/sprite-split-timer` | `<sprite-split-timer>` |
 | Lap Counter | `npm install @brajesh31-dev/sprite-lap-counter` | `<sprite-lap-counter>` |
 | Progress Fill | `npm install @brajesh31-dev/sprite-progress-fill` | `<sprite-progress-fill>` |
+| Progress Stepper | `npm install @brajesh31-dev/sprite-progress-stepper` | `<sprite-progress-stepper>` |
+| Date Picker | `npm install @brajesh31-dev/sprite-date-picker` | `<sprite-date-picker>` |
+| Month Selector | `npm install @brajesh31-dev/sprite-month-selector` | `<sprite-month-selector>` |
