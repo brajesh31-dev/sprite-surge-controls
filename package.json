@@ -87,7 +87,10 @@
     "./sprite-speed-dial": "./controls/sprite-speed-dial.js",
     "./sprite-temperature-dial": "./controls/sprite-temperature-dial.js",
     "./sprite-percentage-meter": "./controls/sprite-percentage-meter.js",
-    "./sprite-allocation-split": "./controls/sprite-allocation-split.js"
+    "./sprite-allocation-split": "./controls/sprite-allocation-split.js",
+    "./sprite-threshold-input": "./controls/sprite-threshold-input.js",
+    "./sprite-dial-tick-snap": "./controls/sprite-dial-tick-snap.js",
+    "./sprite-frame-index": "./controls/sprite-frame-index.js"
   },
   "files": [
     "controls",
