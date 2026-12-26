@@ -117,7 +117,10 @@
     "./sprite-skip-link": "./controls/sprite-skip-link.js",
     "./sprite-section-navigator": "./controls/sprite-section-navigator.js",
     "./sprite-page-jump": "./controls/sprite-page-jump.js",
-    "./sprite-step-navigator": "./controls/sprite-step-navigator.js"
+    "./sprite-step-navigator": "./controls/sprite-step-navigator.js",
+    "./sprite-carousel-flip": "./controls/sprite-carousel-flip.js",
+    "./sprite-pager-counter": "./controls/sprite-pager-counter.js",
+    "./sprite-filter-reset": "./controls/sprite-filter-reset.js"
   },
   "files": [
     "controls",
