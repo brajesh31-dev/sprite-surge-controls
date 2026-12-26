@@ -188,5 +188,8 @@ export const ITEMS=[
 {"slug": "sprite-record-select", "tag": "sprite-record-select", "title": "Record Select", "description": "Native selection of one record ID with original pixel icons."},
 {"slug": "sprite-row-selector", "tag": "sprite-row-selector", "title": "Row Selector", "description": "Independent native row selection with exact ID state."},
 {"slug": "sprite-form-reset", "tag": "sprite-form-reset", "title": "Form Reset", "description": "A pixel rewind action resets the actual associated form."},
-{"slug": "sprite-drag-reorder", "tag": "sprite-drag-reorder", "title": "Drag Reorder", "description": "Real drag and drop ordering with accessible arrow alternatives."}
+{"slug": "sprite-drag-reorder", "tag": "sprite-drag-reorder", "title": "Drag Reorder", "description": "Real drag and drop ordering with accessible arrow alternatives."},
+{"slug": "sprite-keyboard-reorder", "tag": "sprite-keyboard-reorder", "title": "Keyboard Reorder", "description": "Arrow navigation and Alt+Arrow perform real reorder operations."},
+{"slug": "sprite-chip-reorder", "tag": "sprite-chip-reorder", "title": "Chip Reorder", "description": "Select and shift actual pixel token positions."},
+{"slug": "sprite-item-swap", "tag": "sprite-item-swap", "title": "Item Swap", "description": "Two original pixel items exchange slots without duplication."}
 ];
