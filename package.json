@@ -48,7 +48,10 @@
     "./sprite-rating-hearts": "./controls/sprite-rating-hearts.js",
     "./sprite-half-star-rating": "./controls/sprite-half-star-rating.js",
     "./sprite-compass-direction": "./controls/sprite-compass-direction.js",
-    "./sprite-anchor-grid": "./controls/sprite-anchor-grid.js"
+    "./sprite-anchor-grid": "./controls/sprite-anchor-grid.js",
+    "./sprite-choice-chips": "./controls/sprite-choice-chips.js",
+    "./sprite-select-counter": "./controls/sprite-select-counter.js",
+    "./sprite-category-filter": "./controls/sprite-category-filter.js"
   },
   "files": [
     "controls",
