@@ -144,7 +144,10 @@
     "./sprite-repeat-days": "./controls/sprite-repeat-days.js",
     "./sprite-calendar-navigation": "./controls/sprite-calendar-navigation.js",
     "./sprite-elapsed-time": "./controls/sprite-elapsed-time.js",
-    "./sprite-deadline-indicator": "./controls/sprite-deadline-indicator.js"
+    "./sprite-deadline-indicator": "./controls/sprite-deadline-indicator.js",
+    "./sprite-loading-pause": "./controls/sprite-loading-pause.js",
+    "./sprite-buffer-range": "./controls/sprite-buffer-range.js",
+    "./sprite-download-progress": "./controls/sprite-download-progress.js"
   },
   "files": [
     "controls",
