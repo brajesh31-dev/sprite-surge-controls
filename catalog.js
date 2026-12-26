@@ -191,5 +191,8 @@ export const ITEMS=[
 {"slug": "sprite-drag-reorder", "tag": "sprite-drag-reorder", "title": "Drag Reorder", "description": "Real drag and drop ordering with accessible arrow alternatives."},
 {"slug": "sprite-keyboard-reorder", "tag": "sprite-keyboard-reorder", "title": "Keyboard Reorder", "description": "Arrow navigation and Alt+Arrow perform real reorder operations."},
 {"slug": "sprite-chip-reorder", "tag": "sprite-chip-reorder", "title": "Chip Reorder", "description": "Select and shift actual pixel token positions."},
-{"slug": "sprite-item-swap", "tag": "sprite-item-swap", "title": "Item Swap", "description": "Two original pixel items exchange slots without duplication."}
+{"slug": "sprite-item-swap", "tag": "sprite-item-swap", "title": "Item Swap", "description": "Two original pixel items exchange slots without duplication."},
+{"slug": "sprite-slot-allocation", "tag": "sprite-slot-allocation", "title": "Slot Allocation", "description": "Transfer conserved units between two genuine pixel slot trays."},
+{"slug": "sprite-capacity-counter", "tag": "sprite-capacity-counter", "title": "Capacity Counter", "description": "Bounded integer capacity displayed by original pixel charge cells."},
+{"slug": "sprite-add-item", "tag": "sprite-add-item", "title": "Add Item", "description": "Adds genuine named items with stable unique IDs and a pixel arrival."}
 ];
