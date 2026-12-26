@@ -204,7 +204,10 @@
     "./sprite-item-swap": "./controls/sprite-item-swap.js",
     "./sprite-slot-allocation": "./controls/sprite-slot-allocation.js",
     "./sprite-capacity-counter": "./controls/sprite-capacity-counter.js",
-    "./sprite-add-item": "./controls/sprite-add-item.js"
+    "./sprite-add-item": "./controls/sprite-add-item.js",
+    "./sprite-remove-confirm": "./controls/sprite-remove-confirm.js",
+    "./sprite-undo-removal": "./controls/sprite-undo-removal.js",
+    "./sprite-rename-field": "./controls/sprite-rename-field.js"
   },
   "files": [
     "controls",
