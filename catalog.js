@@ -30,7 +30,10 @@ export const ITEMS=[
 {"slug": "sprite-mixed-checkbox", "tag": "sprite-mixed-checkbox", "title": "Mixed Checkbox", "description": "Pixel strokes represent the actual three native checkbox states: mixed, checked and unchecked."},
 {"slug": "sprite-active-tab-toggle", "tag": "sprite-active-tab-toggle", "title": "Active Tab Toggle", "description": "A pixel cursor moves to the actual selected tab; arrow keys switch real panels."},
 {"slug": "sprite-focus-mode", "tag": "sprite-focus-mode", "title": "Focus Mode", "description": "Pixel corners converge as secondary slotted information is hidden by a real local focus preference."},
-{"slug": "sprite-element-radio", "tag": "sprite-element-radio", "title": "Element Radio", "description": "Three original pixel elemental poses move with actual native radio selection."},
-{"slug": "sprite-color-swatch", "tag": "sprite-color-swatch", "title": "Color Swatch", "description": "A pixel marker lands under the selected real hex color."},
-{"slug": "sprite-three-way-switch", "tag": "sprite-three-way-switch", "title": "Three-way Switch", "description": "A pixel carrier travels to the exact native low, auto or high selection."}
+{"slug": "sprite-element-radio", "tag": "sprite-element-radio", "title": "Element Radio", "version":2, "description": "Three original pixel elemental poses move with actual native radio selection."},
+{"slug": "sprite-color-swatch", "tag": "sprite-color-swatch", "title": "Color Swatch", "version":2, "description": "A pixel marker lands under the selected real hex color."},
+{"slug": "sprite-three-way-switch", "tag": "sprite-three-way-switch", "title": "Three-way Switch", "description": "A pixel carrier travels to the exact native low, auto or high selection."},
+{"slug": "sprite-segmented-gauge", "tag": "sprite-segmented-gauge", "title": "Segmented Gauge", "description": "Pixel segments rise to the actual native Eco, Balanced or Max choice."},
+{"slug": "sprite-dropdown-token", "tag": "sprite-dropdown-token", "title": "Dropdown Token", "description": "The selected original token sprite swaps only as the native select value changes."},
+{"slug": "sprite-rating-hearts", "tag": "sprite-rating-hearts", "title": "Rating Hearts", "version":2, "description": "Five pixel hearts fill and rise exactly to the native radio rating."}
 ];
