@@ -201,7 +201,10 @@
     "./sprite-drag-reorder": "./controls/sprite-drag-reorder.js",
     "./sprite-keyboard-reorder": "./controls/sprite-keyboard-reorder.js",
     "./sprite-chip-reorder": "./controls/sprite-chip-reorder.js",
-    "./sprite-item-swap": "./controls/sprite-item-swap.js"
+    "./sprite-item-swap": "./controls/sprite-item-swap.js",
+    "./sprite-slot-allocation": "./controls/sprite-slot-allocation.js",
+    "./sprite-capacity-counter": "./controls/sprite-capacity-counter.js",
+    "./sprite-add-item": "./controls/sprite-add-item.js"
   },
   "files": [
     "controls",
