@@ -148,3 +148,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Loading Pause | `npm install @brajesh31-dev/sprite-loading-pause` | `<sprite-loading-pause>` |
 | Buffer Range | `npm install @brajesh31-dev/sprite-buffer-range` | `<sprite-buffer-range>` |
 | Download Progress | `npm install @brajesh31-dev/sprite-download-progress` | `<sprite-download-progress>` |
+| Upload Progress | `npm install @brajesh31-dev/sprite-upload-progress` | `<sprite-upload-progress>` |
+| Task Completion | `npm install @brajesh31-dev/sprite-task-completion` | `<sprite-task-completion>` |
+| Image Compare | `npm install @brajesh31-dev/sprite-image-compare` | `<sprite-image-compare>` |
