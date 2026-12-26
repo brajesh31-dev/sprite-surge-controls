@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-165 of 218 planned controls. This number describes the source catalog, not release status.
+168 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -173,6 +173,9 @@
 | 163 | [Password Reveal](demo.html?control=sprite-password-reveal) | A reversible pixel shutter reveals the actual native password field. |
 | 164 | [Value Copy](demo.html?control=sprite-value-copy) | Copies editable text with an accurate clipboard confirmation. |
 | 165 | [Input Clear](demo.html?control=sprite-input-clear) | Clears actual text with a pixel trail and reversible Undo. |
+| 166 | [Email Input](demo.html?control=sprite-email-input) | A pixel envelope seals when native email validation passes. |
+| 167 | [URL Input](demo.html?control=sprite-url-input) | A pixel bridge links valid HTTP(S) URLs without contacting them. |
+| 168 | [Numeric Input](demo.html?control=sprite-numeric-input) | A native number field with working bounded step keys. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
