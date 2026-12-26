@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-189 of 218 planned controls. This number describes the source catalog, not release status.
+192 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -197,6 +197,9 @@
 | 187 | [Row Selector](demo.html?control=sprite-row-selector) | Independent native row selection with exact ID state. |
 | 188 | [Form Reset](demo.html?control=sprite-form-reset) | A pixel rewind action resets the actual associated form. |
 | 189 | [Drag Reorder](demo.html?control=sprite-drag-reorder) | Real drag and drop ordering with accessible arrow alternatives. |
+| 190 | [Keyboard Reorder](demo.html?control=sprite-keyboard-reorder) | Arrow navigation and Alt+Arrow perform real reorder operations. |
+| 191 | [Chip Reorder](demo.html?control=sprite-chip-reorder) | Select and shift actual pixel token positions. |
+| 192 | [Item Swap](demo.html?control=sprite-item-swap) | Two original pixel items exchange slots without duplication. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
