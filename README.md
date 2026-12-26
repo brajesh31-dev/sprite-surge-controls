@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-12 of 218 planned controls, not a completed release.
+15 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -22,6 +22,10 @@
 | [Lock Cell](demo.html?control=sprite-lock-cell) | A pixel latch slides into the case when the real local lock preference is enabled. |
 | [Undo Warp](demo.html?control=sprite-undo-warp) | A backwards pixel warp steps through actual local history until its first value. |
 | [Redo Portal](demo.html?control=sprite-redo-portal) | A forward pixel portal steps through actual redo history until its final value. |
+
+| [Visibility Lens](demo.html?control=sprite-visibility-lens) | Pixel eyelids separate to reveal actual slotted details and close on reversal. |
+| [Pin Badge](demo.html?control=sprite-pin-badge) | A pixel pin drives into a paper tile as the real pinned preference is selected. |
+| [Notification Bell](demo.html?control=sprite-notification-bell) | The pixel bell swings and the damper retracts when the real notification preference is enabled. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
