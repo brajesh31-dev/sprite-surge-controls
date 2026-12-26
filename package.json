@@ -135,7 +135,10 @@
     "./sprite-month-selector": "./controls/sprite-month-selector.js",
     "./sprite-year-selector": "./controls/sprite-year-selector.js",
     "./sprite-time-picker": "./controls/sprite-time-picker.js",
-    "./sprite-time-range": "./controls/sprite-time-range.js"
+    "./sprite-time-range": "./controls/sprite-time-range.js",
+    "./sprite-week-selector": "./controls/sprite-week-selector.js",
+    "./sprite-duration-stepper": "./controls/sprite-duration-stepper.js",
+    "./sprite-interval-picker": "./controls/sprite-interval-picker.js"
   },
   "files": [
     "controls",
