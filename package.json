@@ -156,7 +156,10 @@
     "./sprite-clip-end": "./controls/sprite-clip-end.js",
     "./sprite-frame-stepper": "./controls/sprite-frame-stepper.js",
     "./sprite-play-pause": "./controls/sprite-play-pause.js",
-    "./sprite-loop-preference": "./controls/sprite-loop-preference.js"
+    "./sprite-loop-preference": "./controls/sprite-loop-preference.js",
+    "./sprite-playback-direction": "./controls/sprite-playback-direction.js",
+    "./sprite-timeline-zoom": "./controls/sprite-timeline-zoom.js",
+    "./sprite-subtitle-toggle": "./controls/sprite-subtitle-toggle.js"
   },
   "files": [
     "controls",
