@@ -92,5 +92,8 @@ export const ITEMS=[
 {"slug": "sprite-crop-bounds", "tag": "sprite-crop-bounds", "title": "Crop Bounds", "description": "Two independently constrained native crop bounds mask a real original pixel image."},
 {"slug": "sprite-accordion-fold", "tag": "sprite-accordion-fold", "title": "Accordion Fold", "description": "Pixel tabs fold open to show real single-open slotted accordion panels."},
 {"slug": "sprite-disclosure-flag", "tag": "sprite-disclosure-flag", "title": "Disclosure Flag", "description": "A pixel flag rises and lowers with native details open and closed."},
-{"slug": "sprite-drawer-slide", "tag": "sprite-drawer-slide", "title": "Drawer Slide", "description": "A pixel door and native dialog open the actual drawer; Escape closes it and restores focus."}
+{"slug": "sprite-drawer-slide", "tag": "sprite-drawer-slide", "title": "Drawer Slide", "description": "A pixel door and native dialog open the actual drawer; Escape closes it and restores focus."},
+{"slug": "sprite-menu-drop", "tag": "sprite-menu-drop", "title": "Menu Drop", "description": "A pixel chevron reverses as real local choices open and close, with native keyboard focus."},
+{"slug": "sprite-context-popover", "tag": "sprite-context-popover", "title": "Context Popover", "description": "Pixel speech bubbles move with an actual native contextual popover."},
+{"slug": "sprite-tooltip-reveal", "tag": "sprite-tooltip-reveal", "title": "Tooltip Reveal", "description": "A real helpful text tooltip bursts open on focus, hover or tap and dismisses on Escape."}
 ];
