@@ -177,7 +177,10 @@
     "./sprite-input-clear": "./controls/sprite-input-clear.js",
     "./sprite-email-input": "./controls/sprite-email-input.js",
     "./sprite-url-input": "./controls/sprite-url-input.js",
-    "./sprite-numeric-input": "./controls/sprite-numeric-input.js"
+    "./sprite-numeric-input": "./controls/sprite-numeric-input.js",
+    "./sprite-phone-input": "./controls/sprite-phone-input.js",
+    "./sprite-text-mask": "./controls/sprite-text-mask.js",
+    "./sprite-required-field": "./controls/sprite-required-field.js"
   },
   "files": [
     "controls",
