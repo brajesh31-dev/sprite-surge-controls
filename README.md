@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-214 of 218 planned controls. This number describes the source catalog, not release status.
+218 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -222,6 +222,10 @@
 | 212 | [Action History](demo.html?control=sprite-action-history) | A genuine bounded edit history with actual undo. |
 | 213 | [Selection Count](demo.html?control=sprite-selection-count) | Native token selection count with Select All and Clear All. |
 | 214 | [Local Toggle Group](demo.html?control=sprite-local-toggle-group) | Independent real local preference states drive pixel rails. |
+| 215 | [Range Reset](demo.html?control=sprite-range-reset) | A native range returns to its real configured baseline. |
+| 216 | [Focus Reset](demo.html?control=sprite-focus-reset) | Genuine keyboard focus restoration without altering current selection. |
+| 217 | [Value Restore](demo.html?control=sprite-value-restore) | Capture and restore the exact in-memory value snapshot. |
+| 218 | [Final Review](demo.html?control=sprite-final-review) | Confirm a real local selection snapshot; edits invalidate approval. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
