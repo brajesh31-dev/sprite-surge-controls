@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-123 of 218 planned controls. This number describes the source catalog, not release status.
+126 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -131,6 +131,9 @@
 | 121 | [Progress Stepper](demo.html?control=sprite-progress-stepper) | Pixel progress rises and falls according to actual completed stages. |
 | 122 | [Date Picker](demo.html?control=sprite-date-picker) | Pixel calendar day flips to the real native date. |
 | 123 | [Month Selector](demo.html?control=sprite-month-selector) | A pixel month tile slides to the actual native month selection. |
+| 124 | [Year Selector](demo.html?control=sprite-year-selector) | Calendar digits slide in the actual bounded year direction. |
+| 125 | [Time Picker](demo.html?control=sprite-time-picker) | Pixel clock hands match the actual selected native time. |
+| 126 | [Time Range](demo.html?control=sprite-time-range) | A pixel band follows the actual ordered same-day native time range and exact duration. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
