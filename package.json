@@ -21,7 +21,10 @@
     "./sprite-mute-echo": "./controls/sprite-mute-echo.js",
     "./sprite-lock-cell": "./controls/sprite-lock-cell.js",
     "./sprite-undo-warp": "./controls/sprite-undo-warp.js",
-    "./sprite-redo-portal": "./controls/sprite-redo-portal.js"
+    "./sprite-redo-portal": "./controls/sprite-redo-portal.js",
+    "./sprite-visibility-lens": "./controls/sprite-visibility-lens.js",
+    "./sprite-pin-badge": "./controls/sprite-pin-badge.js",
+    "./sprite-notification-bell": "./controls/sprite-notification-bell.js"
   },
   "files": [
     "controls",
