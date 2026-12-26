@@ -118,3 +118,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Section Navigator | `npm install @brajesh31-dev/sprite-section-navigator` | `<sprite-section-navigator>` |
 | Page Jump | `npm install @brajesh31-dev/sprite-page-jump` | `<sprite-page-jump>` |
 | Step Navigator | `npm install @brajesh31-dev/sprite-step-navigator` | `<sprite-step-navigator>` |
+| Carousel Flip | `npm install @brajesh31-dev/sprite-carousel-flip` | `<sprite-carousel-flip>` |
+| Pager Counter | `npm install @brajesh31-dev/sprite-pager-counter` | `<sprite-pager-counter>` |
+| Filter Reset | `npm install @brajesh31-dev/sprite-filter-reset` | `<sprite-filter-reset>` |
