@@ -167,5 +167,8 @@ export const ITEMS=[
 {"slug": "sprite-input-clear", "tag": "sprite-input-clear", "title": "Input Clear", "description": "Clears actual text with a pixel trail and reversible Undo."},
 {"slug": "sprite-email-input", "tag": "sprite-email-input", "title": "Email Input", "description": "A pixel envelope seals when native email validation passes."},
 {"slug": "sprite-url-input", "tag": "sprite-url-input", "title": "URL Input", "description": "A pixel bridge links valid HTTP(S) URLs without contacting them."},
-{"slug": "sprite-numeric-input", "tag": "sprite-numeric-input", "title": "Numeric Input", "description": "A native number field with working bounded step keys."}
+{"slug": "sprite-numeric-input", "tag": "sprite-numeric-input", "title": "Numeric Input", "description": "A native number field with working bounded step keys."},
+{"slug": "sprite-phone-input", "tag": "sprite-phone-input", "title": "Phone Input", "description": "Pixel signal responds to real phone number format validation."},
+{"slug": "sprite-text-mask", "tag": "sprite-text-mask", "title": "Text Mask", "description": "Live inventory code mask with three distinct completion blocks."},
+{"slug": "sprite-required-field", "tag": "sprite-required-field", "title": "Required Field", "description": "A pixel lock opens only when the actual required value is valid."}
 ];
