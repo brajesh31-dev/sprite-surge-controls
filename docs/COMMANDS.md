@@ -220,3 +220,7 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Checklist Review | `npm install @brajesh31-dev/sprite-checklist-review` | `<sprite-checklist-review>` |
 | Checklist Reset | `npm install @brajesh31-dev/sprite-checklist-reset` | `<sprite-checklist-reset>` |
 | Review Confirm | `npm install @brajesh31-dev/sprite-review-confirm` | `<sprite-review-confirm>` |
+| Review Revoke | `npm install @brajesh31-dev/sprite-review-revoke` | `<sprite-review-revoke>` |
+| Action History | `npm install @brajesh31-dev/sprite-action-history` | `<sprite-action-history>` |
+| Selection Count | `npm install @brajesh31-dev/sprite-selection-count` | `<sprite-selection-count>` |
+| Local Toggle Group | `npm install @brajesh31-dev/sprite-local-toggle-group` | `<sprite-local-toggle-group>` |
