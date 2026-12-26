@@ -206,5 +206,8 @@ export const ITEMS=[
 {"slug": "sprite-list-filter", "tag": "sprite-list-filter", "title": "List Filter", "description": "Native category checkboxes filter the true matching record set."},
 {"slug": "sprite-item-bookmark", "tag": "sprite-item-bookmark", "title": "Item Bookmark", "description": "Actual per-record bookmarks with animated pixel ribbons."},
 {"slug": "sprite-notice-dismiss", "tag": "sprite-notice-dismiss", "title": "Notice Dismiss", "description": "A local notice genuinely disappears through stepped pixel motion."},
-{"slug": "sprite-notice-undo", "tag": "sprite-notice-undo", "title": "Notice Undo", "description": "Restore the exact original local notice with a reversible fold."}
+{"slug": "sprite-notice-undo", "tag": "sprite-notice-undo", "title": "Notice Undo", "description": "Restore the exact original local notice with a reversible fold."},
+{"slug": "sprite-checklist-review", "tag": "sprite-checklist-review", "title": "Checklist Review", "description": "Actual checklist completion gates a revocable reviewed state."},
+{"slug": "sprite-checklist-reset", "tag": "sprite-checklist-reset", "title": "Checklist Reset", "description": "Clears actual checked states without removing any checkpoint."},
+{"slug": "sprite-review-confirm", "tag": "sprite-review-confirm", "title": "Review Confirm", "description": "Explicit acknowledgment and confirmation of supplied local summary."}
 ];
