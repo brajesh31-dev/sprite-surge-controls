@@ -146,5 +146,8 @@ export const ITEMS=[
 {"slug": "sprite-clip-end", "tag": "sprite-clip-end", "title": "Clip End", "description": "The right pixel trim edge follows the real native end timestamp."},
 {"slug": "sprite-frame-stepper", "tag": "sprite-frame-stepper", "title": "Frame Stepper", "description": "Pixel timeline cursor follows the exact configurable frame index."},
 {"slug": "sprite-play-pause", "tag": "sprite-play-pause", "title": "Play Pause", "description": "The pixel sprite advances only during actual local playback and pauses at the real time."},
-{"slug": "sprite-loop-preference", "tag": "sprite-loop-preference", "title": "Loop Preference", "description": "The native repeat choice changes the true iteration count of an opted-in pixel preview."}
+{"slug": "sprite-loop-preference", "tag": "sprite-loop-preference", "title": "Loop Preference", "description": "The native repeat choice changes the true iteration count of an opted-in pixel preview."},
+{"slug": "sprite-playback-direction", "tag": "sprite-playback-direction", "title": "Playback Direction", "description": "The pixel arrow flips with a real forward or reverse native choice and optional preview."},
+{"slug": "sprite-timeline-zoom", "tag": "sprite-timeline-zoom", "title": "Timeline Zoom", "description": "Pixel ticks scale to actual pixels-per-second settings."},
+{"slug": "sprite-subtitle-toggle", "tag": "sprite-subtitle-toggle", "title": "Subtitle Toggle", "description": "The real slotted subtitle appears or disappears according to the native checkbox."}
 ];
