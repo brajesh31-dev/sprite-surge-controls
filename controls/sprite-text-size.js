@@ -1,0 +1,10 @@
+/** Text Size — actual font-size slider for a local pixel-caption sample. MIT */
+export class SpriteTextSize extends HTMLElement{
+ static formAssociated=true;#i;#v=18;
+ constructor(){super();this.#i=this.attachInternals();let s=this.attachShadow({mode:'open'});s.innerHTML=`<style>
+ :host{display:block;width:min(100%,246px);font:700 12px/1.3 system-ui;color:#252134}*{box-sizing:border-box}.sample{height:60px;border:2px solid #252134;background:#fff8ec;display:grid;place-items:center;overflow:hidden;font:950 var(--size,18px)/1 monospace;letter-spacing:-.06em;transition:font-size .16s steps(4,end);text-shadow:2px 2px #ffe15c}.sample span{white-space:nowrap}label{display:flex;justify-content:space-between;gap:5px;margin-top:6px;font-weight:900}input{width:100%;accent-color:#514471}input:focus-visible{outline:3px solid #514471;outline-offset:3px}output{font:850 11px monospace;color:#67576c}@media(prefers-reduced-motion:reduce){.sample{transition:none!important}}
+ </style><div class="sample"><span>POW!</span></div><label for="size">Text size <output>18px</output></label><input id="size" type="range" min="12" max="36" step="1">`;let i=s.querySelector('input');i.oninput=()=>{this.value=+i.value;this.dispatchEvent(new Event('input',{bubbles:true,composed:true}))};i.onchange=()=>this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}
+ connectedCallback(){this.#paint()}get value(){return this.#v}set value(v){if(Number.isFinite(+v)){this.#v=Math.max(12,Math.min(36,Math.round(+v)));this.#paint()}}formResetCallback(){this.value=18}formStateRestoreCallback(v){this.value=v}formDisabledCallback(d){this.#paint(d)}
+ #paint(d=this.hasAttribute('disabled')||this.matches(':disabled')){let s=this.shadowRoot,i=s.querySelector('input');i.value=this.value;i.disabled=d;s.querySelector('.sample').style.setProperty('--size',this.value+'px');s.querySelector('output').textContent=this.value+'px';this.#i.setFormValue(String(this.value))}
+}
+if(!customElements.get('sprite-text-size'))customElements.define('sprite-text-size',SpriteTextSize);
