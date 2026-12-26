@@ -216,7 +216,10 @@
     "./sprite-list-filter": "./controls/sprite-list-filter.js",
     "./sprite-item-bookmark": "./controls/sprite-item-bookmark.js",
     "./sprite-notice-dismiss": "./controls/sprite-notice-dismiss.js",
-    "./sprite-notice-undo": "./controls/sprite-notice-undo.js"
+    "./sprite-notice-undo": "./controls/sprite-notice-undo.js",
+    "./sprite-checklist-review": "./controls/sprite-checklist-review.js",
+    "./sprite-checklist-reset": "./controls/sprite-checklist-reset.js",
+    "./sprite-review-confirm": "./controls/sprite-review-confirm.js"
   },
   "files": [
     "controls",
