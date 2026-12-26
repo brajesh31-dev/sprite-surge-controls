@@ -1,0 +1,11 @@
+/** Year Selector — true bounded calendar year and reversible pixel digit tile. MIT */
+export class SpriteYearSelector extends HTMLElement{
+ static formAssociated=true;#i;#v=2026;
+ constructor(){super();this.#i=this.attachInternals();let s=this.attachShadow({mode:'open'});s.innerHTML=`<style>
+ :host{display:block;width:min(100%,246px);font:700 12px/1.3 system-ui;color:#252134}*{box-sizing:border-box}.row{display:flex;align-items:center;gap:5px}button{width:34px;height:36px;flex:none;border:2px solid #252134;background:#fff8ec;box-shadow:2px 2px #514471;color:inherit;font:900 17px monospace;cursor:pointer}button:disabled{opacity:.4}button:focus-visible{outline:3px solid #514471;outline-offset:2px}.tile{flex:1;height:38px;border:3px solid #252134;background:#ffe15c;box-shadow:3px 3px #514471;display:grid;place-items:center;overflow:hidden}output{font:950 18px monospace;color:#514471}
+ </style><div class="row"><button class="prev" type="button" aria-label="Previous year">−</button><div class="tile"><output>2026</output></div><button class="next" type="button" aria-label="Next year">+</button></div>`;s.querySelector('.prev').onclick=()=>this.#step(-1);s.querySelector('.next').onclick=()=>this.#step(1)}
+ connectedCallback(){this.#paint()}get value(){return this.#v}set value(v){if(Number.isFinite(+v)){this.#v=Math.max(1900,Math.min(2100,Math.round(+v)));this.#paint()}}formResetCallback(){this.value=2026}formStateRestoreCallback(v){this.value=v}formDisabledCallback(d){this.#paint(d)}
+ #step(n){let old=this.value;this.value=old+n;if(old===this.value)return;let o=this.shadowRoot.querySelector('output');o.getAnimations().forEach(a=>a.cancel());if(!matchMedia('(prefers-reduced-motion: reduce)').matches)o.animate([{transform:'translateY('+n*13+'px)',opacity:.2},{transform:'none',opacity:1}],{duration:170,easing:'steps(4,end)'});this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}
+ #paint(d=this.hasAttribute('disabled')||this.matches(':disabled')){let s=this.shadowRoot;s.querySelector('.prev').disabled=d||this.value===1900;s.querySelector('.next').disabled=d||this.value===2100;s.querySelector('output').textContent=this.value;this.#i.setFormValue(String(this.value))}
+}
+if(!customElements.get('sprite-year-selector'))customElements.define('sprite-year-selector',SpriteYearSelector);
