@@ -24,7 +24,10 @@
     "./sprite-redo-portal": "./controls/sprite-redo-portal.js",
     "./sprite-visibility-lens": "./controls/sprite-visibility-lens.js",
     "./sprite-pin-badge": "./controls/sprite-pin-badge.js",
-    "./sprite-notification-bell": "./controls/sprite-notification-bell.js"
+    "./sprite-notification-bell": "./controls/sprite-notification-bell.js",
+    "./sprite-pause-frame": "./controls/sprite-pause-frame.js",
+    "./sprite-copy-rune": "./controls/sprite-copy-rune.js",
+    "./sprite-confirm-gate": "./controls/sprite-confirm-gate.js"
   },
   "files": [
     "controls",
