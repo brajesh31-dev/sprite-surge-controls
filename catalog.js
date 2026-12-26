@@ -110,5 +110,8 @@ export const ITEMS=[
 {"slug": "sprite-step-navigator", "tag": "sprite-step-navigator", "title": "Step Navigator", "description": "Pixel tiles rise and settle according to the real bounded current step."},
 {"slug": "sprite-carousel-flip", "tag": "sprite-carousel-flip", "title": "Carousel Flip", "description": "Original pixel cards flip in either direction with the actual carousel index."},
 {"slug": "sprite-pager-counter", "tag": "sprite-pager-counter", "title": "Pager Counter", "description": "The true page count derives from total items and page size, with actual range output."},
-{"slug": "sprite-filter-reset", "tag": "sprite-filter-reset", "title": "Filter Reset", "description": "The pixel reset mark reverses when real selected filters are cleared together."}
+{"slug": "sprite-filter-reset", "tag": "sprite-filter-reset", "title": "Filter Reset", "description": "The pixel reset mark reverses when real selected filters are cleared together."},
+{"slug": "sprite-tab-strip", "tag": "sprite-tab-strip", "title": "Tab Strip", "description": "A pixel cursor moves along three real horizontal tabs and switches actual panels."},
+{"slug": "sprite-vertical-tabs", "tag": "sprite-vertical-tabs", "title": "Vertical Tabs", "description": "A vertical pixel marker follows real keyboard and pointer tab selection."},
+{"slug": "sprite-anchor-jump", "tag": "sprite-anchor-jump", "title": "Anchor Jump", "description": "Actual internal anchor jumps scroll a real container and focus the selected section."}
 ];
