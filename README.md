@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-141 of 218 planned controls. This number describes the source catalog, not release status.
+144 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -149,6 +149,9 @@
 | 139 | [Upload Progress](demo.html?control=sprite-upload-progress) | Pixel transmitted-byte progress reflects only host-supplied sent and total bytes. |
 | 140 | [Task Completion](demo.html?control=sprite-task-completion) | Pixel checks follow actual independently selected tasks and true completion count. |
 | 141 | [Image Compare](demo.html?control=sprite-image-compare) | A pixel divider reveals the actual native split between two original artwork treatments. |
+| 142 | [Frame Scrubber](demo.html?control=sprite-frame-scrubber) | Native scrubber steps through twelve original pixel squash-and-stretch positions. |
+| 143 | [Clip Start](demo.html?control=sprite-clip-start) | The pixel trim edge follows an actual native start timestamp. |
+| 144 | [Clip End](demo.html?control=sprite-clip-end) | The right pixel trim edge follows the real native end timestamp. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
