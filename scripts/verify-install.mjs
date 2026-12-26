@@ -13,7 +13,7 @@ try{
  assert.deepEqual(names,[...ITEMS.map(x=>'brajesh31-dev-'+x.slug+'-'+version+'.tgz'),'brajesh31-dev-sprite-surge-controls-'+version+'.tgz'].sort());
  await writeFile(join(install,'package.json'),'{"name":"sprite-install-verification","version":"1.0.0","private":true}\n');
  await writeFile(join(install,'.npmrc'),'registry=https://npm.pkg.github.com\noffline=true\nignore-scripts=true\naudit=false\nfund=false\n');
- execFileSync('npm',['install','--offline','--ignore-scripts','--no-audit','--no-fund','--registry=https://npm.pkg.github.com',...names.map(f=>join(out,f))],{cwd:install,stdio:'inherit'});
+ execFileSync('npm',['install','--offline','--ignore-scripts','--no-audit','--no-fund','--registry=https://npm.pkg.github.com','--cache',join(install,'.npm-cache'),...names.map(f=>join(out,f))],{cwd:install,stdio:'inherit'});
  const scope=join(install,'node_modules','@brajesh31-dev');
  for(const x of ITEMS){let p=join(scope,x.slug),source=await readFile(join(root,'controls',x.slug+'.js'));assert.deepEqual(await readFile(join(p,x.slug+'.js')),source);assert.deepEqual(await readFile(join(scope,'sprite-surge-controls','controls',x.slug+'.js')),source);let pkg=JSON.parse(await readFile(join(p,'package.json'),'utf8'));assert.equal(pkg.name,'@brajesh31-dev/'+x.slug);assert.equal(pkg.version,version);assert.equal(pkg.dependencies,undefined);assert.equal(pkg.exports['.'],'./'+x.slug+'.js');}
  const umbrella=JSON.parse(await readFile(join(scope,'sprite-surge-controls','package.json'),'utf8'));assert.equal(umbrella.name,'@brajesh31-dev/sprite-surge-controls');assert.equal(umbrella.version,version);assert.equal(umbrella.dependencies,undefined);assert.equal(Object.keys(umbrella.exports).length,ITEMS.length);
