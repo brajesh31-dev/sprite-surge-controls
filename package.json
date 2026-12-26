@@ -18,7 +18,10 @@
     "./sprite-toggle-shield": "./controls/sprite-toggle-shield.js",
     "./sprite-heart-favorite": "./controls/sprite-heart-favorite.js",
     "./sprite-save-crystal": "./controls/sprite-save-crystal.js",
-    "./sprite-mute-echo": "./controls/sprite-mute-echo.js"
+    "./sprite-mute-echo": "./controls/sprite-mute-echo.js",
+    "./sprite-lock-cell": "./controls/sprite-lock-cell.js",
+    "./sprite-undo-warp": "./controls/sprite-undo-warp.js",
+    "./sprite-redo-portal": "./controls/sprite-redo-portal.js"
   },
   "files": [
     "controls",
