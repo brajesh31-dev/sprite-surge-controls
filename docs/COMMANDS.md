@@ -109,3 +109,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Breadcrumb Trail | `npm install @brajesh31-dev/sprite-breadcrumb-trail` | `<sprite-breadcrumb-trail>` |
 | Page Warp | `npm install @brajesh31-dev/sprite-page-warp` | `<sprite-page-warp>` |
 | Mobile Menu | `npm install @brajesh31-dev/sprite-mobile-menu` | `<sprite-mobile-menu>` |
+| Search Reveal | `npm install @brajesh31-dev/sprite-search-reveal` | `<sprite-search-reveal>` |
+| Search Suggestions | `npm install @brajesh31-dev/sprite-search-suggestions` | `<sprite-search-suggestions>` |
+| History Back | `npm install @brajesh31-dev/sprite-history-back` | `<sprite-history-back>` |
