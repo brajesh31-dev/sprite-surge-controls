@@ -131,5 +131,8 @@ export const ITEMS=[
 {"slug": "sprite-interval-picker", "tag": "sprite-interval-picker", "title": "Interval Picker", "description": "The pixel marker tracks a real native interval in stepped seconds."},
 {"slug": "sprite-schedule-toggle", "tag": "sprite-schedule-toggle", "title": "Schedule Toggle", "description": "A pixel calendar mark snaps to the actual local schedule preference."},
 {"slug": "sprite-frequency-picker", "tag": "sprite-frequency-picker", "title": "Frequency Picker", "description": "The pixel recurrence ring pivots to the actual native recurrence choice."},
-{"slug": "sprite-repeat-days", "tag": "sprite-repeat-days", "title": "Repeat Days", "description": "Pixel day cells rise according to the actual selected recurrence preset."}
+{"slug": "sprite-repeat-days", "tag": "sprite-repeat-days", "title": "Repeat Days", "description": "Pixel day cells rise according to the actual selected recurrence preset."},
+{"slug": "sprite-calendar-navigation", "tag": "sprite-calendar-navigation", "title": "Calendar Navigation", "description": "Pixel calendar cells represent actual Gregorian month length while navigation crosses years."},
+{"slug": "sprite-elapsed-time", "tag": "sprite-elapsed-time", "title": "Elapsed Time", "description": "A pixel clock formats host-supplied elapsed seconds without simulating a live timer."},
+{"slug": "sprite-deadline-indicator", "tag": "sprite-deadline-indicator", "title": "Deadline Indicator", "description": "The pixel flag and color state show the actual difference between supplied timestamps."}
 ];
