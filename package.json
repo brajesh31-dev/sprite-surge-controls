@@ -195,7 +195,10 @@
     "./sprite-text-export": "./controls/sprite-text-export.js",
     "./sprite-json-export": "./controls/sprite-json-export.js",
     "./sprite-csv-export": "./controls/sprite-csv-export.js",
-    "./sprite-record-select": "./controls/sprite-record-select.js"
+    "./sprite-record-select": "./controls/sprite-record-select.js",
+    "./sprite-row-selector": "./controls/sprite-row-selector.js",
+    "./sprite-form-reset": "./controls/sprite-form-reset.js",
+    "./sprite-drag-reorder": "./controls/sprite-drag-reorder.js"
   },
   "files": [
     "controls",
