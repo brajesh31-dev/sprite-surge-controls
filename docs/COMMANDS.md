@@ -1,0 +1,102 @@
+# Individual install commands
+
+These are package names for the planned GitHub Packages release, not proof that registry entries are published. For direct source use, download the JS file from the gallery. Set the scoped GitHub Packages registry in your own npm configuration; do not commit credentials.
+
+```ini
+@brajesh31-dev:registry=https://npm.pkg.github.com
+```
+
+Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
+
+| Control | Short installation command | Custom element |
+|---|---|---|
+| Blink Switch | `npm install @brajesh31-dev/sprite-blink-switch` | `<sprite-blink-switch>` |
+| Pixel Check Burst | `npm install @brajesh31-dev/sprite-pixel-check-burst` | `<sprite-pixel-check-burst>` |
+| Star Seek | `npm install @brajesh31-dev/sprite-star-seek` | `<sprite-star-seek>` |
+| Charge Action | `npm install @brajesh31-dev/sprite-charge-action` | `<sprite-charge-action>` |
+| Double Dash | `npm install @brajesh31-dev/sprite-double-dash` | `<sprite-double-dash>` |
+| Toggle Shield | `npm install @brajesh31-dev/sprite-toggle-shield` | `<sprite-toggle-shield>` |
+| Heart Favorite | `npm install @brajesh31-dev/sprite-heart-favorite` | `<sprite-heart-favorite>` |
+| Save Crystal | `npm install @brajesh31-dev/sprite-save-crystal` | `<sprite-save-crystal>` |
+| Mute Echo | `npm install @brajesh31-dev/sprite-mute-echo` | `<sprite-mute-echo>` |
+| Lock Cell | `npm install @brajesh31-dev/sprite-lock-cell` | `<sprite-lock-cell>` |
+| Undo Warp | `npm install @brajesh31-dev/sprite-undo-warp` | `<sprite-undo-warp>` |
+| Redo Portal | `npm install @brajesh31-dev/sprite-redo-portal` | `<sprite-redo-portal>` |
+| Visibility Lens | `npm install @brajesh31-dev/sprite-visibility-lens` | `<sprite-visibility-lens>` |
+| Pin Badge | `npm install @brajesh31-dev/sprite-pin-badge` | `<sprite-pin-badge>` |
+| Notification Bell | `npm install @brajesh31-dev/sprite-notification-bell` | `<sprite-notification-bell>` |
+| Pause Frame | `npm install @brajesh31-dev/sprite-pause-frame` | `<sprite-pause-frame>` |
+| Copy Rune | `npm install @brajesh31-dev/sprite-copy-rune` | `<sprite-copy-rune>` |
+| Confirm Gate | `npm install @brajesh31-dev/sprite-confirm-gate` | `<sprite-confirm-gate>` |
+| Cancel Flick | `npm install @brajesh31-dev/sprite-cancel-flick` | `<sprite-cancel-flick>` |
+| Reload Ring | `npm install @brajesh31-dev/sprite-reload-ring` | `<sprite-reload-ring>` |
+| Retry Spark | `npm install @brajesh31-dev/sprite-retry-spark` | `<sprite-retry-spark>` |
+| Expand Tile | `npm install @brajesh31-dev/sprite-expand-tile` | `<sprite-expand-tile>` |
+| Collapse Tile | `npm install @brajesh31-dev/sprite-collapse-tile` | `<sprite-collapse-tile>` |
+| Motion Preference | `npm install @brajesh31-dev/sprite-motion-preference` | `<sprite-motion-preference>` |
+| Privacy Pixel | `npm install @brajesh31-dev/sprite-privacy-pixel` | `<sprite-privacy-pixel>` |
+| Online Status | `npm install @brajesh31-dev/sprite-online-status` | `<sprite-online-status>` |
+| Select All | `npm install @brajesh31-dev/sprite-select-all` | `<sprite-select-all>` |
+| Mixed Checkbox | `npm install @brajesh31-dev/sprite-mixed-checkbox` | `<sprite-mixed-checkbox>` |
+| Active Tab Toggle | `npm install @brajesh31-dev/sprite-active-tab-toggle` | `<sprite-active-tab-toggle>` |
+| Focus Mode | `npm install @brajesh31-dev/sprite-focus-mode` | `<sprite-focus-mode>` |
+| Element Radio | `npm install @brajesh31-dev/sprite-element-radio` | `<sprite-element-radio>` |
+| Color Swatch | `npm install @brajesh31-dev/sprite-color-swatch` | `<sprite-color-swatch>` |
+| Three-way Switch | `npm install @brajesh31-dev/sprite-three-way-switch` | `<sprite-three-way-switch>` |
+| Segmented Gauge | `npm install @brajesh31-dev/sprite-segmented-gauge` | `<sprite-segmented-gauge>` |
+| Dropdown Token | `npm install @brajesh31-dev/sprite-dropdown-token` | `<sprite-dropdown-token>` |
+| Rating Hearts | `npm install @brajesh31-dev/sprite-rating-hearts` | `<sprite-rating-hearts>` |
+| Half-Star Rating | `npm install @brajesh31-dev/sprite-half-star-rating` | `<sprite-half-star-rating>` |
+| Compass Direction | `npm install @brajesh31-dev/sprite-compass-direction` | `<sprite-compass-direction>` |
+| Anchor Grid | `npm install @brajesh31-dev/sprite-anchor-grid` | `<sprite-anchor-grid>` |
+| Choice Chips | `npm install @brajesh31-dev/sprite-choice-chips` | `<sprite-choice-chips>` |
+| Select Counter | `npm install @brajesh31-dev/sprite-select-counter` | `<sprite-select-counter>` |
+| Category Filter | `npm install @brajesh31-dev/sprite-category-filter` | `<sprite-category-filter>` |
+| Theme Choice | `npm install @brajesh31-dev/sprite-theme-choice` | `<sprite-theme-choice>` |
+| Font Choice | `npm install @brajesh31-dev/sprite-font-choice` | `<sprite-font-choice>` |
+| Language Selector | `npm install @brajesh31-dev/sprite-language-selector` | `<sprite-language-selector>` |
+| Currency Selector | `npm install @brajesh31-dev/sprite-currency-selector` | `<sprite-currency-selector>` |
+| Unit Selector | `npm install @brajesh31-dev/sprite-unit-selector` | `<sprite-unit-selector>` |
+| Sort Direction | `npm install @brajesh31-dev/sprite-sort-direction` | `<sprite-sort-direction>` |
+| Priority Choice | `npm install @brajesh31-dev/sprite-priority-choice` | `<sprite-priority-choice>` |
+| Status Picker | `npm install @brajesh31-dev/sprite-status-picker` | `<sprite-status-picker>` |
+| Mood Choice | `npm install @brajesh31-dev/sprite-mood-choice` | `<sprite-mood-choice>` |
+| Icon Picker | `npm install @brajesh31-dev/sprite-icon-picker` | `<sprite-icon-picker>` |
+| Emblem Choice | `npm install @brajesh31-dev/sprite-emblem-choice` | `<sprite-emblem-choice>` |
+| Avatar Picker | `npm install @brajesh31-dev/sprite-avatar-picker` | `<sprite-avatar-picker>` |
+| Tag Multi Select | `npm install @brajesh31-dev/sprite-tag-multi-select` | `<sprite-tag-multi-select>` |
+| Weekday Picker | `npm install @brajesh31-dev/sprite-weekday-picker` | `<sprite-weekday-picker>` |
+| Size Picker | `npm install @brajesh31-dev/sprite-size-picker` | `<sprite-size-picker>` |
+| Aspect Ratio | `npm install @brajesh31-dev/sprite-aspect-ratio` | `<sprite-aspect-ratio>` |
+| Playback Speed | `npm install @brajesh31-dev/sprite-playback-speed` | `<sprite-playback-speed>` |
+| Difficulty Choice | `npm install @brajesh31-dev/sprite-difficulty-choice` | `<sprite-difficulty-choice>` |
+| Step Level | `npm install @brajesh31-dev/sprite-step-level` | `<sprite-step-level>` |
+| Twin Range | `npm install @brajesh31-dev/sprite-twin-range` | `<sprite-twin-range>` |
+| Hue Dial | `npm install @brajesh31-dev/sprite-hue-dial` | `<sprite-hue-dial>` |
+| Saturation Meter | `npm install @brajesh31-dev/sprite-saturation-meter` | `<sprite-saturation-meter>` |
+| Lightness Control | `npm install @brajesh31-dev/sprite-lightness-control` | `<sprite-lightness-control>` |
+| Opacity Slider | `npm install @brajesh31-dev/sprite-opacity-slider` | `<sprite-opacity-slider>` |
+| Contrast Checker | `npm install @brajesh31-dev/sprite-contrast-checker` | `<sprite-contrast-checker>` |
+| Zoom Dial | `npm install @brajesh31-dev/sprite-zoom-dial` | `<sprite-zoom-dial>` |
+| Angle Spinner | `npm install @brajesh31-dev/sprite-angle-spinner` | `<sprite-angle-spinner>` |
+| Distance Stepper | `npm install @brajesh31-dev/sprite-distance-stepper` | `<sprite-distance-stepper>` |
+| Quantity Stepper | `npm install @brajesh31-dev/sprite-quantity-stepper` | `<sprite-quantity-stepper>` |
+| Coordinate Pad | `npm install @brajesh31-dev/sprite-coordinate-pad` | `<sprite-coordinate-pad>` |
+| Balance Slider | `npm install @brajesh31-dev/sprite-balance-slider` | `<sprite-balance-slider>` |
+| Volume Meter | `npm install @brajesh31-dev/sprite-volume-meter` | `<sprite-volume-meter>` |
+| Speed Dial | `npm install @brajesh31-dev/sprite-speed-dial` | `<sprite-speed-dial>` |
+| Temperature Dial | `npm install @brajesh31-dev/sprite-temperature-dial` | `<sprite-temperature-dial>` |
+| Percentage Meter | `npm install @brajesh31-dev/sprite-percentage-meter` | `<sprite-percentage-meter>` |
+| Allocation Split | `npm install @brajesh31-dev/sprite-allocation-split` | `<sprite-allocation-split>` |
+| Threshold Input | `npm install @brajesh31-dev/sprite-threshold-input` | `<sprite-threshold-input>` |
+| Dial Tick Snap | `npm install @brajesh31-dev/sprite-dial-tick-snap` | `<sprite-dial-tick-snap>` |
+| Frame Index | `npm install @brajesh31-dev/sprite-frame-index` | `<sprite-frame-index>` |
+| Grid Cell Size | `npm install @brajesh31-dev/sprite-grid-cell-size` | `<sprite-grid-cell-size>` |
+| Spacing Slider | `npm install @brajesh31-dev/sprite-spacing-slider` | `<sprite-spacing-slider>` |
+| Border Radius | `npm install @brajesh31-dev/sprite-border-radius` | `<sprite-border-radius>` |
+| Text Size | `npm install @brajesh31-dev/sprite-text-size` | `<sprite-text-size>` |
+| Line Height | `npm install @brajesh31-dev/sprite-line-height` | `<sprite-line-height>` |
+| Rotation Input | `npm install @brajesh31-dev/sprite-rotation-input` | `<sprite-rotation-input>` |
+| Scale Input | `npm install @brajesh31-dev/sprite-scale-input` | `<sprite-scale-input>` |
+| Pan Offset | `npm install @brajesh31-dev/sprite-pan-offset` | `<sprite-pan-offset>` |
+| Crop Bounds | `npm install @brajesh31-dev/sprite-crop-bounds` | `<sprite-crop-bounds>` |
