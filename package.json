@@ -57,7 +57,10 @@
     "./sprite-language-selector": "./controls/sprite-language-selector.js",
     "./sprite-currency-selector": "./controls/sprite-currency-selector.js",
     "./sprite-unit-selector": "./controls/sprite-unit-selector.js",
-    "./sprite-sort-direction": "./controls/sprite-sort-direction.js"
+    "./sprite-sort-direction": "./controls/sprite-sort-direction.js",
+    "./sprite-priority-choice": "./controls/sprite-priority-choice.js",
+    "./sprite-status-picker": "./controls/sprite-status-picker.js",
+    "./sprite-mood-choice": "./controls/sprite-mood-choice.js"
   },
   "files": [
     "controls",
