@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-57 of 218 planned controls, not a completed release.
+60 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -82,6 +82,10 @@
 | [Tag Multi Select](demo.html?control=sprite-tag-multi-select) | Unique actual tags snap into pixel chips when added and can be removed individually. |
 | [Weekday Picker](demo.html?control=sprite-weekday-picker) | Pixel calendar cells rise to match actual independent day selections. |
 | [Size Picker](demo.html?control=sprite-size-picker) | An original square pixel sprite grows to the real size selected by native radio choices. |
+
+| [Aspect Ratio](demo.html?control=sprite-aspect-ratio) | An actual pixel frame changes width and height to match the native ratio. |
+| [Playback Speed](demo.html?control=sprite-playback-speed) | Native playback rate changes the actual local pixel-preview duration; preview can pause. |
+| [Difficulty Choice](demo.html?control=sprite-difficulty-choice) | Pixel challenge bars rise to the real native mode and expose its exact pace multiplier. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
