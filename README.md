@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-147 of 218 planned controls. This number describes the source catalog, not release status.
+150 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -155,6 +155,9 @@
 | 145 | [Frame Stepper](demo.html?control=sprite-frame-stepper) | Pixel timeline cursor follows the exact configurable frame index. |
 | 146 | [Play Pause](demo.html?control=sprite-play-pause) | The pixel sprite advances only during actual local playback and pauses at the real time. |
 | 147 | [Loop Preference](demo.html?control=sprite-loop-preference) | The native repeat choice changes the true iteration count of an opted-in pixel preview. |
+| 148 | [Playback Direction](demo.html?control=sprite-playback-direction) | The pixel arrow flips with a real forward or reverse native choice and optional preview. |
+| 149 | [Timeline Zoom](demo.html?control=sprite-timeline-zoom) | Pixel ticks scale to actual pixels-per-second settings. |
+| 150 | [Subtitle Toggle](demo.html?control=sprite-subtitle-toggle) | The real slotted subtitle appears or disappears according to the native checkbox. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
