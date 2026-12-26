@@ -198,7 +198,10 @@
     "./sprite-record-select": "./controls/sprite-record-select.js",
     "./sprite-row-selector": "./controls/sprite-row-selector.js",
     "./sprite-form-reset": "./controls/sprite-form-reset.js",
-    "./sprite-drag-reorder": "./controls/sprite-drag-reorder.js"
+    "./sprite-drag-reorder": "./controls/sprite-drag-reorder.js",
+    "./sprite-keyboard-reorder": "./controls/sprite-keyboard-reorder.js",
+    "./sprite-chip-reorder": "./controls/sprite-chip-reorder.js",
+    "./sprite-item-swap": "./controls/sprite-item-swap.js"
   },
   "files": [
     "controls",
