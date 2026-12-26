@@ -115,3 +115,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | History Forward | `npm install @brajesh31-dev/sprite-history-forward` | `<sprite-history-forward>` |
 | Scroll To Top | `npm install @brajesh31-dev/sprite-scroll-to-top` | `<sprite-scroll-to-top>` |
 | Skip Link | `npm install @brajesh31-dev/sprite-skip-link` | `<sprite-skip-link>` |
+| Section Navigator | `npm install @brajesh31-dev/sprite-section-navigator` | `<sprite-section-navigator>` |
+| Page Jump | `npm install @brajesh31-dev/sprite-page-jump` | `<sprite-page-jump>` |
+| Step Navigator | `npm install @brajesh31-dev/sprite-step-navigator` | `<sprite-step-navigator>` |
