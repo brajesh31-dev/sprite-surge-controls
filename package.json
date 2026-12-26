@@ -153,7 +153,10 @@
     "./sprite-image-compare": "./controls/sprite-image-compare.js",
     "./sprite-frame-scrubber": "./controls/sprite-frame-scrubber.js",
     "./sprite-clip-start": "./controls/sprite-clip-start.js",
-    "./sprite-clip-end": "./controls/sprite-clip-end.js"
+    "./sprite-clip-end": "./controls/sprite-clip-end.js",
+    "./sprite-frame-stepper": "./controls/sprite-frame-stepper.js",
+    "./sprite-play-pause": "./controls/sprite-play-pause.js",
+    "./sprite-loop-preference": "./controls/sprite-loop-preference.js"
   },
   "files": [
     "controls",
