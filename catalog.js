@@ -50,5 +50,8 @@ export const ITEMS=[
 {"slug": "sprite-sort-direction", "tag": "sprite-sort-direction", "title": "Sort Direction", "description": "A pixel direction marker reverses and real local values are sorted in the corresponding order."},
 {"slug": "sprite-priority-choice", "tag": "sprite-priority-choice", "title": "Priority Choice", "description": "Pixel chevrons rise with the actual low, normal or high native priority choice."},
 {"slug": "sprite-status-picker", "tag": "sprite-status-picker", "title": "Status Picker", "description": "A pixel status tile snaps between actual draft, review and complete state."},
-{"slug": "sprite-mood-choice", "tag": "sprite-mood-choice", "title": "Mood Choice", "description": "Three original pixel expressions lift with the actual mood selection."}
+{"slug": "sprite-mood-choice", "tag": "sprite-mood-choice", "title": "Mood Choice", "description": "Three original pixel expressions lift with the actual mood selection."},
+{"slug": "sprite-icon-picker", "tag": "sprite-icon-picker", "title": "Icon Picker", "description": "Original pixel glyphs move as the actual native icon choice changes."},
+{"slug": "sprite-emblem-choice", "tag": "sprite-emblem-choice", "title": "Emblem Choice", "description": "Distinct pixel badge emblems brighten and expand with real selection."},
+{"slug": "sprite-avatar-picker", "tag": "sprite-avatar-picker", "title": "Avatar Picker", "description": "Three original pixel portraits lift when the native avatar selection changes."}
 ];
