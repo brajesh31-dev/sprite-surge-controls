@@ -78,7 +78,10 @@
     "./sprite-opacity-slider": "./controls/sprite-opacity-slider.js",
     "./sprite-contrast-checker": "./controls/sprite-contrast-checker.js",
     "./sprite-zoom-dial": "./controls/sprite-zoom-dial.js",
-    "./sprite-angle-spinner": "./controls/sprite-angle-spinner.js"
+    "./sprite-angle-spinner": "./controls/sprite-angle-spinner.js",
+    "./sprite-distance-stepper": "./controls/sprite-distance-stepper.js",
+    "./sprite-quantity-stepper": "./controls/sprite-quantity-stepper.js",
+    "./sprite-coordinate-pad": "./controls/sprite-coordinate-pad.js"
   },
   "files": [
     "controls",
