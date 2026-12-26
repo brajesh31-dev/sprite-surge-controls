@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-204 of 218 planned controls. This number describes the source catalog, not release status.
+207 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -212,6 +212,9 @@
 | 202 | [List Search](demo.html?control=sprite-list-search) | Native search reveals the actual matching element records. |
 | 203 | [Stable Sort](demo.html?control=sprite-stable-sort) | Real record sorting with stable ties and pixel-bar movement. |
 | 204 | [List Filter](demo.html?control=sprite-list-filter) | Native category checkboxes filter the true matching record set. |
+| 205 | [Item Bookmark](demo.html?control=sprite-item-bookmark) | Actual per-record bookmarks with animated pixel ribbons. |
+| 206 | [Notice Dismiss](demo.html?control=sprite-notice-dismiss) | A local notice genuinely disappears through stepped pixel motion. |
+| 207 | [Notice Undo](demo.html?control=sprite-notice-undo) | Restore the exact original local notice with a reversible fold. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
