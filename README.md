@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-51 of 218 planned controls, not a completed release.
+54 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -74,6 +74,10 @@
 | [Priority Choice](demo.html?control=sprite-priority-choice) | Pixel chevrons rise with the actual low, normal or high native priority choice. |
 | [Status Picker](demo.html?control=sprite-status-picker) | A pixel status tile snaps between actual draft, review and complete state. |
 | [Mood Choice](demo.html?control=sprite-mood-choice) | Three original pixel expressions lift with the actual mood selection. |
+
+| [Icon Picker](demo.html?control=sprite-icon-picker) | Original pixel glyphs move as the actual native icon choice changes. |
+| [Emblem Choice](demo.html?control=sprite-emblem-choice) | Distinct pixel badge emblems brighten and expand with real selection. |
+| [Avatar Picker](demo.html?control=sprite-avatar-picker) | Three original pixel portraits lift when the native avatar selection changes. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
