@@ -10,3 +10,5 @@ npm install @brajesh31-dev/sprite-blink-switch --registry=https://npm.pkg.github
 npm install @brajesh31-dev/sprite-surge-controls --registry=https://npm.pkg.github.com
 ```
 The registry may require GitHub authentication. Direct release archives will also be available. No runtime dependencies.
+
+See [all short scoped install names](COMMANDS.md) and [the integration API](API.md). Set the scoped GitHub registry in your own npm config once; do not share or commit authentication tokens. The candidate archive checks are offline and independent of public npm.
