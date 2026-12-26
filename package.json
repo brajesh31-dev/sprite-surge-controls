@@ -69,7 +69,10 @@
     "./sprite-size-picker": "./controls/sprite-size-picker.js",
     "./sprite-aspect-ratio": "./controls/sprite-aspect-ratio.js",
     "./sprite-playback-speed": "./controls/sprite-playback-speed.js",
-    "./sprite-difficulty-choice": "./controls/sprite-difficulty-choice.js"
+    "./sprite-difficulty-choice": "./controls/sprite-difficulty-choice.js",
+    "./sprite-step-level": "./controls/sprite-step-level.js",
+    "./sprite-twin-range": "./controls/sprite-twin-range.js",
+    "./sprite-hue-dial": "./controls/sprite-hue-dial.js"
   },
   "files": [
     "controls",
