@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-30 of 218 planned controls, not a completed release.
+33 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -46,6 +46,10 @@
 | [Mixed Checkbox](demo.html?control=sprite-mixed-checkbox) | Pixel strokes represent the actual three native checkbox states: mixed, checked and unchecked. |
 | [Active Tab Toggle](demo.html?control=sprite-active-tab-toggle) | A pixel cursor moves to the actual selected tab; arrow keys switch real panels. |
 | [Focus Mode](demo.html?control=sprite-focus-mode) | Pixel corners converge as secondary slotted information is hidden by a real local focus preference. |
+
+| [Element Radio](demo.html?control=sprite-element-radio) | Three original pixel elemental poses move with actual native radio selection. |
+| [Color Swatch](demo.html?control=sprite-color-swatch) | A pixel marker lands under the selected real hex color. |
+| [Three-way Switch](demo.html?control=sprite-three-way-switch) | A pixel carrier travels to the exact native low, auto or high selection. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
