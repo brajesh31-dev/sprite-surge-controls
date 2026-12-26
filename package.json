@@ -81,7 +81,10 @@
     "./sprite-angle-spinner": "./controls/sprite-angle-spinner.js",
     "./sprite-distance-stepper": "./controls/sprite-distance-stepper.js",
     "./sprite-quantity-stepper": "./controls/sprite-quantity-stepper.js",
-    "./sprite-coordinate-pad": "./controls/sprite-coordinate-pad.js"
+    "./sprite-coordinate-pad": "./controls/sprite-coordinate-pad.js",
+    "./sprite-balance-slider": "./controls/sprite-balance-slider.js",
+    "./sprite-volume-meter": "./controls/sprite-volume-meter.js",
+    "./sprite-speed-dial": "./controls/sprite-speed-dial.js"
   },
   "files": [
     "controls",
