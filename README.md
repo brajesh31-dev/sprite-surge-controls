@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-60 of 218 planned controls, not a completed release.
+63 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -86,6 +86,10 @@
 | [Aspect Ratio](demo.html?control=sprite-aspect-ratio) | An actual pixel frame changes width and height to match the native ratio. |
 | [Playback Speed](demo.html?control=sprite-playback-speed) | Native playback rate changes the actual local pixel-preview duration; preview can pause. |
 | [Difficulty Choice](demo.html?control=sprite-difficulty-choice) | Pixel challenge bars rise to the real native mode and expose its exact pace multiplier. |
+
+| [Step Level](demo.html?control=sprite-step-level) | Pixel cells rise and fall with the actual bounded native button stepper. |
+| [Twin Range](demo.html?control=sprite-twin-range) | Two pixel jaws move according to the actual independently constrained native range values. |
+| [Hue Dial](demo.html?control=sprite-hue-dial) | The pixel needle and color sample follow the actual selected hue. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
