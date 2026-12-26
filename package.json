@@ -54,7 +54,10 @@
     "./sprite-category-filter": "./controls/sprite-category-filter.js",
     "./sprite-theme-choice": "./controls/sprite-theme-choice.js",
     "./sprite-font-choice": "./controls/sprite-font-choice.js",
-    "./sprite-language-selector": "./controls/sprite-language-selector.js"
+    "./sprite-language-selector": "./controls/sprite-language-selector.js",
+    "./sprite-currency-selector": "./controls/sprite-currency-selector.js",
+    "./sprite-unit-selector": "./controls/sprite-unit-selector.js",
+    "./sprite-sort-direction": "./controls/sprite-sort-direction.js"
   },
   "files": [
     "controls",
