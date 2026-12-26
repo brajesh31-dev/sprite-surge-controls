@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-201 of 218 planned controls. This number describes the source catalog, not release status.
+204 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -209,6 +209,9 @@
 | 199 | [Draft Save](demo.html?control=sprite-draft-save) | Explicit local draft storage with a pixel save cartridge. |
 | 200 | [Draft Restore](demo.html?control=sprite-draft-restore) | Restores actual locally saved or caller-supplied draft content. |
 | 201 | [Editable Label](demo.html?control=sprite-editable-label) | Inline label editing with real Enter, blur and Escape semantics. |
+| 202 | [List Search](demo.html?control=sprite-list-search) | Native search reveals the actual matching element records. |
+| 203 | [Stable Sort](demo.html?control=sprite-stable-sort) | Real record sorting with stable ties and pixel-bar movement. |
+| 204 | [List Filter](demo.html?control=sprite-list-filter) | Native category checkboxes filter the true matching record set. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
