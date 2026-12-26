@@ -56,5 +56,8 @@ export const ITEMS=[
 {"slug": "sprite-avatar-picker", "tag": "sprite-avatar-picker", "title": "Avatar Picker", "description": "Three original pixel portraits lift when the native avatar selection changes."},
 {"slug": "sprite-tag-multi-select", "tag": "sprite-tag-multi-select", "title": "Tag Multi Select", "description": "Unique actual tags snap into pixel chips when added and can be removed individually."},
 {"slug": "sprite-weekday-picker", "tag": "sprite-weekday-picker", "title": "Weekday Picker", "description": "Pixel calendar cells rise to match actual independent day selections."},
-{"slug": "sprite-size-picker", "tag": "sprite-size-picker", "title": "Size Picker", "description": "An original square pixel sprite grows to the real size selected by native radio choices."}
+{"slug": "sprite-size-picker", "tag": "sprite-size-picker", "title": "Size Picker", "description": "An original square pixel sprite grows to the real size selected by native radio choices."},
+{"slug": "sprite-aspect-ratio", "tag": "sprite-aspect-ratio", "title": "Aspect Ratio", "description": "An actual pixel frame changes width and height to match the native ratio."},
+{"slug": "sprite-playback-speed", "tag": "sprite-playback-speed", "title": "Playback Speed", "description": "Native playback rate changes the actual local pixel-preview duration; preview can pause."},
+{"slug": "sprite-difficulty-choice", "tag": "sprite-difficulty-choice", "title": "Difficulty Choice", "description": "Pixel challenge bars rise to the real native mode and expose its exact pace multiplier."}
 ];
