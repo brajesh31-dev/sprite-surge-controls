@@ -99,7 +99,10 @@
     "./sprite-rotation-input": "./controls/sprite-rotation-input.js",
     "./sprite-scale-input": "./controls/sprite-scale-input.js",
     "./sprite-pan-offset": "./controls/sprite-pan-offset.js",
-    "./sprite-crop-bounds": "./controls/sprite-crop-bounds.js"
+    "./sprite-crop-bounds": "./controls/sprite-crop-bounds.js",
+    "./sprite-accordion-fold": "./controls/sprite-accordion-fold.js",
+    "./sprite-disclosure-flag": "./controls/sprite-disclosure-flag.js",
+    "./sprite-drawer-slide": "./controls/sprite-drawer-slide.js"
   },
   "files": [
     "controls",
