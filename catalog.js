@@ -143,5 +143,8 @@ export const ITEMS=[
 {"slug": "sprite-image-compare", "tag": "sprite-image-compare", "title": "Image Compare", "description": "A pixel divider reveals the actual native split between two original artwork treatments."},
 {"slug": "sprite-frame-scrubber", "tag": "sprite-frame-scrubber", "title": "Frame Scrubber", "description": "Native scrubber steps through twelve original pixel squash-and-stretch positions."},
 {"slug": "sprite-clip-start", "tag": "sprite-clip-start", "title": "Clip Start", "description": "The pixel trim edge follows an actual native start timestamp."},
-{"slug": "sprite-clip-end", "tag": "sprite-clip-end", "title": "Clip End", "description": "The right pixel trim edge follows the real native end timestamp."}
+{"slug": "sprite-clip-end", "tag": "sprite-clip-end", "title": "Clip End", "description": "The right pixel trim edge follows the real native end timestamp."},
+{"slug": "sprite-frame-stepper", "tag": "sprite-frame-stepper", "title": "Frame Stepper", "description": "Pixel timeline cursor follows the exact configurable frame index."},
+{"slug": "sprite-play-pause", "tag": "sprite-play-pause", "title": "Play Pause", "description": "The pixel sprite advances only during actual local playback and pauses at the real time."},
+{"slug": "sprite-loop-preference", "tag": "sprite-loop-preference", "title": "Loop Preference", "description": "The native repeat choice changes the true iteration count of an opted-in pixel preview."}
 ];
