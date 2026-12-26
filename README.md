@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-48 of 218 planned controls, not a completed release.
+51 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -70,6 +70,10 @@
 | [Currency Selector](demo.html?control=sprite-currency-selector) | A pixel coin flips with actual currency formatting of a supplied amount, not conversion. |
 | [Unit Selector](demo.html?control=sprite-unit-selector) | A pixel ruler changes spacing as the actual canonical length is converted between units. |
 | [Sort Direction](demo.html?control=sprite-sort-direction) | A pixel direction marker reverses and real local values are sorted in the corresponding order. |
+
+| [Priority Choice](demo.html?control=sprite-priority-choice) | Pixel chevrons rise with the actual low, normal or high native priority choice. |
+| [Status Picker](demo.html?control=sprite-status-picker) | A pixel status tile snaps between actual draft, review and complete state. |
+| [Mood Choice](demo.html?control=sprite-mood-choice) | Three original pixel expressions lift with the actual mood selection. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
