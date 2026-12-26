@@ -140,5 +140,8 @@ export const ITEMS=[
 {"slug": "sprite-download-progress", "tag": "sprite-download-progress", "title": "Download Progress", "description": "Pixel byte progress reflects only host-reported received and total bytes."},
 {"slug": "sprite-upload-progress", "tag": "sprite-upload-progress", "title": "Upload Progress", "description": "Pixel transmitted-byte progress reflects only host-supplied sent and total bytes."},
 {"slug": "sprite-task-completion", "tag": "sprite-task-completion", "title": "Task Completion", "description": "Pixel checks follow actual independently selected tasks and true completion count."},
-{"slug": "sprite-image-compare", "tag": "sprite-image-compare", "title": "Image Compare", "description": "A pixel divider reveals the actual native split between two original artwork treatments."}
+{"slug": "sprite-image-compare", "tag": "sprite-image-compare", "title": "Image Compare", "description": "A pixel divider reveals the actual native split between two original artwork treatments."},
+{"slug": "sprite-frame-scrubber", "tag": "sprite-frame-scrubber", "title": "Frame Scrubber", "description": "Native scrubber steps through twelve original pixel squash-and-stretch positions."},
+{"slug": "sprite-clip-start", "tag": "sprite-clip-start", "title": "Clip Start", "description": "The pixel trim edge follows an actual native start timestamp."},
+{"slug": "sprite-clip-end", "tag": "sprite-clip-end", "title": "Clip End", "description": "The right pixel trim edge follows the real native end timestamp."}
 ];
