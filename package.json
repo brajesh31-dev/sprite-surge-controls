@@ -90,7 +90,10 @@
     "./sprite-allocation-split": "./controls/sprite-allocation-split.js",
     "./sprite-threshold-input": "./controls/sprite-threshold-input.js",
     "./sprite-dial-tick-snap": "./controls/sprite-dial-tick-snap.js",
-    "./sprite-frame-index": "./controls/sprite-frame-index.js"
+    "./sprite-frame-index": "./controls/sprite-frame-index.js",
+    "./sprite-grid-cell-size": "./controls/sprite-grid-cell-size.js",
+    "./sprite-spacing-slider": "./controls/sprite-spacing-slider.js",
+    "./sprite-border-radius": "./controls/sprite-border-radius.js"
   },
   "files": [
     "controls",
