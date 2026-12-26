@@ -196,3 +196,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | JSON Export | `npm install @brajesh31-dev/sprite-json-export` | `<sprite-json-export>` |
 | CSV Export | `npm install @brajesh31-dev/sprite-csv-export` | `<sprite-csv-export>` |
 | Record Select | `npm install @brajesh31-dev/sprite-record-select` | `<sprite-record-select>` |
+| Row Selector | `npm install @brajesh31-dev/sprite-row-selector` | `<sprite-row-selector>` |
+| Form Reset | `npm install @brajesh31-dev/sprite-form-reset` | `<sprite-form-reset>` |
+| Drag Reorder | `npm install @brajesh31-dev/sprite-drag-reorder` | `<sprite-drag-reorder>` |
