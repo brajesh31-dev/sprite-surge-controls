@@ -1,0 +1,16 @@
+import {readFile,writeFile,mkdir,mkdtemp,cp,rm,readdir,access} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {join,resolve} from 'node:path';
+import {tmpdir} from 'node:os';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {ITEMS} from '../catalog.js';
+const out=resolve(process.argv[2]||'dist'),root=resolve('.'),base=await mkdtemp(join(tmpdir(),'sprite-relay-pack-'));
+await mkdir(out,{recursive:true});
+const manifest=JSON.parse(await readFile('package.json','utf8'));
+try {
+ for(const item of ITEMS){if(process.env.SPRITE_PACK_REUSE==='1'){const archive=join(out,'brajesh31-dev-'+item.slug+'-'+manifest.version+'.tgz');try{await access(archive);continue}catch{}}let dir=join(base,item.slug);await mkdir(dir);await cp(join(root,'controls',item.slug+'.js'),join(dir,item.slug+'.js'));await cp(join(root,'LICENSE'),join(dir,'LICENSE'));await writeFile(join(dir,'package.json'),JSON.stringify({name:'@brajesh31-dev/'+item.slug,version:manifest.version,type:'module',description:item.description,license:'MIT',exports:{'.':'./'+item.slug+'.js'},files:[item.slug+'.js','LICENSE'],repository:{type:'git',url:'git+https://github.com/brajesh31-dev/sprite-surge-controls.git'},publishConfig:{registry:'https://npm.pkg.github.com'}},null,2)+'\n');execFileSync('npm',['pack',dir,'--pack-destination',out,'--json'],{stdio:['ignore','ignore','inherit']});}
+ let umbrellaDir=join(base,'umbrella');await mkdir(umbrellaDir);for(let f of manifest.files)await cp(join(root,f),join(umbrellaDir,f),{recursive:true});let umbrella={...manifest,publishConfig:{registry:'https://npm.pkg.github.com'}};delete umbrella.private;delete umbrella.scripts;delete umbrella.devDependencies;await writeFile(join(umbrellaDir,'package.json'),JSON.stringify(umbrella,null,2)+'\n');execFileSync('npm',['pack',umbrellaDir,'--pack-destination',out,'--json'],{stdio:['ignore','ignore','inherit']});
+ const archives=(await readdir(out)).filter(x=>x.endsWith('.tgz')).sort();assert.equal(archives.length,ITEMS.length+1);await writeFile(join(out,'SHA256SUMS'),(await Promise.all(archives.map(async n=>createHash('sha256').update(await readFile(join(out,n))).digest('hex')+'  '+n))).join('\n')+'\n');
+ const install=await mkdtemp(join(tmpdir(),'sprite-relay-install-'));try{await writeFile(join(install,'package.json'),'{"name":"sprite-relay-verification","version":"1.0.0","private":true}');execFileSync('npm',['install','--offline','--ignore-scripts','--no-audit','--no-fund',...archives.map(n=>join(out,n))],{cwd:install,stdio:'inherit'});for(const item of ITEMS){let original=await readFile(join(root,'controls',item.slug+'.js'));for(let p of [join(install,'node_modules','@brajesh31-dev',item.slug,item.slug+'.js'),join(install,'node_modules','@brajesh31-dev','sprite-surge-controls','controls',item.slug+'.js')])assert.deepEqual(await readFile(p),original);let pkg=JSON.parse(await readFile(join(install,'node_modules','@brajesh31-dev',item.slug,'package.json')));assert.equal(pkg.dependencies,undefined);assert.equal(pkg.name,'@brajesh31-dev/'+item.slug);assert.equal(pkg.version,manifest.version);}console.log(ITEMS.length+' individual modules plus umbrella installed byte-for-byte; no runtime dependencies.')}finally{await rm(install,{recursive:true,force:true})}
+}finally{await rm(base,{recursive:true,force:true})}
