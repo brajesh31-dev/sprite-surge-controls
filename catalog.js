@@ -164,5 +164,8 @@ export const ITEMS=[
 {"slug": "sprite-character-limit", "tag": "sprite-character-limit", "title": "Character Limit", "description": "Native character capacity with original pixel charge bars."},
 {"slug": "sprite-password-reveal", "tag": "sprite-password-reveal", "title": "Password Reveal", "description": "A reversible pixel shutter reveals the actual native password field."},
 {"slug": "sprite-value-copy", "tag": "sprite-value-copy", "title": "Value Copy", "description": "Copies editable text with an accurate clipboard confirmation."},
-{"slug": "sprite-input-clear", "tag": "sprite-input-clear", "title": "Input Clear", "description": "Clears actual text with a pixel trail and reversible Undo."}
+{"slug": "sprite-input-clear", "tag": "sprite-input-clear", "title": "Input Clear", "description": "Clears actual text with a pixel trail and reversible Undo."},
+{"slug": "sprite-email-input", "tag": "sprite-email-input", "title": "Email Input", "description": "A pixel envelope seals when native email validation passes."},
+{"slug": "sprite-url-input", "tag": "sprite-url-input", "title": "URL Input", "description": "A pixel bridge links valid HTTP(S) URLs without contacting them."},
+{"slug": "sprite-numeric-input", "tag": "sprite-numeric-input", "title": "Numeric Input", "description": "A native number field with working bounded step keys."}
 ];
