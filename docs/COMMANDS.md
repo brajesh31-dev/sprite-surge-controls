@@ -151,3 +151,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Upload Progress | `npm install @brajesh31-dev/sprite-upload-progress` | `<sprite-upload-progress>` |
 | Task Completion | `npm install @brajesh31-dev/sprite-task-completion` | `<sprite-task-completion>` |
 | Image Compare | `npm install @brajesh31-dev/sprite-image-compare` | `<sprite-image-compare>` |
+| Frame Scrubber | `npm install @brajesh31-dev/sprite-frame-scrubber` | `<sprite-frame-scrubber>` |
+| Clip Start | `npm install @brajesh31-dev/sprite-clip-start` | `<sprite-clip-start>` |
+| Clip End | `npm install @brajesh31-dev/sprite-clip-end` | `<sprite-clip-end>` |
