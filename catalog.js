@@ -149,5 +149,8 @@ export const ITEMS=[
 {"slug": "sprite-loop-preference", "tag": "sprite-loop-preference", "title": "Loop Preference", "description": "The native repeat choice changes the true iteration count of an opted-in pixel preview."},
 {"slug": "sprite-playback-direction", "tag": "sprite-playback-direction", "title": "Playback Direction", "description": "The pixel arrow flips with a real forward or reverse native choice and optional preview."},
 {"slug": "sprite-timeline-zoom", "tag": "sprite-timeline-zoom", "title": "Timeline Zoom", "description": "Pixel ticks scale to actual pixels-per-second settings."},
-{"slug": "sprite-subtitle-toggle", "tag": "sprite-subtitle-toggle", "title": "Subtitle Toggle", "description": "The real slotted subtitle appears or disappears according to the native checkbox."}
+{"slug": "sprite-subtitle-toggle", "tag": "sprite-subtitle-toggle", "title": "Subtitle Toggle", "description": "The real slotted subtitle appears or disappears according to the native checkbox."},
+{"slug": "sprite-image-fit-choice", "tag": "sprite-image-fit-choice", "title": "Image Fit Choice", "description": "Actual SVG image fitting changes between contain, cover and fill."},
+{"slug": "sprite-caption-position", "tag": "sprite-caption-position", "title": "Caption Position", "description": "The real slotted caption moves to the selected native position."},
+{"slug": "sprite-layer-visibility", "tag": "sprite-layer-visibility", "title": "Layer Visibility", "description": "Original pixel artwork layers appear and disappear according to real independent checkbox states."}
 ];
