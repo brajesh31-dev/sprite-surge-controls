@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-45 of 218 planned controls, not a completed release.
+48 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -66,6 +66,10 @@
 | [Theme Choice](demo.html?control=sprite-theme-choice) | A pixel sun or moon travels as the actual local palette changes, including system auto mode. |
 | [Font Choice](demo.html?control=sprite-font-choice) | The actual local typeface switches with a stepped pixel reveal; no external fonts. |
 | [Language Selector](demo.html?control=sprite-language-selector) | The native locale changes the actual example language while a pixel globe pivots. |
+
+| [Currency Selector](demo.html?control=sprite-currency-selector) | A pixel coin flips with actual currency formatting of a supplied amount, not conversion. |
+| [Unit Selector](demo.html?control=sprite-unit-selector) | A pixel ruler changes spacing as the actual canonical length is converted between units. |
+| [Sort Direction](demo.html?control=sprite-sort-direction) | A pixel direction marker reverses and real local values are sorted in the corresponding order. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
