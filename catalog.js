@@ -137,5 +137,8 @@ export const ITEMS=[
 {"slug": "sprite-deadline-indicator", "tag": "sprite-deadline-indicator", "title": "Deadline Indicator", "description": "The pixel flag and color state show the actual difference between supplied timestamps."},
 {"slug": "sprite-loading-pause", "tag": "sprite-loading-pause", "title": "Loading Pause", "description": "Real pause and resume preference controls a host-supplied progress sample, without inventing network activity."},
 {"slug": "sprite-buffer-range", "tag": "sprite-buffer-range", "title": "Buffer Range", "description": "The native seek is bounded by real supplied buffered extent on a pixel track."},
-{"slug": "sprite-download-progress", "tag": "sprite-download-progress", "title": "Download Progress", "description": "Pixel byte progress reflects only host-reported received and total bytes."}
+{"slug": "sprite-download-progress", "tag": "sprite-download-progress", "title": "Download Progress", "description": "Pixel byte progress reflects only host-reported received and total bytes."},
+{"slug": "sprite-upload-progress", "tag": "sprite-upload-progress", "title": "Upload Progress", "description": "Pixel transmitted-byte progress reflects only host-supplied sent and total bytes."},
+{"slug": "sprite-task-completion", "tag": "sprite-task-completion", "title": "Task Completion", "description": "Pixel checks follow actual independently selected tasks and true completion count."},
+{"slug": "sprite-image-compare", "tag": "sprite-image-compare", "title": "Image Compare", "description": "A pixel divider reveals the actual native split between two original artwork treatments."}
 ];
