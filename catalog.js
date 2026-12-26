@@ -11,5 +11,8 @@ export const ITEMS=[
 {"slug": "sprite-mute-echo", "tag": "sprite-mute-echo", "title": "Mute Echo", "description": "Stepped pixel waves retract into silence on the actual mute preference."},
 {"slug": "sprite-lock-cell", "tag": "sprite-lock-cell", "title": "Lock Cell", "description": "A pixel latch slides into the case when the real local lock preference is enabled."},
 {"slug": "sprite-undo-warp", "tag": "sprite-undo-warp", "title": "Undo Warp", "description": "A backwards pixel warp steps through actual local history until its first value."},
-{"slug": "sprite-redo-portal", "tag": "sprite-redo-portal", "title": "Redo Portal", "description": "A forward pixel portal steps through actual redo history until its final value."}
+{"slug": "sprite-redo-portal", "tag": "sprite-redo-portal", "title": "Redo Portal", "description": "A forward pixel portal steps through actual redo history until its final value."},
+{"slug": "sprite-visibility-lens", "tag": "sprite-visibility-lens", "title": "Visibility Lens", "description": "Pixel eyelids separate to reveal actual slotted details and close on reversal."},
+{"slug": "sprite-pin-badge", "tag": "sprite-pin-badge", "title": "Pin Badge", "description": "A pixel pin drives into a paper tile as the real pinned preference is selected."},
+{"slug": "sprite-notification-bell", "tag": "sprite-notification-bell", "title": "Notification Bell", "description": "The pixel bell swings and the damper retracts when the real notification preference is enabled."}
 ];
