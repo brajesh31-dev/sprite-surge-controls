@@ -68,5 +68,8 @@ export const ITEMS=[
 {"slug": "sprite-opacity-slider", "tag": "sprite-opacity-slider", "title": "Opacity Slider", "description": "A pixel ghost becomes transparent at the real native opacity value."},
 {"slug": "sprite-contrast-checker", "tag": "sprite-contrast-checker", "title": "Contrast Checker", "description": "Actual grayscale ink changes against white with computed WCAG contrast."},
 {"slug": "sprite-zoom-dial", "tag": "sprite-zoom-dial", "title": "Zoom Dial", "description": "The pixel sprite magnifies to the true native zoom percentage."},
-{"slug": "sprite-angle-spinner", "tag": "sprite-angle-spinner", "title": "Angle Spinner", "description": "A pixel needle rotates to the exact selected native angle."}
+{"slug": "sprite-angle-spinner", "tag": "sprite-angle-spinner", "title": "Angle Spinner", "description": "A pixel needle rotates to the exact selected native angle."},
+{"slug": "sprite-distance-stepper", "tag": "sprite-distance-stepper", "title": "Distance Stepper", "description": "A pixel trail moves with actual bounded distance in 25-meter increments."},
+{"slug": "sprite-quantity-stepper", "tag": "sprite-quantity-stepper", "title": "Quantity Stepper", "description": "Pixel inventory tiles appear or vanish according to the exact bounded count."},
+{"slug": "sprite-coordinate-pad", "tag": "sprite-coordinate-pad", "title": "Coordinate Pad", "description": "The actual two-axis coordinate reticle follows pointer or native axis inputs."}
 ];
