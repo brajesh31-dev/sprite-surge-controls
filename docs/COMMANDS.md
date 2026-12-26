@@ -190,3 +190,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | File Type Filter | `npm install @brajesh31-dev/sprite-file-type-filter` | `<sprite-file-type-filter>` |
 | Image Attachment | `npm install @brajesh31-dev/sprite-image-attachment` | `<sprite-image-attachment>` |
 | Local Import | `npm install @brajesh31-dev/sprite-local-import` | `<sprite-local-import>` |
+| JSON Validation | `npm install @brajesh31-dev/sprite-json-validation` | `<sprite-json-validation>` |
+| CSV Validation | `npm install @brajesh31-dev/sprite-csv-validation` | `<sprite-csv-validation>` |
+| Text Export | `npm install @brajesh31-dev/sprite-text-export` | `<sprite-text-export>` |
