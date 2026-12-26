@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-84 of 218 planned controls, not a completed release.
+87 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -118,6 +118,10 @@
 | [Grid Cell Size](demo.html?control=sprite-grid-cell-size) | The pixel grid cells change their actual dimensions. |
 | [Spacing Slider](demo.html?control=sprite-spacing-slider) | Real layout gaps expand and compress between three pixel blocks. |
 | [Border Radius](demo.html?control=sprite-border-radius) | An actual pixel badge corner radius follows the native slider value. |
+
+| [Text Size](demo.html?control=sprite-text-size) | A real local motion-lettered sample resizes to the selected font size. |
+| [Line Height](demo.html?control=sprite-line-height) | Pixel ruler and two lines of text use the actual selected line-height. |
+| [Rotation Input](demo.html?control=sprite-rotation-input) | An original pixel tile rotates to the exact signed native angle. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
