@@ -116,5 +116,8 @@ export const ITEMS=[
 {"slug": "sprite-anchor-jump", "tag": "sprite-anchor-jump", "title": "Anchor Jump", "description": "Actual internal anchor jumps scroll a real container and focus the selected section."},
 {"slug": "sprite-overflow-menu", "tag": "sprite-overflow-menu", "title": "Overflow Menu", "description": "Pixel dots rearrange to reveal actual keyboard-accessible action choices."},
 {"slug": "sprite-countdown-start", "tag": "sprite-countdown-start", "title": "Countdown Start", "description": "Pixel sand and progress shrink with a real monotonic pausable countdown."},
-{"slug": "sprite-stopwatch", "tag": "sprite-stopwatch", "title": "Stopwatch", "description": "Pixel watch hand tracks actual elapsed time with pause and reset."}
+{"slug": "sprite-stopwatch", "tag": "sprite-stopwatch", "title": "Stopwatch", "description": "Pixel watch hand tracks actual elapsed time with pause and reset."},
+{"slug": "sprite-split-timer", "tag": "sprite-split-timer", "title": "Split Timer", "description": "Pixel split tiles record actual monotonic elapsed timestamps without stopping the timer."},
+{"slug": "sprite-lap-counter", "tag": "sprite-lap-counter", "title": "Lap Counter", "description": "The pixel track marker advances with actual bounded lap counts and supports undo."},
+{"slug": "sprite-progress-fill", "tag": "sprite-progress-fill", "title": "Progress Fill", "description": "A real progress element supplied by the host fills with original pixel motion."}
 ];
