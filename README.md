@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-54 of 218 planned controls, not a completed release.
+57 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -78,6 +78,10 @@
 | [Icon Picker](demo.html?control=sprite-icon-picker) | Original pixel glyphs move as the actual native icon choice changes. |
 | [Emblem Choice](demo.html?control=sprite-emblem-choice) | Distinct pixel badge emblems brighten and expand with real selection. |
 | [Avatar Picker](demo.html?control=sprite-avatar-picker) | Three original pixel portraits lift when the native avatar selection changes. |
+
+| [Tag Multi Select](demo.html?control=sprite-tag-multi-select) | Unique actual tags snap into pixel chips when added and can be removed individually. |
+| [Weekday Picker](demo.html?control=sprite-weekday-picker) | Pixel calendar cells rise to match actual independent day selections. |
+| [Size Picker](demo.html?control=sprite-size-picker) | An original square pixel sprite grows to the real size selected by native radio choices. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
