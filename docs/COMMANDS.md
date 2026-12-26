@@ -205,3 +205,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Slot Allocation | `npm install @brajesh31-dev/sprite-slot-allocation` | `<sprite-slot-allocation>` |
 | Capacity Counter | `npm install @brajesh31-dev/sprite-capacity-counter` | `<sprite-capacity-counter>` |
 | Add Item | `npm install @brajesh31-dev/sprite-add-item` | `<sprite-add-item>` |
+| Remove Confirm | `npm install @brajesh31-dev/sprite-remove-confirm` | `<sprite-remove-confirm>` |
+| Undo Removal | `npm install @brajesh31-dev/sprite-undo-removal` | `<sprite-undo-removal>` |
+| Rename Field | `npm install @brajesh31-dev/sprite-rename-field` | `<sprite-rename-field>` |
