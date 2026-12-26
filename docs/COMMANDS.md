@@ -169,3 +169,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Bold Preference | `npm install @brajesh31-dev/sprite-bold-preference` | `<sprite-bold-preference>` |
 | Underline Switch | `npm install @brajesh31-dev/sprite-underline-switch` | `<sprite-underline-switch>` |
 | Font Weight | `npm install @brajesh31-dev/sprite-font-weight` | `<sprite-font-weight>` |
+| Letter Spacing | `npm install @brajesh31-dev/sprite-letter-spacing` | `<sprite-letter-spacing>` |
+| Text Wrap | `npm install @brajesh31-dev/sprite-text-wrap` | `<sprite-text-wrap>` |
+| Character Limit | `npm install @brajesh31-dev/sprite-character-limit` | `<sprite-character-limit>` |
