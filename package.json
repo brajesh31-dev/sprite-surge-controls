@@ -75,7 +75,10 @@
     "./sprite-hue-dial": "./controls/sprite-hue-dial.js",
     "./sprite-saturation-meter": "./controls/sprite-saturation-meter.js",
     "./sprite-lightness-control": "./controls/sprite-lightness-control.js",
-    "./sprite-opacity-slider": "./controls/sprite-opacity-slider.js"
+    "./sprite-opacity-slider": "./controls/sprite-opacity-slider.js",
+    "./sprite-contrast-checker": "./controls/sprite-contrast-checker.js",
+    "./sprite-zoom-dial": "./controls/sprite-zoom-dial.js",
+    "./sprite-angle-spinner": "./controls/sprite-angle-spinner.js"
   },
   "files": [
     "controls",
