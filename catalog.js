@@ -47,5 +47,8 @@ export const ITEMS=[
 {"slug": "sprite-language-selector", "tag": "sprite-language-selector", "title": "Language Selector", "description": "The native locale changes the actual example language while a pixel globe pivots."},
 {"slug": "sprite-currency-selector", "tag": "sprite-currency-selector", "title": "Currency Selector", "description": "A pixel coin flips with actual currency formatting of a supplied amount, not conversion."},
 {"slug": "sprite-unit-selector", "tag": "sprite-unit-selector", "title": "Unit Selector", "description": "A pixel ruler changes spacing as the actual canonical length is converted between units."},
-{"slug": "sprite-sort-direction", "tag": "sprite-sort-direction", "title": "Sort Direction", "description": "A pixel direction marker reverses and real local values are sorted in the corresponding order."}
+{"slug": "sprite-sort-direction", "tag": "sprite-sort-direction", "title": "Sort Direction", "description": "A pixel direction marker reverses and real local values are sorted in the corresponding order."},
+{"slug": "sprite-priority-choice", "tag": "sprite-priority-choice", "title": "Priority Choice", "description": "Pixel chevrons rise with the actual low, normal or high native priority choice."},
+{"slug": "sprite-status-picker", "tag": "sprite-status-picker", "title": "Status Picker", "description": "A pixel status tile snaps between actual draft, review and complete state."},
+{"slug": "sprite-mood-choice", "tag": "sprite-mood-choice", "title": "Mood Choice", "description": "Three original pixel expressions lift with the actual mood selection."}
 ];
