@@ -107,5 +107,8 @@ export const ITEMS=[
 {"slug": "sprite-skip-link", "tag": "sprite-skip-link", "title": "Skip Link", "description": "The pixel skip arrow transfers keyboard focus to an actual content target."},
 {"slug": "sprite-section-navigator", "tag": "sprite-section-navigator", "title": "Section Navigator", "description": "Actual local section selection moves focus to the corresponding slotted content."},
 {"slug": "sprite-page-jump", "tag": "sprite-page-jump", "title": "Page Jump", "description": "A pixel jump occurs only when the entered page is an actual valid integer."},
-{"slug": "sprite-step-navigator", "tag": "sprite-step-navigator", "title": "Step Navigator", "description": "Pixel tiles rise and settle according to the real bounded current step."}
+{"slug": "sprite-step-navigator", "tag": "sprite-step-navigator", "title": "Step Navigator", "description": "Pixel tiles rise and settle according to the real bounded current step."},
+{"slug": "sprite-carousel-flip", "tag": "sprite-carousel-flip", "title": "Carousel Flip", "description": "Original pixel cards flip in either direction with the actual carousel index."},
+{"slug": "sprite-pager-counter", "tag": "sprite-pager-counter", "title": "Pager Counter", "description": "The true page count derives from total items and page size, with actual range output."},
+{"slug": "sprite-filter-reset", "tag": "sprite-filter-reset", "title": "Filter Reset", "description": "The pixel reset mark reverses when real selected filters are cleared together."}
 ];
