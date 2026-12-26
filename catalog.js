@@ -182,5 +182,8 @@ export const ITEMS=[
 {"slug": "sprite-local-import", "tag": "sprite-local-import", "title": "Local Import", "description": "Reads bounded UTF-8 text locally and shows the exact imported value."},
 {"slug": "sprite-json-validation", "tag": "sprite-json-validation", "title": "JSON Validation", "description": "Pixel braces reflect genuine JSON parsing, without execution."},
 {"slug": "sprite-csv-validation", "tag": "sprite-csv-validation", "title": "CSV Validation", "description": "A pixel grid reflects strict CSV parsing and consistent column counts."},
-{"slug": "sprite-text-export", "tag": "sprite-text-export", "title": "Text Export", "description": "A pixel download chute exports exact UTF-8 local text."}
+{"slug": "sprite-text-export", "tag": "sprite-text-export", "title": "Text Export", "description": "A pixel download chute exports exact UTF-8 local text."},
+{"slug": "sprite-json-export", "tag": "sprite-json-export", "title": "JSON Export", "description": "Valid JSON is formatted and downloaded exactly as local UTF-8 data."},
+{"slug": "sprite-csv-export", "tag": "sprite-csv-export", "title": "CSV Export", "description": "Real CSV serialization with optional spreadsheet-safe cells."},
+{"slug": "sprite-record-select", "tag": "sprite-record-select", "title": "Record Select", "description": "Native selection of one record ID with original pixel icons."}
 ];
