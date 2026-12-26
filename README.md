@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-156 of 218 planned controls. This number describes the source catalog, not release status.
+159 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -164,6 +164,9 @@
 | 154 | [Focus Distance](demo.html?control=sprite-focus-distance) | Actual foreground and background pixel art blur follows selected focus distance. |
 | 155 | [Text Align](demo.html?control=sprite-text-align) | Original pixel alignment glyphs select the actual text alignment. |
 | 156 | [Text Case](demo.html?control=sprite-text-case) | The original lettering reveal uses real CSS text-case transformation. |
+| 157 | [Bold Preference](demo.html?control=sprite-bold-preference) | Toggles actual bold text with a pixel-powered impact. |
+| 158 | [Underline Switch](demo.html?control=sprite-underline-switch) | Reversible pixel slash and real text underline. |
+| 159 | [Font Weight](demo.html?control=sprite-font-weight) | Seven discrete font weights with live charge bars. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
