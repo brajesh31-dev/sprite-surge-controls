@@ -142,3 +142,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Schedule Toggle | `npm install @brajesh31-dev/sprite-schedule-toggle` | `<sprite-schedule-toggle>` |
 | Frequency Picker | `npm install @brajesh31-dev/sprite-frequency-picker` | `<sprite-frequency-picker>` |
 | Repeat Days | `npm install @brajesh31-dev/sprite-repeat-days` | `<sprite-repeat-days>` |
+| Calendar Navigation | `npm install @brajesh31-dev/sprite-calendar-navigation` | `<sprite-calendar-navigation>` |
+| Elapsed Time | `npm install @brajesh31-dev/sprite-elapsed-time` | `<sprite-elapsed-time>` |
+| Deadline Indicator | `npm install @brajesh31-dev/sprite-deadline-indicator` | `<sprite-deadline-indicator>` |
