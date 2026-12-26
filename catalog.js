@@ -77,5 +77,8 @@ export const ITEMS=[
 {"slug": "sprite-speed-dial", "tag": "sprite-speed-dial", "title": "Speed Dial", "description": "Pixel tachometer needle follows the actual selected target speed."},
 {"slug": "sprite-temperature-dial", "tag": "sprite-temperature-dial", "title": "Temperature Dial", "description": "Actual thermometer fill follows Celsius and displays calculated Fahrenheit."},
 {"slug": "sprite-percentage-meter", "tag": "sprite-percentage-meter", "title": "Percentage Meter", "description": "Pixel fill and tip follow the exact native percentage."},
-{"slug": "sprite-allocation-split", "tag": "sprite-allocation-split", "title": "Allocation Split", "description": "Pixel stock units move between two real bins while total quantity remains twelve."}
+{"slug": "sprite-allocation-split", "tag": "sprite-allocation-split", "title": "Allocation Split", "description": "Pixel stock units move between two real bins while total quantity remains twelve."},
+{"slug": "sprite-threshold-input", "tag": "sprite-threshold-input", "title": "Threshold Input", "description": "A true threshold marker compares against a supplied reading and shows the real result."},
+{"slug": "sprite-dial-tick-snap", "tag": "sprite-dial-tick-snap", "title": "Dial Tick Snap", "description": "A pixel rotor snaps to actual signed fifteen-degree increments."},
+{"slug": "sprite-frame-index", "tag": "sprite-frame-index", "title": "Frame Index", "description": "A pixel jump advances and reverses through twelve actual frame poses."}
 ];
