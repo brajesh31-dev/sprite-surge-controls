@@ -157,3 +157,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Frame Stepper | `npm install @brajesh31-dev/sprite-frame-stepper` | `<sprite-frame-stepper>` |
 | Play Pause | `npm install @brajesh31-dev/sprite-play-pause` | `<sprite-play-pause>` |
 | Loop Preference | `npm install @brajesh31-dev/sprite-loop-preference` | `<sprite-loop-preference>` |
+| Playback Direction | `npm install @brajesh31-dev/sprite-playback-direction` | `<sprite-playback-direction>` |
+| Timeline Zoom | `npm install @brajesh31-dev/sprite-timeline-zoom` | `<sprite-timeline-zoom>` |
+| Subtitle Toggle | `npm install @brajesh31-dev/sprite-subtitle-toggle` | `<sprite-subtitle-toggle>` |
