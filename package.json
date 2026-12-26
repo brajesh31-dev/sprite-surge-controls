@@ -1,0 +1,38 @@
+{
+  "name": "@brajesh31-dev/sprite-surge-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original self-contained pixel-art UI controls",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sprite-surge-controls.git"
+  },
+  "exports": {
+    "./sprite-blink-switch": "./controls/sprite-blink-switch.js",
+    "./sprite-pixel-check-burst": "./controls/sprite-pixel-check-burst.js",
+    "./sprite-star-seek": "./controls/sprite-star-seek.js"
+  },
+  "files": [
+    "controls",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "docs",
+    "catalog.js",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:release": "node scripts/pack-release.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
