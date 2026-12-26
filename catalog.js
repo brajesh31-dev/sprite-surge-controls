@@ -38,5 +38,8 @@ export const ITEMS=[
 {"slug": "sprite-rating-hearts", "tag": "sprite-rating-hearts", "title": "Rating Hearts", "version":2, "description": "Five pixel hearts fill and rise exactly to the native radio rating."},
 {"slug": "sprite-half-star-rating", "tag": "sprite-half-star-rating", "title": "Half-Star Rating", "description": "Five original pixel stars fill according to a native half-step range."},
 {"slug": "sprite-compass-direction", "tag": "sprite-compass-direction", "title": "Compass Direction", "description": "A pixel compass needle pivots to the exact native cardinal choice."},
-{"slug": "sprite-anchor-grid", "tag": "sprite-anchor-grid", "title": "Anchor Grid", "description": "A pixel reticle travels between nine actual native anchor choices."}
+{"slug": "sprite-anchor-grid", "tag": "sprite-anchor-grid", "title": "Anchor Grid", "description": "A pixel reticle travels between nine actual native anchor choices."},
+{"slug": "sprite-choice-chips", "tag": "sprite-choice-chips", "title": "Choice Chips", "description": "Original pixel effect chips lift into the actual independent native selection set."},
+{"slug": "sprite-select-counter", "tag": "sprite-select-counter", "title": "Select Counter", "description": "Three pixel inventory slots track a bounded native selection, disabling unavailable options."},
+{"slug": "sprite-category-filter", "tag": "sprite-category-filter", "title": "Category Filter", "description": "Actual category choice filters local examples and matching pixel tiles appear."}
 ];
