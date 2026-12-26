@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-153 of 218 planned controls. This number describes the source catalog, not release status.
+156 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -161,6 +161,9 @@
 | 151 | [Image Fit Choice](demo.html?control=sprite-image-fit-choice) | Actual SVG image fitting changes between contain, cover and fill. |
 | 152 | [Caption Position](demo.html?control=sprite-caption-position) | The real slotted caption moves to the selected native position. |
 | 153 | [Layer Visibility](demo.html?control=sprite-layer-visibility) | Original pixel artwork layers appear and disappear according to real independent checkbox states. |
+| 154 | [Focus Distance](demo.html?control=sprite-focus-distance) | Actual foreground and background pixel art blur follows selected focus distance. |
+| 155 | [Text Align](demo.html?control=sprite-text-align) | Original pixel alignment glyphs select the actual text alignment. |
+| 156 | [Text Case](demo.html?control=sprite-text-case) | The original lettering reveal uses real CSS text-case transformation. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
