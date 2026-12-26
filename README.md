@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-168 of 218 planned controls. This number describes the source catalog, not release status.
+171 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -176,6 +176,9 @@
 | 166 | [Email Input](demo.html?control=sprite-email-input) | A pixel envelope seals when native email validation passes. |
 | 167 | [URL Input](demo.html?control=sprite-url-input) | A pixel bridge links valid HTTP(S) URLs without contacting them. |
 | 168 | [Numeric Input](demo.html?control=sprite-numeric-input) | A native number field with working bounded step keys. |
+| 169 | [Phone Input](demo.html?control=sprite-phone-input) | Pixel signal responds to real phone number format validation. |
+| 170 | [Text Mask](demo.html?control=sprite-text-mask) | Live inventory code mask with three distinct completion blocks. |
+| 171 | [Required Field](demo.html?control=sprite-required-field) | A pixel lock opens only when the actual required value is valid. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
