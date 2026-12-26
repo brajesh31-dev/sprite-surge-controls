@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-120 of 218 planned controls. This number describes the source catalog, not release status.
+123 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -128,6 +128,9 @@
 | 118 | [Split Timer](demo.html?control=sprite-split-timer) | Pixel split tiles record actual monotonic elapsed timestamps without stopping the timer. |
 | 119 | [Lap Counter](demo.html?control=sprite-lap-counter) | The pixel track marker advances with actual bounded lap counts and supports undo. |
 | 120 | [Progress Fill](demo.html?control=sprite-progress-fill) | A real progress element supplied by the host fills with original pixel motion. |
+| 121 | [Progress Stepper](demo.html?control=sprite-progress-stepper) | Pixel progress rises and falls according to actual completed stages. |
+| 122 | [Date Picker](demo.html?control=sprite-date-picker) | Pixel calendar day flips to the real native date. |
+| 123 | [Month Selector](demo.html?control=sprite-month-selector) | A pixel month tile slides to the actual native month selection. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
