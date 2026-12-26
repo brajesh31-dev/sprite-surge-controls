@@ -139,3 +139,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Week Selector | `npm install @brajesh31-dev/sprite-week-selector` | `<sprite-week-selector>` |
 | Duration Stepper | `npm install @brajesh31-dev/sprite-duration-stepper` | `<sprite-duration-stepper>` |
 | Interval Picker | `npm install @brajesh31-dev/sprite-interval-picker` | `<sprite-interval-picker>` |
+| Schedule Toggle | `npm install @brajesh31-dev/sprite-schedule-toggle` | `<sprite-schedule-toggle>` |
+| Frequency Picker | `npm install @brajesh31-dev/sprite-frequency-picker` | `<sprite-frequency-picker>` |
+| Repeat Days | `npm install @brajesh31-dev/sprite-repeat-days` | `<sprite-repeat-days>` |
