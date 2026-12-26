@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-18 of 218 planned controls, not a completed release.
+21 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -30,6 +30,10 @@
 | [Pause Frame](demo.html?control=sprite-pause-frame) | A real frame index advances only while the native play preference is active and remains frozen on pause. |
 | [Copy Rune](demo.html?control=sprite-copy-rune) | A pixel copy tile moves only after the actual clipboard write succeeds, with a visible failure state. |
 | [Confirm Gate](demo.html?control=sprite-confirm-gate) | Pixel doors part after a real confirmation; the same control reverses it. |
+
+| [Cancel Flick](demo.html?control=sprite-cancel-flick) | The pending tile flicks away when canceled; restoring the action reverses the mechanism. |
+| [Reload Ring](demo.html?control=sprite-reload-ring) | Pixel arrows rotate on actual native refresh activation and emit an event containing the count. |
+| [Retry Spark](demo.html?control=sprite-retry-spark) | The sprite charges while a supplied async operation is running, then reports its real outcome. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
