@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-177 of 218 planned controls. This number describes the source catalog, not release status.
+180 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -185,6 +185,9 @@
 | 175 | [Tag Entry](demo.html?control=sprite-tag-entry) | Add and remove genuine unique tags with pixel token controls. |
 | 176 | [File Picker](demo.html?control=sprite-file-picker) | Native local file selection with an original docking pixel sprite. |
 | 177 | [File Remove](demo.html?control=sprite-file-remove) | Remove an actual File from a local collection of pixel tickets. |
+| 178 | [File Type Filter](demo.html?control=sprite-file-type-filter) | A pixel gate accepts matching local file extensions and rejects mismatches. |
+| 179 | [Image Attachment](demo.html?control=sprite-image-attachment) | An actual local raster is decoded and previewed in a pixel frame. |
+| 180 | [Local Import](demo.html?control=sprite-local-import) | Reads bounded UTF-8 text locally and shows the exact imported value. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
