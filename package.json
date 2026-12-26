@@ -66,7 +66,10 @@
     "./sprite-avatar-picker": "./controls/sprite-avatar-picker.js",
     "./sprite-tag-multi-select": "./controls/sprite-tag-multi-select.js",
     "./sprite-weekday-picker": "./controls/sprite-weekday-picker.js",
-    "./sprite-size-picker": "./controls/sprite-size-picker.js"
+    "./sprite-size-picker": "./controls/sprite-size-picker.js",
+    "./sprite-aspect-ratio": "./controls/sprite-aspect-ratio.js",
+    "./sprite-playback-speed": "./controls/sprite-playback-speed.js",
+    "./sprite-difficulty-choice": "./controls/sprite-difficulty-choice.js"
   },
   "files": [
     "controls",
