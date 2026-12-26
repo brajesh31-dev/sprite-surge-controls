@@ -41,5 +41,8 @@ export const ITEMS=[
 {"slug": "sprite-anchor-grid", "tag": "sprite-anchor-grid", "title": "Anchor Grid", "description": "A pixel reticle travels between nine actual native anchor choices."},
 {"slug": "sprite-choice-chips", "tag": "sprite-choice-chips", "title": "Choice Chips", "description": "Original pixel effect chips lift into the actual independent native selection set."},
 {"slug": "sprite-select-counter", "tag": "sprite-select-counter", "title": "Select Counter", "description": "Three pixel inventory slots track a bounded native selection, disabling unavailable options."},
-{"slug": "sprite-category-filter", "tag": "sprite-category-filter", "title": "Category Filter", "description": "Actual category choice filters local examples and matching pixel tiles appear."}
+{"slug": "sprite-category-filter", "tag": "sprite-category-filter", "title": "Category Filter", "description": "Actual category choice filters local examples and matching pixel tiles appear."},
+{"slug": "sprite-theme-choice", "tag": "sprite-theme-choice", "title": "Theme Choice", "description": "A pixel sun or moon travels as the actual local palette changes, including system auto mode."},
+{"slug": "sprite-font-choice", "tag": "sprite-font-choice", "title": "Font Choice", "description": "The actual local typeface switches with a stepped pixel reveal; no external fonts."},
+{"slug": "sprite-language-selector", "tag": "sprite-language-selector", "title": "Language Selector", "description": "The native locale changes the actual example language while a pixel globe pivots."}
 ];
