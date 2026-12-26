@@ -172,3 +172,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Letter Spacing | `npm install @brajesh31-dev/sprite-letter-spacing` | `<sprite-letter-spacing>` |
 | Text Wrap | `npm install @brajesh31-dev/sprite-text-wrap` | `<sprite-text-wrap>` |
 | Character Limit | `npm install @brajesh31-dev/sprite-character-limit` | `<sprite-character-limit>` |
+| Password Reveal | `npm install @brajesh31-dev/sprite-password-reveal` | `<sprite-password-reveal>` |
+| Value Copy | `npm install @brajesh31-dev/sprite-value-copy` | `<sprite-value-copy>` |
+| Input Clear | `npm install @brajesh31-dev/sprite-input-clear` | `<sprite-input-clear>` |
