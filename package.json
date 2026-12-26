@@ -39,7 +39,10 @@
     "./sprite-select-all": "./controls/sprite-select-all.js",
     "./sprite-mixed-checkbox": "./controls/sprite-mixed-checkbox.js",
     "./sprite-active-tab-toggle": "./controls/sprite-active-tab-toggle.js",
-    "./sprite-focus-mode": "./controls/sprite-focus-mode.js"
+    "./sprite-focus-mode": "./controls/sprite-focus-mode.js",
+    "./sprite-element-radio": "./controls/sprite-element-radio.js",
+    "./sprite-color-swatch": "./controls/sprite-color-swatch.js",
+    "./sprite-three-way-switch": "./controls/sprite-three-way-switch.js"
   },
   "files": [
     "controls",
