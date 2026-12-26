@@ -155,5 +155,8 @@ export const ITEMS=[
 {"slug": "sprite-layer-visibility", "tag": "sprite-layer-visibility", "title": "Layer Visibility", "description": "Original pixel artwork layers appear and disappear according to real independent checkbox states."},
 {"slug": "sprite-focus-distance", "tag": "sprite-focus-distance", "title": "Focus Distance", "description": "Actual foreground and background pixel art blur follows selected focus distance."},
 {"slug": "sprite-text-align", "tag": "sprite-text-align", "title": "Text Align", "description": "Original pixel alignment glyphs select the actual text alignment."},
-{"slug": "sprite-text-case", "tag": "sprite-text-case", "title": "Text Case", "description": "The original lettering reveal uses real CSS text-case transformation."}
+{"slug": "sprite-text-case", "tag": "sprite-text-case", "title": "Text Case", "description": "The original lettering reveal uses real CSS text-case transformation."},
+{"slug": "sprite-bold-preference", "tag": "sprite-bold-preference", "title": "Bold Preference", "description": "Toggles actual bold text with a pixel-powered impact."},
+{"slug": "sprite-underline-switch", "tag": "sprite-underline-switch", "title": "Underline Switch", "description": "Reversible pixel slash and real text underline."},
+{"slug": "sprite-font-weight", "tag": "sprite-font-weight", "title": "Font Weight", "description": "Seven discrete font weights with live charge bars."}
 ];
