@@ -86,5 +86,8 @@ export const ITEMS=[
 {"slug": "sprite-border-radius", "tag": "sprite-border-radius", "title": "Border Radius", "description": "An actual pixel badge corner radius follows the native slider value."},
 {"slug": "sprite-text-size", "tag": "sprite-text-size", "title": "Text Size", "description": "A real local motion-lettered sample resizes to the selected font size."},
 {"slug": "sprite-line-height", "tag": "sprite-line-height", "title": "Line Height", "description": "Pixel ruler and two lines of text use the actual selected line-height."},
-{"slug": "sprite-rotation-input", "tag": "sprite-rotation-input", "title": "Rotation Input", "description": "An original pixel tile rotates to the exact signed native angle."}
+{"slug": "sprite-rotation-input", "tag": "sprite-rotation-input", "title": "Rotation Input", "description": "An original pixel tile rotates to the exact signed native angle."},
+{"slug": "sprite-scale-input", "tag": "sprite-scale-input", "title": "Scale Input", "description": "The pixel sprite scales to the actual native hundredth-step factor."},
+{"slug": "sprite-pan-offset", "tag": "sprite-pan-offset", "title": "Pan Offset", "description": "An original pixel panorama translates under its clipped frame by the real selected offset."},
+{"slug": "sprite-crop-bounds", "tag": "sprite-crop-bounds", "title": "Crop Bounds", "description": "Two independently constrained native crop bounds mask a real original pixel image."}
 ];
