@@ -141,7 +141,10 @@
     "./sprite-interval-picker": "./controls/sprite-interval-picker.js",
     "./sprite-schedule-toggle": "./controls/sprite-schedule-toggle.js",
     "./sprite-frequency-picker": "./controls/sprite-frequency-picker.js",
-    "./sprite-repeat-days": "./controls/sprite-repeat-days.js"
+    "./sprite-repeat-days": "./controls/sprite-repeat-days.js",
+    "./sprite-calendar-navigation": "./controls/sprite-calendar-navigation.js",
+    "./sprite-elapsed-time": "./controls/sprite-elapsed-time.js",
+    "./sprite-deadline-indicator": "./controls/sprite-deadline-indicator.js"
   },
   "files": [
     "controls",
