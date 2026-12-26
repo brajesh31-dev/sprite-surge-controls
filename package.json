@@ -210,7 +210,10 @@
     "./sprite-rename-field": "./controls/sprite-rename-field.js",
     "./sprite-draft-save": "./controls/sprite-draft-save.js",
     "./sprite-draft-restore": "./controls/sprite-draft-restore.js",
-    "./sprite-editable-label": "./controls/sprite-editable-label.js"
+    "./sprite-editable-label": "./controls/sprite-editable-label.js",
+    "./sprite-list-search": "./controls/sprite-list-search.js",
+    "./sprite-stable-sort": "./controls/sprite-stable-sort.js",
+    "./sprite-list-filter": "./controls/sprite-list-filter.js"
   },
   "files": [
     "controls",
