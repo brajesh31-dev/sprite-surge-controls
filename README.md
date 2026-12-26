@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-117 of 218 planned controls. This number describes the source catalog, not release status.
+120 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -125,6 +125,9 @@
 | 115 | [Overflow Menu](demo.html?control=sprite-overflow-menu) | Pixel dots rearrange to reveal actual keyboard-accessible action choices. |
 | 116 | [Countdown Start](demo.html?control=sprite-countdown-start) | Pixel sand and progress shrink with a real monotonic pausable countdown. |
 | 117 | [Stopwatch](demo.html?control=sprite-stopwatch) | Pixel watch hand tracks actual elapsed time with pause and reset. |
+| 118 | [Split Timer](demo.html?control=sprite-split-timer) | Pixel split tiles record actual monotonic elapsed timestamps without stopping the timer. |
+| 119 | [Lap Counter](demo.html?control=sprite-lap-counter) | The pixel track marker advances with actual bounded lap counts and supports undo. |
+| 120 | [Progress Fill](demo.html?control=sprite-progress-fill) | A real progress element supplied by the host fills with original pixel motion. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
