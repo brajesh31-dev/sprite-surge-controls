@@ -1,0 +1,10 @@
+/** Subtitle Toggle — actual local caption visibility preference. MIT */
+export class SpriteSubtitleToggle extends HTMLElement{
+ static formAssociated=true;#i;#v=true;
+ constructor(){super();this.#i=this.attachInternals();let s=this.attachShadow({mode:'open'});s.innerHTML=`<style>
+ :host{display:block;width:min(100%,246px);font:700 12px/1.3 system-ui;color:#252134}*{box-sizing:border-box}.stage{height:55px;border:2px solid #252134;background:#514471;position:relative;display:grid;place-items:center;overflow:hidden}.sprite{width:23px;height:23px;background:#22c9b8;border:2px solid #252134;position:absolute;top:6px;left:10px}.caption{position:absolute;bottom:5px;left:20px;right:20px;text-align:center;font:700 10px monospace;color:#252134;background:#ffe15c;padding:3px;animation:appear .18s steps(3,end)}.caption[hidden]{display:none}@keyframes appear{from{transform:translateY(6px);opacity:0}to{transform:none;opacity:1}}label{display:flex;gap:7px;align-items:center;margin-top:7px;font:850 11px system-ui;cursor:pointer}input{accent-color:#514471}input:focus-visible{outline:3px solid #514471;outline-offset:2px}@media(prefers-reduced-motion:reduce){.caption{animation:none!important}}
+ </style><div class="stage"><i class="sprite" aria-hidden="true"></i><div class="caption"><slot>Ready to move</slot></div></div><label><input type="checkbox">Show subtitles</label>`;s.querySelector('input').onchange=e=>{this.value=e.target.checked;this.dispatchEvent(new Event('change',{bubbles:true,composed:true}))}}
+ connectedCallback(){this.#paint()}get value(){return this.#v}set value(v){this.#v=v===true||v==='true';this.#paint()}formResetCallback(){this.value=true}formStateRestoreCallback(v){this.value=v}formDisabledCallback(d){this.#paint(d)}
+ #paint(d=this.hasAttribute('disabled')||this.matches(':disabled')){let s=this.shadowRoot,i=s.querySelector('input');i.checked=this.value;i.disabled=d;s.querySelector('.caption').hidden=!this.value;this.#i.setFormValue(String(this.value))}
+}
+if(!customElements.get('sprite-subtitle-toggle'))customElements.define('sprite-subtitle-toggle',SpriteSubtitleToggle);
