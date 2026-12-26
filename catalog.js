@@ -179,5 +179,8 @@ export const ITEMS=[
 {"slug": "sprite-file-remove", "tag": "sprite-file-remove", "title": "File Remove", "description": "Remove an actual File from a local collection of pixel tickets."},
 {"slug": "sprite-file-type-filter", "tag": "sprite-file-type-filter", "title": "File Type Filter", "description": "A pixel gate accepts matching local file extensions and rejects mismatches."},
 {"slug": "sprite-image-attachment", "tag": "sprite-image-attachment", "title": "Image Attachment", "description": "An actual local raster is decoded and previewed in a pixel frame."},
-{"slug": "sprite-local-import", "tag": "sprite-local-import", "title": "Local Import", "description": "Reads bounded UTF-8 text locally and shows the exact imported value."}
+{"slug": "sprite-local-import", "tag": "sprite-local-import", "title": "Local Import", "description": "Reads bounded UTF-8 text locally and shows the exact imported value."},
+{"slug": "sprite-json-validation", "tag": "sprite-json-validation", "title": "JSON Validation", "description": "Pixel braces reflect genuine JSON parsing, without execution."},
+{"slug": "sprite-csv-validation", "tag": "sprite-csv-validation", "title": "CSV Validation", "description": "A pixel grid reflects strict CSV parsing and consistent column counts."},
+{"slug": "sprite-text-export", "tag": "sprite-text-export", "title": "Text Export", "description": "A pixel download chute exports exact UTF-8 local text."}
 ];
