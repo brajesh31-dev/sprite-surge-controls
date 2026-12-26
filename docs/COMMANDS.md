@@ -160,3 +160,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Playback Direction | `npm install @brajesh31-dev/sprite-playback-direction` | `<sprite-playback-direction>` |
 | Timeline Zoom | `npm install @brajesh31-dev/sprite-timeline-zoom` | `<sprite-timeline-zoom>` |
 | Subtitle Toggle | `npm install @brajesh31-dev/sprite-subtitle-toggle` | `<sprite-subtitle-toggle>` |
+| Image Fit Choice | `npm install @brajesh31-dev/sprite-image-fit-choice` | `<sprite-image-fit-choice>` |
+| Caption Position | `npm install @brajesh31-dev/sprite-caption-position` | `<sprite-caption-position>` |
+| Layer Visibility | `npm install @brajesh31-dev/sprite-layer-visibility` | `<sprite-layer-visibility>` |
