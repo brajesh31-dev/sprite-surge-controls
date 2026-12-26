@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-15 of 218 planned controls, not a completed release.
+18 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -26,6 +26,10 @@
 | [Visibility Lens](demo.html?control=sprite-visibility-lens) | Pixel eyelids separate to reveal actual slotted details and close on reversal. |
 | [Pin Badge](demo.html?control=sprite-pin-badge) | A pixel pin drives into a paper tile as the real pinned preference is selected. |
 | [Notification Bell](demo.html?control=sprite-notification-bell) | The pixel bell swings and the damper retracts when the real notification preference is enabled. |
+
+| [Pause Frame](demo.html?control=sprite-pause-frame) | A real frame index advances only while the native play preference is active and remains frozen on pause. |
+| [Copy Rune](demo.html?control=sprite-copy-rune) | A pixel copy tile moves only after the actual clipboard write succeeds, with a visible failure state. |
+| [Confirm Gate](demo.html?control=sprite-confirm-gate) | Pixel doors part after a real confirmation; the same control reverses it. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
