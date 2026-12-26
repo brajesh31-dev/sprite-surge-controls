@@ -203,5 +203,8 @@ export const ITEMS=[
 {"slug": "sprite-editable-label", "tag": "sprite-editable-label", "title": "Editable Label", "description": "Inline label editing with real Enter, blur and Escape semantics."},
 {"slug": "sprite-list-search", "tag": "sprite-list-search", "title": "List Search", "description": "Native search reveals the actual matching element records."},
 {"slug": "sprite-stable-sort", "tag": "sprite-stable-sort", "title": "Stable Sort", "description": "Real record sorting with stable ties and pixel-bar movement."},
-{"slug": "sprite-list-filter", "tag": "sprite-list-filter", "title": "List Filter", "description": "Native category checkboxes filter the true matching record set."}
+{"slug": "sprite-list-filter", "tag": "sprite-list-filter", "title": "List Filter", "description": "Native category checkboxes filter the true matching record set."},
+{"slug": "sprite-item-bookmark", "tag": "sprite-item-bookmark", "title": "Item Bookmark", "description": "Actual per-record bookmarks with animated pixel ribbons."},
+{"slug": "sprite-notice-dismiss", "tag": "sprite-notice-dismiss", "title": "Notice Dismiss", "description": "A local notice genuinely disappears through stepped pixel motion."},
+{"slug": "sprite-notice-undo", "tag": "sprite-notice-undo", "title": "Notice Undo", "description": "Restore the exact original local notice with a reversible fold."}
 ];
