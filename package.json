@@ -114,7 +114,10 @@
     "./sprite-history-back": "./controls/sprite-history-back.js",
     "./sprite-history-forward": "./controls/sprite-history-forward.js",
     "./sprite-scroll-to-top": "./controls/sprite-scroll-to-top.js",
-    "./sprite-skip-link": "./controls/sprite-skip-link.js"
+    "./sprite-skip-link": "./controls/sprite-skip-link.js",
+    "./sprite-section-navigator": "./controls/sprite-section-navigator.js",
+    "./sprite-page-jump": "./controls/sprite-page-jump.js",
+    "./sprite-step-navigator": "./controls/sprite-step-navigator.js"
   },
   "files": [
     "controls",
