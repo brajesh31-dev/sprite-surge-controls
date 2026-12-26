@@ -175,3 +175,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Password Reveal | `npm install @brajesh31-dev/sprite-password-reveal` | `<sprite-password-reveal>` |
 | Value Copy | `npm install @brajesh31-dev/sprite-value-copy` | `<sprite-value-copy>` |
 | Input Clear | `npm install @brajesh31-dev/sprite-input-clear` | `<sprite-input-clear>` |
+| Email Input | `npm install @brajesh31-dev/sprite-email-input` | `<sprite-email-input>` |
+| URL Input | `npm install @brajesh31-dev/sprite-url-input` | `<sprite-url-input>` |
+| Numeric Input | `npm install @brajesh31-dev/sprite-numeric-input` | `<sprite-numeric-input>` |
