@@ -208,3 +208,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Remove Confirm | `npm install @brajesh31-dev/sprite-remove-confirm` | `<sprite-remove-confirm>` |
 | Undo Removal | `npm install @brajesh31-dev/sprite-undo-removal` | `<sprite-undo-removal>` |
 | Rename Field | `npm install @brajesh31-dev/sprite-rename-field` | `<sprite-rename-field>` |
+| Draft Save | `npm install @brajesh31-dev/sprite-draft-save` | `<sprite-draft-save>` |
+| Draft Restore | `npm install @brajesh31-dev/sprite-draft-restore` | `<sprite-draft-restore>` |
+| Editable Label | `npm install @brajesh31-dev/sprite-editable-label` | `<sprite-editable-label>` |
