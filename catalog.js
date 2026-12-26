@@ -119,5 +119,8 @@ export const ITEMS=[
 {"slug": "sprite-stopwatch", "tag": "sprite-stopwatch", "title": "Stopwatch", "description": "Pixel watch hand tracks actual elapsed time with pause and reset."},
 {"slug": "sprite-split-timer", "tag": "sprite-split-timer", "title": "Split Timer", "description": "Pixel split tiles record actual monotonic elapsed timestamps without stopping the timer."},
 {"slug": "sprite-lap-counter", "tag": "sprite-lap-counter", "title": "Lap Counter", "description": "The pixel track marker advances with actual bounded lap counts and supports undo."},
-{"slug": "sprite-progress-fill", "tag": "sprite-progress-fill", "title": "Progress Fill", "description": "A real progress element supplied by the host fills with original pixel motion."}
+{"slug": "sprite-progress-fill", "tag": "sprite-progress-fill", "title": "Progress Fill", "description": "A real progress element supplied by the host fills with original pixel motion."},
+{"slug": "sprite-progress-stepper", "tag": "sprite-progress-stepper", "title": "Progress Stepper", "description": "Pixel progress rises and falls according to actual completed stages."},
+{"slug": "sprite-date-picker", "tag": "sprite-date-picker", "title": "Date Picker", "description": "Pixel calendar day flips to the real native date."},
+{"slug": "sprite-month-selector", "tag": "sprite-month-selector", "title": "Month Selector", "description": "A pixel month tile slides to the actual native month selection."}
 ];
