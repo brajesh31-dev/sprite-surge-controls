@@ -181,3 +181,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Phone Input | `npm install @brajesh31-dev/sprite-phone-input` | `<sprite-phone-input>` |
 | Text Mask | `npm install @brajesh31-dev/sprite-text-mask` | `<sprite-text-mask>` |
 | Required Field | `npm install @brajesh31-dev/sprite-required-field` | `<sprite-required-field>` |
+| Validation Feedback | `npm install @brajesh31-dev/sprite-validation-feedback` | `<sprite-validation-feedback>` |
+| Code Input | `npm install @brajesh31-dev/sprite-code-input` | `<sprite-code-input>` |
+| Text Area | `npm install @brajesh31-dev/sprite-text-area` | `<sprite-text-area>` |
