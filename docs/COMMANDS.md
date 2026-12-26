@@ -112,3 +112,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Search Reveal | `npm install @brajesh31-dev/sprite-search-reveal` | `<sprite-search-reveal>` |
 | Search Suggestions | `npm install @brajesh31-dev/sprite-search-suggestions` | `<sprite-search-suggestions>` |
 | History Back | `npm install @brajesh31-dev/sprite-history-back` | `<sprite-history-back>` |
+| History Forward | `npm install @brajesh31-dev/sprite-history-forward` | `<sprite-history-forward>` |
+| Scroll To Top | `npm install @brajesh31-dev/sprite-scroll-to-top` | `<sprite-scroll-to-top>` |
+| Skip Link | `npm install @brajesh31-dev/sprite-skip-link` | `<sprite-skip-link>` |
