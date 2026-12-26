@@ -93,7 +93,10 @@
     "./sprite-frame-index": "./controls/sprite-frame-index.js",
     "./sprite-grid-cell-size": "./controls/sprite-grid-cell-size.js",
     "./sprite-spacing-slider": "./controls/sprite-spacing-slider.js",
-    "./sprite-border-radius": "./controls/sprite-border-radius.js"
+    "./sprite-border-radius": "./controls/sprite-border-radius.js",
+    "./sprite-text-size": "./controls/sprite-text-size.js",
+    "./sprite-line-height": "./controls/sprite-line-height.js",
+    "./sprite-rotation-input": "./controls/sprite-rotation-input.js"
   },
   "files": [
     "controls",
