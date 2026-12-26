@@ -26,5 +26,8 @@ export const ITEMS=[
 {"slug": "sprite-motion-preference", "tag": "sprite-motion-preference", "title": "Motion Preference", "description": "Pixel speed lines retract with an actual local reduced-motion preference."},
 {"slug": "sprite-privacy-pixel", "tag": "sprite-privacy-pixel", "title": "Privacy Pixel", "description": "The actual displayed text is masked by pixel blocks and revealed as the blocks break apart."},
 {"slug": "sprite-online-status", "tag": "sprite-online-status", "title": "Online Status", "description": "A pixel marker travels between native online, away and busy availability options."},
-{"slug": "sprite-select-all", "tag": "sprite-select-all", "title": "Select All", "description": "Three pixel cells assemble according to actual individual and mixed checkbox selections."}
+{"slug": "sprite-select-all", "tag": "sprite-select-all", "title": "Select All", "description": "Three pixel cells assemble according to actual individual and mixed checkbox selections."},
+{"slug": "sprite-mixed-checkbox", "tag": "sprite-mixed-checkbox", "title": "Mixed Checkbox", "description": "Pixel strokes represent the actual three native checkbox states: mixed, checked and unchecked."},
+{"slug": "sprite-active-tab-toggle", "tag": "sprite-active-tab-toggle", "title": "Active Tab Toggle", "description": "A pixel cursor moves to the actual selected tab; arrow keys switch real panels."},
+{"slug": "sprite-focus-mode", "tag": "sprite-focus-mode", "title": "Focus Mode", "description": "Pixel corners converge as secondary slotted information is hidden by a real local focus preference."}
 ];
