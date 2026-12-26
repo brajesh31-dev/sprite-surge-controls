@@ -152,5 +152,8 @@ export const ITEMS=[
 {"slug": "sprite-subtitle-toggle", "tag": "sprite-subtitle-toggle", "title": "Subtitle Toggle", "description": "The real slotted subtitle appears or disappears according to the native checkbox."},
 {"slug": "sprite-image-fit-choice", "tag": "sprite-image-fit-choice", "title": "Image Fit Choice", "description": "Actual SVG image fitting changes between contain, cover and fill."},
 {"slug": "sprite-caption-position", "tag": "sprite-caption-position", "title": "Caption Position", "description": "The real slotted caption moves to the selected native position."},
-{"slug": "sprite-layer-visibility", "tag": "sprite-layer-visibility", "title": "Layer Visibility", "description": "Original pixel artwork layers appear and disappear according to real independent checkbox states."}
+{"slug": "sprite-layer-visibility", "tag": "sprite-layer-visibility", "title": "Layer Visibility", "description": "Original pixel artwork layers appear and disappear according to real independent checkbox states."},
+{"slug": "sprite-focus-distance", "tag": "sprite-focus-distance", "title": "Focus Distance", "description": "Actual foreground and background pixel art blur follows selected focus distance."},
+{"slug": "sprite-text-align", "tag": "sprite-text-align", "title": "Text Align", "description": "Original pixel alignment glyphs select the actual text alignment."},
+{"slug": "sprite-text-case", "tag": "sprite-text-case", "title": "Text Case", "description": "The original lettering reveal uses real CSS text-case transformation."}
 ];
