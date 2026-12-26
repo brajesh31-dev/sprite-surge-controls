@@ -184,3 +184,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Validation Feedback | `npm install @brajesh31-dev/sprite-validation-feedback` | `<sprite-validation-feedback>` |
 | Code Input | `npm install @brajesh31-dev/sprite-code-input` | `<sprite-code-input>` |
 | Text Area | `npm install @brajesh31-dev/sprite-text-area` | `<sprite-text-area>` |
+| Tag Entry | `npm install @brajesh31-dev/sprite-tag-entry` | `<sprite-tag-entry>` |
+| File Picker | `npm install @brajesh31-dev/sprite-file-picker` | `<sprite-file-picker>` |
+| File Remove | `npm install @brajesh31-dev/sprite-file-remove` | `<sprite-file-remove>` |
