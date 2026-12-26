@@ -162,7 +162,10 @@
     "./sprite-subtitle-toggle": "./controls/sprite-subtitle-toggle.js",
     "./sprite-image-fit-choice": "./controls/sprite-image-fit-choice.js",
     "./sprite-caption-position": "./controls/sprite-caption-position.js",
-    "./sprite-layer-visibility": "./controls/sprite-layer-visibility.js"
+    "./sprite-layer-visibility": "./controls/sprite-layer-visibility.js",
+    "./sprite-focus-distance": "./controls/sprite-focus-distance.js",
+    "./sprite-text-align": "./controls/sprite-text-align.js",
+    "./sprite-text-case": "./controls/sprite-text-case.js"
   },
   "files": [
     "controls",
