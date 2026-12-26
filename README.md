@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-174 of 218 planned controls. This number describes the source catalog, not release status.
+177 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -182,6 +182,9 @@
 | 172 | [Validation Feedback](demo.html?control=sprite-validation-feedback) | Three pixel seals genuinely reflect username rule validation. |
 | 173 | [Code Input](demo.html?control=sprite-code-input) | A six-digit reference code fills real pixel slots. |
 | 174 | [Text Area](demo.html?control=sprite-text-area) | A native multiline note with a real highlighted line gutter. |
+| 175 | [Tag Entry](demo.html?control=sprite-tag-entry) | Add and remove genuine unique tags with pixel token controls. |
+| 176 | [File Picker](demo.html?control=sprite-file-picker) | Native local file selection with an original docking pixel sprite. |
+| 177 | [File Remove](demo.html?control=sprite-file-remove) | Remove an actual File from a local collection of pixel tickets. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
