@@ -104,5 +104,8 @@ export const ITEMS=[
 {"slug": "sprite-history-back", "tag": "sprite-history-back", "title": "History Back", "description": "A pixel arrow moves backwards through actual local navigation history."},
 {"slug": "sprite-history-forward", "tag": "sprite-history-forward", "title": "History Forward", "description": "A pixel arrow moves forward through actual supplied local navigation history."},
 {"slug": "sprite-scroll-to-top", "tag": "sprite-scroll-to-top", "title": "Scroll To Top", "description": "The pixel jump arrow resets real scroll position in a local or supplied target."},
-{"slug": "sprite-skip-link", "tag": "sprite-skip-link", "title": "Skip Link", "description": "The pixel skip arrow transfers keyboard focus to an actual content target."}
+{"slug": "sprite-skip-link", "tag": "sprite-skip-link", "title": "Skip Link", "description": "The pixel skip arrow transfers keyboard focus to an actual content target."},
+{"slug": "sprite-section-navigator", "tag": "sprite-section-navigator", "title": "Section Navigator", "description": "Actual local section selection moves focus to the corresponding slotted content."},
+{"slug": "sprite-page-jump", "tag": "sprite-page-jump", "title": "Page Jump", "description": "A pixel jump occurs only when the entered page is an actual valid integer."},
+{"slug": "sprite-step-navigator", "tag": "sprite-step-navigator", "title": "Step Navigator", "description": "Pixel tiles rise and settle according to the real bounded current step."}
 ];
