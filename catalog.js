@@ -213,5 +213,9 @@ export const ITEMS=[
 {"slug": "sprite-review-revoke", "tag": "sprite-review-revoke", "title": "Review Revoke", "description": "Revoke and restore a real local review state with a pixel stamp."},
 {"slug": "sprite-action-history", "tag": "sprite-action-history", "title": "Action History", "description": "A genuine bounded edit history with actual undo."},
 {"slug": "sprite-selection-count", "tag": "sprite-selection-count", "title": "Selection Count", "description": "Native token selection count with Select All and Clear All."},
-{"slug": "sprite-local-toggle-group", "tag": "sprite-local-toggle-group", "title": "Local Toggle Group", "description": "Independent real local preference states drive pixel rails."}
+{"slug": "sprite-local-toggle-group", "tag": "sprite-local-toggle-group", "title": "Local Toggle Group", "description": "Independent real local preference states drive pixel rails."},
+{"slug": "sprite-range-reset", "tag": "sprite-range-reset", "title": "Range Reset", "description": "A native range returns to its real configured baseline."},
+{"slug": "sprite-focus-reset", "tag": "sprite-focus-reset", "title": "Focus Reset", "description": "Genuine keyboard focus restoration without altering current selection."},
+{"slug": "sprite-value-restore", "tag": "sprite-value-restore", "title": "Value Restore", "description": "Capture and restore the exact in-memory value snapshot."},
+{"slug": "sprite-final-review", "tag": "sprite-final-review", "title": "Final Review", "description": "Confirm a real local selection snapshot; edits invalidate approval."}
 ];
