@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-138 of 218 planned controls. This number describes the source catalog, not release status.
+141 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -146,6 +146,9 @@
 | 136 | [Loading Pause](demo.html?control=sprite-loading-pause) | Real pause and resume preference controls a host-supplied progress sample, without inventing network activity. |
 | 137 | [Buffer Range](demo.html?control=sprite-buffer-range) | The native seek is bounded by real supplied buffered extent on a pixel track. |
 | 138 | [Download Progress](demo.html?control=sprite-download-progress) | Pixel byte progress reflects only host-reported received and total bytes. |
+| 139 | [Upload Progress](demo.html?control=sprite-upload-progress) | Pixel transmitted-byte progress reflects only host-supplied sent and total bytes. |
+| 140 | [Task Completion](demo.html?control=sprite-task-completion) | Pixel checks follow actual independently selected tasks and true completion count. |
+| 141 | [Image Compare](demo.html?control=sprite-image-compare) | A pixel divider reveals the actual native split between two original artwork treatments. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
