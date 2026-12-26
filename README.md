@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-42 of 218 planned controls, not a completed release.
+45 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -62,6 +62,10 @@
 | [Choice Chips](demo.html?control=sprite-choice-chips) | Original pixel effect chips lift into the actual independent native selection set. |
 | [Select Counter](demo.html?control=sprite-select-counter) | Three pixel inventory slots track a bounded native selection, disabling unavailable options. |
 | [Category Filter](demo.html?control=sprite-category-filter) | Actual category choice filters local examples and matching pixel tiles appear. |
+
+| [Theme Choice](demo.html?control=sprite-theme-choice) | A pixel sun or moon travels as the actual local palette changes, including system auto mode. |
+| [Font Choice](demo.html?control=sprite-font-choice) | The actual local typeface switches with a stepped pixel reveal; no external fonts. |
+| [Language Selector](demo.html?control=sprite-language-selector) | The native locale changes the actual example language while a pixel globe pivots. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
