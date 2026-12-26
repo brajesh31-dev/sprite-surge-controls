@@ -5,5 +5,8 @@ export const ITEMS=[
 {slug:'sprite-star-seek',tag:'sprite-star-seek',title:'Star Seek',description:'An original pixel star follows the exact native range position with a directional trail.'},
 {"slug": "sprite-charge-action", "tag": "sprite-charge-action", "title": "Charge Action", "description": "A pixel core grows only while a continuous 650ms press is held; release after charge activates once."},
 {"slug": "sprite-double-dash", "tag": "sprite-double-dash", "title": "Double Dash", "description": "Two native presses within 1.2 seconds complete two directional dash poses and increment the actual action count."},
-{"slug": "sprite-toggle-shield", "tag": "sprite-toggle-shield", "title": "Toggle Shield", "description": "Three distinct shield plates assemble with the native pressed state and split apart on reversal."}
+{"slug": "sprite-toggle-shield", "tag": "sprite-toggle-shield", "title": "Toggle Shield", "description": "Three distinct shield plates assemble with the native pressed state and split apart on reversal."},
+{"slug": "sprite-heart-favorite", "tag": "sprite-heart-favorite", "title": "Heart Favorite", "description": "A cracked pixel heart assembles as the native favorite toggle changes."},
+{"slug": "sprite-save-crystal", "tag": "sprite-save-crystal", "title": "Save Crystal", "description": "The pixel crystal deposits into its slot when the bookmark is saved and withdraws on reversal."},
+{"slug": "sprite-mute-echo", "tag": "sprite-mute-echo", "title": "Mute Echo", "description": "Stepped pixel waves retract into silence on the actual mute preference."}
 ];
