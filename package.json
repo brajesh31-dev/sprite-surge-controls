@@ -186,7 +186,10 @@
     "./sprite-text-area": "./controls/sprite-text-area.js",
     "./sprite-tag-entry": "./controls/sprite-tag-entry.js",
     "./sprite-file-picker": "./controls/sprite-file-picker.js",
-    "./sprite-file-remove": "./controls/sprite-file-remove.js"
+    "./sprite-file-remove": "./controls/sprite-file-remove.js",
+    "./sprite-file-type-filter": "./controls/sprite-file-type-filter.js",
+    "./sprite-image-attachment": "./controls/sprite-image-attachment.js",
+    "./sprite-local-import": "./controls/sprite-local-import.js"
   },
   "files": [
     "controls",
