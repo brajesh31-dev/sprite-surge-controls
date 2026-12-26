@@ -120,7 +120,10 @@
     "./sprite-step-navigator": "./controls/sprite-step-navigator.js",
     "./sprite-carousel-flip": "./controls/sprite-carousel-flip.js",
     "./sprite-pager-counter": "./controls/sprite-pager-counter.js",
-    "./sprite-filter-reset": "./controls/sprite-filter-reset.js"
+    "./sprite-filter-reset": "./controls/sprite-filter-reset.js",
+    "./sprite-tab-strip": "./controls/sprite-tab-strip.js",
+    "./sprite-vertical-tabs": "./controls/sprite-vertical-tabs.js",
+    "./sprite-anchor-jump": "./controls/sprite-anchor-jump.js"
   },
   "files": [
     "controls",
