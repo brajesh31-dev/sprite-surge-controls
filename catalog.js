@@ -161,5 +161,8 @@ export const ITEMS=[
 {"slug": "sprite-font-weight", "tag": "sprite-font-weight", "title": "Font Weight", "description": "Seven discrete font weights with live charge bars."},
 {"slug": "sprite-letter-spacing", "tag": "sprite-letter-spacing", "title": "Letter Spacing", "description": "Pixel rails separate as actual letter spacing changes."},
 {"slug": "sprite-text-wrap", "tag": "sprite-text-wrap", "title": "Text Wrap", "description": "A pixel return arrow follows real text wrapping."},
-{"slug": "sprite-character-limit", "tag": "sprite-character-limit", "title": "Character Limit", "description": "Native character capacity with original pixel charge bars."}
+{"slug": "sprite-character-limit", "tag": "sprite-character-limit", "title": "Character Limit", "description": "Native character capacity with original pixel charge bars."},
+{"slug": "sprite-password-reveal", "tag": "sprite-password-reveal", "title": "Password Reveal", "description": "A reversible pixel shutter reveals the actual native password field."},
+{"slug": "sprite-value-copy", "tag": "sprite-value-copy", "title": "Value Copy", "description": "Copies editable text with an accurate clipboard confirmation."},
+{"slug": "sprite-input-clear", "tag": "sprite-input-clear", "title": "Input Clear", "description": "Clears actual text with a pixel trail and reversible Undo."}
 ];
