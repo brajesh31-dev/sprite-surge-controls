@@ -42,7 +42,10 @@
     "./sprite-focus-mode": "./controls/sprite-focus-mode.js",
     "./sprite-element-radio": "./controls/sprite-element-radio.js",
     "./sprite-color-swatch": "./controls/sprite-color-swatch.js",
-    "./sprite-three-way-switch": "./controls/sprite-three-way-switch.js"
+    "./sprite-three-way-switch": "./controls/sprite-three-way-switch.js",
+    "./sprite-segmented-gauge": "./controls/sprite-segmented-gauge.js",
+    "./sprite-dropdown-token": "./controls/sprite-dropdown-token.js",
+    "./sprite-rating-hearts": "./controls/sprite-rating-hearts.js"
   },
   "files": [
     "controls",
