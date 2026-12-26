@@ -23,5 +23,8 @@ export const ITEMS=[
 {"slug": "sprite-retry-spark", "tag": "sprite-retry-spark", "title": "Retry Spark", "description": "The sprite charges while a supplied async operation is running, then reports its real outcome."},
 {"slug": "sprite-expand-tile", "tag": "sprite-expand-tile", "title": "Expand Tile", "description": "Pixel corners spread with a real slotted disclosure panel."},
 {"slug": "sprite-collapse-tile", "tag": "sprite-collapse-tile", "title": "Collapse Tile", "description": "Two pixel plates compress when real details are collapsed and expand when restored."},
-{"slug": "sprite-motion-preference", "tag": "sprite-motion-preference", "title": "Motion Preference", "description": "Pixel speed lines retract with an actual local reduced-motion preference."}
+{"slug": "sprite-motion-preference", "tag": "sprite-motion-preference", "title": "Motion Preference", "description": "Pixel speed lines retract with an actual local reduced-motion preference."},
+{"slug": "sprite-privacy-pixel", "tag": "sprite-privacy-pixel", "title": "Privacy Pixel", "description": "The actual displayed text is masked by pixel blocks and revealed as the blocks break apart."},
+{"slug": "sprite-online-status", "tag": "sprite-online-status", "title": "Online Status", "description": "A pixel marker travels between native online, away and busy availability options."},
+{"slug": "sprite-select-all", "tag": "sprite-select-all", "title": "Select All", "description": "Three pixel cells assemble according to actual individual and mixed checkbox selections."}
 ];
