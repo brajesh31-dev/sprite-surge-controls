@@ -95,5 +95,8 @@ export const ITEMS=[
 {"slug": "sprite-drawer-slide", "tag": "sprite-drawer-slide", "title": "Drawer Slide", "description": "A pixel door and native dialog open the actual drawer; Escape closes it and restores focus."},
 {"slug": "sprite-menu-drop", "tag": "sprite-menu-drop", "title": "Menu Drop", "description": "A pixel chevron reverses as real local choices open and close, with native keyboard focus."},
 {"slug": "sprite-context-popover", "tag": "sprite-context-popover", "title": "Context Popover", "description": "Pixel speech bubbles move with an actual native contextual popover."},
-{"slug": "sprite-tooltip-reveal", "tag": "sprite-tooltip-reveal", "title": "Tooltip Reveal", "description": "A real helpful text tooltip bursts open on focus, hover or tap and dismisses on Escape."}
+{"slug": "sprite-tooltip-reveal", "tag": "sprite-tooltip-reveal", "title": "Tooltip Reveal", "description": "A real helpful text tooltip bursts open on focus, hover or tap and dismisses on Escape."},
+{"slug": "sprite-breadcrumb-trail", "tag": "sprite-breadcrumb-trail", "title": "Breadcrumb Trail", "description": "The pixel path meter moves with the real selected local breadcrumb path."},
+{"slug": "sprite-page-warp", "tag": "sprite-page-warp", "title": "Page Warp", "description": "A pixel portal travels to the actual bounded page number."},
+{"slug": "sprite-mobile-menu", "tag": "sprite-mobile-menu", "title": "Mobile Menu", "description": "Pixel hamburger bars become close controls as a real local navigation disclosure opens and closes."}
 ];
