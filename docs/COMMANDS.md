@@ -166,3 +166,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Focus Distance | `npm install @brajesh31-dev/sprite-focus-distance` | `<sprite-focus-distance>` |
 | Text Align | `npm install @brajesh31-dev/sprite-text-align` | `<sprite-text-align>` |
 | Text Case | `npm install @brajesh31-dev/sprite-text-case` | `<sprite-text-case>` |
+| Bold Preference | `npm install @brajesh31-dev/sprite-bold-preference` | `<sprite-bold-preference>` |
+| Underline Switch | `npm install @brajesh31-dev/sprite-underline-switch` | `<sprite-underline-switch>` |
+| Font Weight | `npm install @brajesh31-dev/sprite-font-weight` | `<sprite-font-weight>` |
