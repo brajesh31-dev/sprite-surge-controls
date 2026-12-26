@@ -185,5 +185,8 @@ export const ITEMS=[
 {"slug": "sprite-text-export", "tag": "sprite-text-export", "title": "Text Export", "description": "A pixel download chute exports exact UTF-8 local text."},
 {"slug": "sprite-json-export", "tag": "sprite-json-export", "title": "JSON Export", "description": "Valid JSON is formatted and downloaded exactly as local UTF-8 data."},
 {"slug": "sprite-csv-export", "tag": "sprite-csv-export", "title": "CSV Export", "description": "Real CSV serialization with optional spreadsheet-safe cells."},
-{"slug": "sprite-record-select", "tag": "sprite-record-select", "title": "Record Select", "description": "Native selection of one record ID with original pixel icons."}
+{"slug": "sprite-record-select", "tag": "sprite-record-select", "title": "Record Select", "description": "Native selection of one record ID with original pixel icons."},
+{"slug": "sprite-row-selector", "tag": "sprite-row-selector", "title": "Row Selector", "description": "Independent native row selection with exact ID state."},
+{"slug": "sprite-form-reset", "tag": "sprite-form-reset", "title": "Form Reset", "description": "A pixel rewind action resets the actual associated form."},
+{"slug": "sprite-drag-reorder", "tag": "sprite-drag-reorder", "title": "Drag Reorder", "description": "Real drag and drop ordering with accessible arrow alternatives."}
 ];
