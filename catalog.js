@@ -128,5 +128,8 @@ export const ITEMS=[
 {"slug": "sprite-time-range", "tag": "sprite-time-range", "title": "Time Range", "description": "A pixel band follows the actual ordered same-day native time range and exact duration."},
 {"slug": "sprite-week-selector", "tag": "sprite-week-selector", "title": "Week Selector", "description": "The pixel week tile changes to the real native ISO week."},
 {"slug": "sprite-duration-stepper", "tag": "sprite-duration-stepper", "title": "Duration Stepper", "description": "An actual bounded duration changes in five-minute increments with a rotating pixel clock."},
-{"slug": "sprite-interval-picker", "tag": "sprite-interval-picker", "title": "Interval Picker", "description": "The pixel marker tracks a real native interval in stepped seconds."}
+{"slug": "sprite-interval-picker", "tag": "sprite-interval-picker", "title": "Interval Picker", "description": "The pixel marker tracks a real native interval in stepped seconds."},
+{"slug": "sprite-schedule-toggle", "tag": "sprite-schedule-toggle", "title": "Schedule Toggle", "description": "A pixel calendar mark snaps to the actual local schedule preference."},
+{"slug": "sprite-frequency-picker", "tag": "sprite-frequency-picker", "title": "Frequency Picker", "description": "The pixel recurrence ring pivots to the actual native recurrence choice."},
+{"slug": "sprite-repeat-days", "tag": "sprite-repeat-days", "title": "Repeat Days", "description": "Pixel day cells rise according to the actual selected recurrence preset."}
 ];
