@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-99 of 218 planned controls. This number describes the source catalog, not release status.
+102 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -107,6 +107,9 @@
 | 97 | [Breadcrumb Trail](demo.html?control=sprite-breadcrumb-trail) | The pixel path meter moves with the real selected local breadcrumb path. |
 | 98 | [Page Warp](demo.html?control=sprite-page-warp) | A pixel portal travels to the actual bounded page number. |
 | 99 | [Mobile Menu](demo.html?control=sprite-mobile-menu) | Pixel hamburger bars become close controls as a real local navigation disclosure opens and closes. |
+| 100 | [Search Reveal](demo.html?control=sprite-search-reveal) | The pixel magnifier unfolds a real native search field and emits a submitted query. |
+| 101 | [Search Suggestions](demo.html?control=sprite-search-suggestions) | Actual local prefix matches appear as pixel suggestions, selectable by mouse or keyboard. |
+| 102 | [History Back](demo.html?control=sprite-history-back) | A pixel arrow moves backwards through actual local navigation history. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
