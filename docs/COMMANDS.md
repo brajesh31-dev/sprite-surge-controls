@@ -103,3 +103,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Accordion Fold | `npm install @brajesh31-dev/sprite-accordion-fold` | `<sprite-accordion-fold>` |
 | Disclosure Flag | `npm install @brajesh31-dev/sprite-disclosure-flag` | `<sprite-disclosure-flag>` |
 | Drawer Slide | `npm install @brajesh31-dev/sprite-drawer-slide` | `<sprite-drawer-slide>` |
+| Menu Drop | `npm install @brajesh31-dev/sprite-menu-drop` | `<sprite-menu-drop>` |
+| Context Popover | `npm install @brajesh31-dev/sprite-context-popover` | `<sprite-context-popover>` |
+| Tooltip Reveal | `npm install @brajesh31-dev/sprite-tooltip-reveal` | `<sprite-tooltip-reveal>` |
