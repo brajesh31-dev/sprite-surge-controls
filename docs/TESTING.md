@@ -1,0 +1,2 @@
+# Testing
+Run `npm run check` for module syntax, catalog and dependency checks. Install development dependencies and Playwright Chromium; `npm test` checks each standalone route with actual keyboard state, form serialization/reset, overflow and external requests at 930, 390 and 320px in normal and reduced-motion preference. `npm run pack:release` packs and verifies each installable file byte-for-byte.
