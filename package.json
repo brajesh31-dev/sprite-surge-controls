@@ -147,7 +147,10 @@
     "./sprite-deadline-indicator": "./controls/sprite-deadline-indicator.js",
     "./sprite-loading-pause": "./controls/sprite-loading-pause.js",
     "./sprite-buffer-range": "./controls/sprite-buffer-range.js",
-    "./sprite-download-progress": "./controls/sprite-download-progress.js"
+    "./sprite-download-progress": "./controls/sprite-download-progress.js",
+    "./sprite-upload-progress": "./controls/sprite-upload-progress.js",
+    "./sprite-task-completion": "./controls/sprite-task-completion.js",
+    "./sprite-image-compare": "./controls/sprite-image-compare.js"
   },
   "files": [
     "controls",
