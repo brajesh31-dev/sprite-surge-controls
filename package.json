@@ -174,7 +174,10 @@
     "./sprite-character-limit": "./controls/sprite-character-limit.js",
     "./sprite-password-reveal": "./controls/sprite-password-reveal.js",
     "./sprite-value-copy": "./controls/sprite-value-copy.js",
-    "./sprite-input-clear": "./controls/sprite-input-clear.js"
+    "./sprite-input-clear": "./controls/sprite-input-clear.js",
+    "./sprite-email-input": "./controls/sprite-email-input.js",
+    "./sprite-url-input": "./controls/sprite-url-input.js",
+    "./sprite-numeric-input": "./controls/sprite-numeric-input.js"
   },
   "files": [
     "controls",
