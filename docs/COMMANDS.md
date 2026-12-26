@@ -224,3 +224,7 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Action History | `npm install @brajesh31-dev/sprite-action-history` | `<sprite-action-history>` |
 | Selection Count | `npm install @brajesh31-dev/sprite-selection-count` | `<sprite-selection-count>` |
 | Local Toggle Group | `npm install @brajesh31-dev/sprite-local-toggle-group` | `<sprite-local-toggle-group>` |
+| Range Reset | `npm install @brajesh31-dev/sprite-range-reset` | `<sprite-range-reset>` |
+| Focus Reset | `npm install @brajesh31-dev/sprite-focus-reset` | `<sprite-focus-reset>` |
+| Value Restore | `npm install @brajesh31-dev/sprite-value-restore` | `<sprite-value-restore>` |
+| Final Review | `npm install @brajesh31-dev/sprite-final-review` | `<sprite-final-review>` |
