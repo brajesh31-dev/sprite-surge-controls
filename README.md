@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Pilot catalog
-78 of 218 planned controls, not a completed release.
+81 of 218 planned controls, not a completed release.
 | Control | Function |
 |---|---|
 | [Blink Switch](demo.html?control=sprite-blink-switch) | Native toggle with a reversing pixel-comet thumb |
@@ -110,6 +110,10 @@
 | [Temperature Dial](demo.html?control=sprite-temperature-dial) | Actual thermometer fill follows Celsius and displays calculated Fahrenheit. |
 | [Percentage Meter](demo.html?control=sprite-percentage-meter) | Pixel fill and tip follow the exact native percentage. |
 | [Allocation Split](demo.html?control=sprite-allocation-split) | Pixel stock units move between two real bins while total quantity remains twelve. |
+
+| [Threshold Input](demo.html?control=sprite-threshold-input) | A true threshold marker compares against a supplied reading and shows the real result. |
+| [Dial Tick Snap](demo.html?control=sprite-dial-tick-snap) | A pixel rotor snaps to actual signed fifteen-degree increments. |
+| [Frame Index](demo.html?control=sprite-frame-index) | A pixel jump advances and reverses through twelve actual frame poses. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
