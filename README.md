@@ -4,7 +4,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-108 of 218 planned controls. This number describes the source catalog, not release status.
+111 of 218 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -116,6 +116,9 @@
 | 106 | [Section Navigator](demo.html?control=sprite-section-navigator) | Actual local section selection moves focus to the corresponding slotted content. |
 | 107 | [Page Jump](demo.html?control=sprite-page-jump) | A pixel jump occurs only when the entered page is an actual valid integer. |
 | 108 | [Step Navigator](demo.html?control=sprite-step-navigator) | Pixel tiles rise and settle according to the real bounded current step. |
+| 109 | [Carousel Flip](demo.html?control=sprite-carousel-flip) | Original pixel cards flip in either direction with the actual carousel index. |
+| 110 | [Pager Counter](demo.html?control=sprite-pager-counter) | The true page count derives from total items and page size, with actual range output. |
+| 111 | [Filter Reset](demo.html?control=sprite-filter-reset) | The pixel reset mark reverses when real selected filters are cleared together. |
 
 ## Use in any website
 Download the one-file module and load it with `type="module"`. All sprite art and styles are included. The controls work with actual forms, keyboard, pointer and touch. No runtime libraries or external assets.
