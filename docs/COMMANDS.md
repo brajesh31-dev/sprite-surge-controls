@@ -106,3 +106,6 @@ Umbrella: `npm install @brajesh31-dev/sprite-surge-controls`.
 | Menu Drop | `npm install @brajesh31-dev/sprite-menu-drop` | `<sprite-menu-drop>` |
 | Context Popover | `npm install @brajesh31-dev/sprite-context-popover` | `<sprite-context-popover>` |
 | Tooltip Reveal | `npm install @brajesh31-dev/sprite-tooltip-reveal` | `<sprite-tooltip-reveal>` |
+| Breadcrumb Trail | `npm install @brajesh31-dev/sprite-breadcrumb-trail` | `<sprite-breadcrumb-trail>` |
+| Page Warp | `npm install @brajesh31-dev/sprite-page-warp` | `<sprite-page-warp>` |
+| Mobile Menu | `npm install @brajesh31-dev/sprite-mobile-menu` | `<sprite-mobile-menu>` |
