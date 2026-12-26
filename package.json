@@ -108,7 +108,10 @@
     "./sprite-tooltip-reveal": "./controls/sprite-tooltip-reveal.js",
     "./sprite-breadcrumb-trail": "./controls/sprite-breadcrumb-trail.js",
     "./sprite-page-warp": "./controls/sprite-page-warp.js",
-    "./sprite-mobile-menu": "./controls/sprite-mobile-menu.js"
+    "./sprite-mobile-menu": "./controls/sprite-mobile-menu.js",
+    "./sprite-search-reveal": "./controls/sprite-search-reveal.js",
+    "./sprite-search-suggestions": "./controls/sprite-search-suggestions.js",
+    "./sprite-history-back": "./controls/sprite-history-back.js"
   },
   "files": [
     "controls",
