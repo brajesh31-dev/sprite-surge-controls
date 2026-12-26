@@ -194,5 +194,8 @@ export const ITEMS=[
 {"slug": "sprite-item-swap", "tag": "sprite-item-swap", "title": "Item Swap", "description": "Two original pixel items exchange slots without duplication."},
 {"slug": "sprite-slot-allocation", "tag": "sprite-slot-allocation", "title": "Slot Allocation", "description": "Transfer conserved units between two genuine pixel slot trays."},
 {"slug": "sprite-capacity-counter", "tag": "sprite-capacity-counter", "title": "Capacity Counter", "description": "Bounded integer capacity displayed by original pixel charge cells."},
-{"slug": "sprite-add-item", "tag": "sprite-add-item", "title": "Add Item", "description": "Adds genuine named items with stable unique IDs and a pixel arrival."}
+{"slug": "sprite-add-item", "tag": "sprite-add-item", "title": "Add Item", "description": "Adds genuine named items with stable unique IDs and a pixel arrival."},
+{"slug": "sprite-remove-confirm", "tag": "sprite-remove-confirm", "title": "Remove Confirm", "description": "A staged local removal requires an explicit confirmation."},
+{"slug": "sprite-undo-removal", "tag": "sprite-undo-removal", "title": "Undo Removal", "description": "Restore actual removed items in original positions."},
+{"slug": "sprite-rename-field", "tag": "sprite-rename-field", "title": "Rename Field", "description": "Rename a genuine value with independent draft and confirmation."}
 ];
