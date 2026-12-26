@@ -20,5 +20,8 @@ export const ITEMS=[
 {"slug": "sprite-confirm-gate", "tag": "sprite-confirm-gate", "title": "Confirm Gate", "description": "Pixel doors part after a real confirmation; the same control reverses it."},
 {"slug": "sprite-cancel-flick", "tag": "sprite-cancel-flick", "title": "Cancel Flick", "description": "The pending tile flicks away when canceled; restoring the action reverses the mechanism."},
 {"slug": "sprite-reload-ring", "tag": "sprite-reload-ring", "title": "Reload Ring", "description": "Pixel arrows rotate on actual native refresh activation and emit an event containing the count."},
-{"slug": "sprite-retry-spark", "tag": "sprite-retry-spark", "title": "Retry Spark", "description": "The sprite charges while a supplied async operation is running, then reports its real outcome."}
+{"slug": "sprite-retry-spark", "tag": "sprite-retry-spark", "title": "Retry Spark", "description": "The sprite charges while a supplied async operation is running, then reports its real outcome."},
+{"slug": "sprite-expand-tile", "tag": "sprite-expand-tile", "title": "Expand Tile", "description": "Pixel corners spread with a real slotted disclosure panel."},
+{"slug": "sprite-collapse-tile", "tag": "sprite-collapse-tile", "title": "Collapse Tile", "description": "Two pixel plates compress when real details are collapsed and expand when restored."},
+{"slug": "sprite-motion-preference", "tag": "sprite-motion-preference", "title": "Motion Preference", "description": "Pixel speed lines retract with an actual local reduced-motion preference."}
 ];
