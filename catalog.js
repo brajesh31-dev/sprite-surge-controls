@@ -173,5 +173,8 @@ export const ITEMS=[
 {"slug": "sprite-required-field", "tag": "sprite-required-field", "title": "Required Field", "description": "A pixel lock opens only when the actual required value is valid."},
 {"slug": "sprite-validation-feedback", "tag": "sprite-validation-feedback", "title": "Validation Feedback", "description": "Three pixel seals genuinely reflect username rule validation."},
 {"slug": "sprite-code-input", "tag": "sprite-code-input", "title": "Code Input", "description": "A six-digit reference code fills real pixel slots."},
-{"slug": "sprite-text-area", "tag": "sprite-text-area", "title": "Text Area", "description": "A native multiline note with a real highlighted line gutter."}
+{"slug": "sprite-text-area", "tag": "sprite-text-area", "title": "Text Area", "description": "A native multiline note with a real highlighted line gutter."},
+{"slug": "sprite-tag-entry", "tag": "sprite-tag-entry", "title": "Tag Entry", "description": "Add and remove genuine unique tags with pixel token controls."},
+{"slug": "sprite-file-picker", "tag": "sprite-file-picker", "title": "File Picker", "description": "Native local file selection with an original docking pixel sprite."},
+{"slug": "sprite-file-remove", "tag": "sprite-file-remove", "title": "File Remove", "description": "Remove an actual File from a local collection of pixel tickets."}
 ];
